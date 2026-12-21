@@ -1,0 +1,904 @@
+/*
+  RICETTE
+  Ogni ricetta:
+    id, titolo, categoria (antipasti | primi | secondi | contorni | salse | basi | sfiziosita | dolci | altro)
+    cucina, tecnica (riga breve), tecniche (id delle schede tecnica), tempi {prep, cottura, riposo, totale}
+    porzioni {n, nome:[singolare, plurale]}  -> le dosi si ricalcolano
+    principio (perché funziona), gruppi [{titolo, voci:[...]}], passi [...], adattare [...], note [...]
+    abbinamenti [id ricette], fonte {testo, url}
+  Voce ingrediente: {q: numero, u: "g|kg|ml|l|cucchiaio|cucchiaino|pizzico", n: "nome" o ["singolare","plurale"], i: "id scheda ingrediente"}
+  Nei testi: **grassetto**, {t:id|testo} = link a tecnica, {i:id|testo} = link a ingrediente, {r:id|testo} = link a ricetta
+*/
+window.RICETTE = [
+
+/* ============================ PRIMI ============================ */
+{
+  id: "pasta-cavolo-nero",
+  titolo: "Pasta con cavolo nero, acciughe e pangrattato croccante",
+  categoria: "primi", cucina: "italiana",
+  tecnica: "Saltare a fuoco vivo e mantecare",
+  tecniche: ["saltare", "mantecare", "tostare", "spezie-nel-grasso"],
+  tempi: { prep: "15 min", cottura: "15 min", totale: "circa 30 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 360, u: "g", n: "pasta corta (orecchiette o mezze maniche)", i: "pasta" },
+    { q: 400, u: "g", n: "cavolo nero (un mazzo grande pesa circa 400 g)", i: "cavolo-nero" },
+    { q: 3, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { q: 6, n: ["filetto di acciuga sott'olio", "filetti di acciuga sott'olio"], i: "acciughe-capperi" },
+    { q: 0.5, u: "cucchiaino", n: "peperoncino in fiocchi", i: "peperoncino" },
+    { q: 5, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 60, u: "g", n: "pangrattato", i: "pangrattato" },
+    { q: 1, n: ["limone non trattato", "limoni non trattati"], i: "agrumi" },
+    { q: 40, u: "g", n: "pecorino grattugiato", i: "formaggi" }
+  ]}],
+  passi: [
+    "Stacca le foglie del cavolo dalla costa centrale e spezzettale. Taglia le coste a fettine sottili: sono più dure, quindi andranno in padella prima delle foglie.",
+    "{t:tostare|Tosta il pangrattato} in padella con 1 cucchiaio di olio e un pizzico di sale finché è dorato (circa 3 minuti). Tienilo da parte.",
+    "Cuoci la pasta in acqua salata e scolala 2 minuti prima del tempo indicato.",
+    "Nel frattempo, in una padella larga, scalda il resto dell'olio con aglio a fettine, acciughe e peperoncino a fuoco basso, finché le acciughe si sciolgono (circa 3 minuti): in questa fase {t:spezie-nel-grasso|l'olio assorbe gli aromi}.",
+    "Alza il fuoco al massimo. {t:saltare|Salta} le coste per 2 minuti, poi aggiungi le foglie e un mestolo di acqua di cottura. Continua per 4–5 minuti: il cavolo deve appassire ma restare verde brillante.",
+    "Unisci la pasta con un altro mestolo di acqua e falla saltare per 2 minuti, finché il condimento diventa cremoso: è la {t:mantecare|mantecatura}.",
+    "A fuoco spento aggiungi scorza e un po' di succo di limone, poi il pecorino. Metti il pangrattato sopra al momento di servire, così resta croccante."
+  ],
+  adattare: [
+    "Se le acciughe non piacciono, lasciale fuori e aumenta il pecorino.",
+    "Al posto del cavolo nero vanno bene le cime di rapa, sbollentate 2 minuti prima di saltarle."
+  ]
+},
+{
+  id: "tagliatelle-zucchine-funghi",
+  titolo: "Tagliatelle di zucchine al ragù di funghi",
+  categoria: "primi", cucina: "italiana",
+  tecnica: "Tagliare le zucchine a nastro, rosolare i funghi e costruire un ragù saporito",
+  tecniche: ["soffritto", "calore-secco", "tempo-del-sale"],
+  tempi: { prep: "20 min (più 20 min di ammollo dei porcini, nel frattempo)", cottura: "45 min", totale: "circa 1 ora" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 1, u: "kg", n: "zucchine medie, sode e dritte (circa 200 g l'una)", i: "zucchine" },
+    { q: 400, u: "g", n: "funghi champignon", i: "funghi" },
+    { q: 20, u: "g", n: "porcini secchi", i: "funghi" },
+    { q: 1, n: ["cipolla", "cipolle"], i: "cipolle" },
+    { q: 1, n: ["carota", "carote"] },
+    { q: 1, n: ["costa di sedano", "coste di sedano"] },
+    { q: 1, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { q: 1, n: ["rametto di rosmarino", "rametti di rosmarino"], i: "erbe-fresche" },
+    { q: 1, u: "cucchiaio", n: "concentrato di pomodoro", i: "pomodoro" },
+    { q: 200, u: "g", n: "passata di pomodoro", i: "pomodoro" },
+    { q: 100, u: "ml", n: "vino bianco secco" },
+    { q: 1, u: "cucchiaino", n: "salsa di soia (facoltativa)", i: "salsa-soia" },
+    { q: 4, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 40, u: "g", n: "parmigiano grattugiato", i: "formaggi" },
+    { n: "prezzemolo tritato", i: "erbe-fresche" }
+  ]}],
+  passi: [
+    "Metti i porcini in ammollo in 250 ml di acqua calda per 20 minuti. Strizzali, tritali e filtra l'acqua, che userai nel ragù: è piena di sapore.",
+    "Trita finemente cipolla, carota e sedano. Fai il {t:soffritto|soffritto} in 3 cucchiai di olio con un pizzico di sale, a fuoco medio-basso, per 8–10 minuti.",
+    "Trita grossolanamente gli champignon. In una padella a parte, molto calda, cuocili con 1 cucchiaio di olio e {t:tempo-del-sale|senza sale} finché l'acqua evapora e si dorano (circa 8 minuti): {t:calore-secco|solo quando l'acqua se ne va} i funghi rosolano.",
+    "Unisci al soffritto i funghi, i porcini, l'aglio, il rosmarino tritato e il concentrato. Cuoci 1 minuto, poi sfuma con il vino.",
+    "Aggiungi passata, acqua dei porcini e soia. Cuoci a fuoco basso per 25 minuti, finché il ragù è denso. Regola di sale e pepe.",
+    "Mentre il ragù cuoce, spunta le zucchine e affettale per il lungo, spesse 2–3 mm, con la mandolina o un coltello ben affilato. Taglia ogni fetta in strisce larghe circa 1 cm, come tagliatelle. Le fette centrali piene di semi sono acquose: tritale e aggiungile al soffritto.",
+    "Sala leggermente le strisce e lasciale in un colino per 15 minuti, poi tamponale con un canovaccio. {t:tempo-del-sale|Il sale fa uscire l'acqua}, così non annacquano il ragù.",
+    "Saltale poche alla volta in una padella larga e molto calda, con un filo d'olio, per 1–2 minuti: devono ammorbidirsi ma restare al dente.",
+    "Disponi le tagliatelle nei piatti con il ragù sopra, oppure mescolale con delicatezza perché non si rompano. Finisci con parmigiano e prezzemolo."
+  ],
+  adattare: [
+    "Fuori stagione (inverno) le zucchine sanno meno: scegli quelle sode e di media misura, che hanno meno semi.",
+    "Il ragù di funghi funziona anche con tagliatelle all'uovo o pasta corta, se vuoi un primo più sostanzioso."
+  ]
+},
+{
+  id: "zuppa-lenticchie-rosse",
+  titolo: "Zuppa di lenticchie rosse alla turca con burro alla paprika e menta",
+  categoria: "primi", cucina: "turca",
+  tecnica: "Soffritto, concentrato tostato e burro speziato finale",
+  tecniche: ["soffritto", "spezie-nel-grasso", "acido-alla-fine"],
+  tempi: { prep: "10 min", cottura: "35 min", totale: "circa 45 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 300, u: "g", n: "lenticchie rosse decorticate", i: "lenticchie-rosse" },
+    { q: 1, n: ["cipolla", "cipolle"], i: "cipolle" },
+    { q: 1, n: ["carota", "carote"] },
+    { q: 2, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 1, u: "cucchiaio", n: "concentrato di pomodoro", i: "pomodoro" },
+    { q: 1.5, u: "cucchiaino", n: "cumino in polvere (o semi pestati)", i: "cumino" },
+    { q: 1, u: "cucchiaino", n: "paprika dolce", i: "paprika" },
+    { q: 1.5, u: "l", n: "brodo vegetale" },
+    { q: 30, u: "g", n: "burro", i: "burro" },
+    { q: 1, u: "cucchiaino", n: "paprika piccante (o peperoncino)", i: "paprika" },
+    { q: 1, u: "cucchiaino", n: "menta secca", i: "erbe-fresche" },
+    { q: 1, n: ["limone", "limoni"], i: "agrumi" },
+    { q: 4, u: "cucchiaio", n: "yogurt greco (facoltativo)", i: "yogurt-greco" },
+    { n: "pane tostato per servire" }
+  ]}],
+  passi: [
+    "Sciacqua le lenticchie finché l'acqua esce quasi limpida. Non serve l'ammollo.",
+    "Fai il {t:soffritto|soffritto} di cipolla e carota tritate nell'olio con un pizzico di sale finché sono morbide (circa 8 minuti).",
+    "Aggiungi concentrato, cumino e paprika dolce e mescola per 1 minuto: il concentrato deve scurirsi un po' e attaccarsi leggermente al fondo, ed è lì che il sapore si fa più profondo. Le spezie {t:spezie-nel-grasso|si attivano nel grasso}.",
+    "Versa il brodo raschiando il fondo, unisci le lenticchie e cuoci a fuoco dolce, semicoperto, finché si sfaldano (circa 25 minuti).",
+    "Frulla con il minipimer. Allunga con acqua calda se è troppo densa e regola di sale.",
+    "Sciogli il burro in un pentolino finché smette di sfrigolare. Spegni il fuoco e aggiungi paprika piccante e menta: il burro diventa rosso e profumato, senza fumare.",
+    "Servi con un filo di burro speziato, una spruzzata di limone e, se vuoi, lo yogurt."
+  ],
+  adattare: [
+    "Per capire a cosa serve {t:acido-alla-fine|l'acido}, assaggia la zuppa prima e dopo aver aggiunto il limone: senza resta piatta.",
+    "Se ne avanza, in frigo si addensa: basta allungarla con un po' d'acqua."
+  ]
+},
+{
+  id: "risotto-piselli-menta",
+  titolo: "Risotto ai piselli, menta e limone",
+  categoria: "primi", cucina: "italiana",
+  tecnica: "Risotto: tostatura e mantecatura · nuovo abbinamento: piselli e menta",
+  tecniche: ["risotto", "mantecare", "soffritto"],
+  tempi: { prep: "10 min", cottura: "25 min", riposo: "2 min", totale: "circa 40 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  principio: "La cremosità del risotto viene dall'amido che il riso rilascia mentre lo mescoli, non dalla panna. Tutta la tecnica serve a controllare quanto amido esce e quando.",
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 320, u: "g", n: "riso Carnaroli", i: "riso" },
+    { q: 400, u: "g", n: "piselli surgelati", i: "piselli" },
+    { q: 1, n: ["cipolla piccola (o 2 scalogni)", "cipolle piccole (o scalogni)"], i: "cipolle" },
+    { q: 1.3, u: "l", n: "brodo vegetale" },
+    { q: 100, u: "ml", n: "vino bianco secco" },
+    { q: 2, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 40, u: "g", n: "burro freddo a cubetti", i: "burro" },
+    { q: 60, u: "g", n: "parmigiano grattugiato", i: "formaggi" },
+    { q: 1, n: ["limone non trattato", "limoni non trattati"], i: "agrumi" },
+    { q: 10, n: ["foglia di menta fresca", "foglie di menta fresca"], i: "erbe-fresche" }
+  ]}],
+  passi: [
+    "**Tieni il brodo caldo sul fuoco basso per tutta la cottura.** Il brodo freddo abbassa la temperatura a ogni aggiunta: la cottura si ferma e i chicchi cuociono in modo irregolare.",
+    "**Prepara la crema di piselli.** Cuoci 150 g di piselli nel brodo per 3 minuti e frullali con un mestolo di brodo e metà della menta. La crema dà colore e sapore di pisello a tutto il risotto; i piselli interi daranno consistenza.",
+    "**Soffriggi la cipolla tritata finissima nell'olio a fuoco basso per 5 minuti.** Deve diventare trasparente ma non dorata: deve dare dolcezza senza coprire i piselli.",
+    "**Tosta il riso per 2–3 minuti a fuoco medio, mescolando.** È pronto quando i chicchi sono traslucidi ai bordi e scottano al tatto. La tostatura indurisce la superficie del chicco, che rilascerà l'amido gradualmente e resterà al dente.",
+    "**Sfuma con il vino** e aspetta che l'odore di alcol sparisca.",
+    "**Aggiungi il brodo un mestolo alla volta, mescolando spesso.** Versa il mestolo successivo quando il precedente è quasi assorbito. Lo sfregamento tra i chicchi stacca l'amido dalla superficie, ed è questo che crea la crema. Dopo 10 minuti unisci i piselli interi.",
+    "**Assaggia dal 16° minuto.** Il chicco è pronto quando è morbido fuori ma ha ancora un puntino consistente al centro. Unisci la crema di piselli.",
+    "**{t:mantecare|Manteca} a fuoco spento.** Aggiungi burro freddo e parmigiano e mescola energicamente per 1 minuto, poi copri e lascia riposare 2 minuti. Il burro freddo si scioglie lentamente e si lega all'amido invece di separarsi in olio. Il risotto è giusto quando, versato nel piatto, si allarga “all'onda” invece di restare a mucchio.",
+    "**Finisci con scorza di limone, qualche goccia di succo e la menta spezzettata a mano.** Il coltello schiaccia le foglie e le fa annerire."
+  ],
+  adattare: [
+    "**Dosi:** circa 80 g di riso a persona e quattro volte il suo peso in brodo; tieni sempre un po' di brodo in più.",
+    "**Altre verdure:** le zucchine vanno rosolate a parte a fuoco alto e unite alla fine, altrimenti si sfaldano. Gli asparagi seguono lo stesso schema dei piselli: crema dai gambi, punte intere.",
+    "**Senza menta:** basilico o erba cipollina."
+  ]
+},
+{
+  id: "noodles-saltati",
+  titolo: "Noodles saltati con zucchine e piselli, salsa di soia e sesamo",
+  categoria: "primi", cucina: "cinese",
+  tecnica: "Saltare a fuoco altissimo e preparare una salsa bilanciata",
+  tecniche: ["saltare", "mise-en-place", "equilibrio-dei-sapori", "tostare"],
+  tempi: { prep: "15 min", cottura: "15 min, noodles compresi", totale: "circa 30 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  principio: "In un saltato ogni ingrediente cuoce pochi minuti a fuoco altissimo. Tutto deve essere pronto prima di accendere il fuoco, e la salsa deve già essere bilanciata.",
+  gruppi: [
+    { titolo: "Ingredienti", voci: [
+      { q: 320, u: "g", n: "noodles di grano (udon o ramen secchi; in alternativa spaghetti)", i: "noodles" },
+      { q: 2, n: ["zucchina (circa 200 g)", "zucchine (circa 200 g l'una)"], i: "zucchine" },
+      { q: 200, u: "g", n: "piselli surgelati", i: "piselli" },
+      { q: 4, n: ["cipollotto", "cipollotti"], i: "cipolle" },
+      { q: 2, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+      { q: 1, u: "cucchiaio", n: "zenzero fresco grattugiato (facoltativo)", i: "zenzero" },
+      { q: 2, u: "cucchiaio", n: "olio di semi", i: "olio-semi" },
+      { q: 2, n: ["uovo (facoltativo)", "uova (facoltative)"] },
+      { q: 2, u: "cucchiaio", n: "semi di sesamo", i: "frutta-secca-semi" },
+      { n: "peperoncino in fiocchi (facoltativo)", i: "peperoncino" }
+    ]},
+    { titolo: "Per la salsa", voci: [
+      { q: 4, u: "cucchiaio", n: "salsa di soia", i: "salsa-soia" },
+      { q: 1, u: "cucchiaio", n: "aceto di riso (o 2 cucchiaini di aceto di vino bianco con un pizzico di zucchero)", i: "aceti" },
+      { q: 1, u: "cucchiaio", n: "zucchero o miele" },
+      { q: 1, u: "cucchiaio", n: "olio di sesamo tostato", i: "olio-sesamo" },
+      { q: 1, u: "cucchiaino", n: "amido di mais sciolto in 3 cucchiai d'acqua", i: "amido-mais" }
+    ]}
+  ],
+  passi: [
+    "**{t:mise-en-place|Prepara tutto prima di accendere il fuoco}.** Il saltato dura 5 minuti e non lascia il tempo di tagliare.",
+    "**Mescola la salsa e assaggiala.** Ogni ingrediente ha un compito: la soia dà sale e umami, lo zucchero arrotonda, l'aceto alleggerisce, l'olio di sesamo profuma. Deve sapere prima di salato e poi, in fondo, di dolce e acido. L'olio di sesamo va solo nella salsa perché il suo aroma si perde con la cottura lunga.",
+    "**Taglia le zucchine a bastoncini di 5 cm.** Taglia la parte bianca dei cipollotti a rondelle e tieni da parte quella verde per la fine.",
+    "**Cuoci i noodles 1 minuto meno del tempo indicato e sciacquali sotto l'acqua fredda.** L'acqua fredda ferma la cottura e toglie l'amido in superficie, così non si incollano. Condiscili con un filo d'olio.",
+    "**{t:tostare|Tosta il sesamo} in padella asciutta per 2 minuti**, finché profuma.",
+    "**Scalda la padella o il wok al massimo, finché l'olio quasi fuma.** Metti le zucchine in un solo strato e lasciale ferme per 1–2 minuti, poi saltale per altri 2. Il fuoco altissimo e la padella non affollata le fanno {t:calore-secco|rosolare invece di stufare}. Toglile.",
+    "**Se usi le uova,** strapazzale velocemente nella stessa padella e toglile.",
+    "**Aggiungi un filo d'olio, il bianco dei cipollotti, l'aglio e lo zenzero per 30 secondi**, finché profumano senza scurirsi.",
+    "**Unisci piselli (2 minuti), poi noodles, zucchine, uova e la salsa rimescolata.** Salta per 1–2 minuti: l'{i:amido-mais|amido di mais} addensa la salsa, che diventa lucida e avvolge i noodles.",
+    "**Finisci con il verde dei cipollotti, il sesamo e il peperoncino.**"
+  ],
+  adattare: [
+    "**La salsa è una base per qualsiasi saltato:** 4 parti di soia, 1 di aceto, 1 di zucchero e 1 di olio di sesamo.",
+    "**Altre verdure:** broccoli, peperoni, funghi o cavolo. Quelle più dure vanno in padella per prime.",
+    "**Più proteine:** tofu, pollo o manzo a strisce, rosolati per primi e tolti come le zucchine.",
+    "**Riso saltato:** usa riso cotto il giorno prima e tenuto in frigo. È più asciutto e si salta senza incollarsi.",
+    "**Senza zenzero:** un po' più di aglio e di bianco del cipollotto, un pizzico di peperoncino o scorza di lime alla fine."
+  ]
+},
+{
+  id: "orzo-alla-greca",
+  titolo: "Orzo cremoso alla greca con zucchine, feta, aneto e limone",
+  categoria: "primi", cucina: "greca",
+  tecnica: "Pasta risottata, cioè cotta nel brodo che assorbe · nuovo sapore: aneto e feta",
+  tecniche: ["pasta-risottata", "calore-secco", "tempo-del-sale", "spezie-nel-grasso"],
+  tempi: { prep: "10 min", cottura: "25 min", totale: "circa 35 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  principio: "Cuocere la pasta direttamente nel brodo trattiene tutto l'amido in pentola, che diventa una crema senza aggiungere panna. “Orzo” in Grecia è la pasta a forma di chicco che da noi si chiama risoni.",
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 320, u: "g", n: "risoni", i: "pasta" },
+    { q: 3, n: ["zucchina (circa 200 g)", "zucchine (circa 200 g l'una)"], i: "zucchine" },
+    { q: 2, n: ["scalogno", "scalogni"], i: "cipolle" },
+    { q: 2, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { q: 1, u: "l", n: "brodo vegetale caldo" },
+    { q: 3, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 1, u: "cucchiaino", n: "origano secco", i: "erbe-fresche" },
+    { q: 150, u: "g", n: "feta", i: "feta" },
+    { q: 1, n: ["limone non trattato", "limoni non trattati"], i: "agrumi" },
+    { q: 2, u: "cucchiaio", n: "aneto fresco tritato (o 1 cucchiaino secco)", i: "aneto" },
+    { q: 40, u: "g", n: "olive Kalamata (facoltative)" }
+  ]}],
+  passi: [
+    "**Taglia le zucchine a cubetti di 1 cm e rosolale in una padella larga e molto calda con 1 cucchiaio di olio, per 6–7 minuti.** {t:tempo-del-sale|Sala solo alla fine}, quando sono dorate, poi toglile: torneranno nel piatto all'ultimo e resteranno sode.",
+    "**Nella stessa padella soffriggi scalogni e aglio tritati per 3 minuti, poi aggiungi l'origano per 30 secondi.** Le erbe secche, come le spezie, {t:spezie-nel-grasso|si attivano nel grasso}.",
+    "**Tosta i risoni per 2 minuti, mescolando.** Come per il risotto, prendono un sapore di nocciola e rilasciano l'amido più lentamente.",
+    "**Aggiungi tre quarti del brodo e cuoci per 10–12 minuti, mescolando spesso.** Aggiungi il resto del brodo se serve. Sono pronti quando sono al dente e immersi in una crema morbida.",
+    "**A fuoco spento unisci metà della feta sbriciolata, le zucchine, la scorza e il succo del limone e l'aneto.** La feta in parte si scioglie e rende la crema sapida e leggermente acida. Assaggia prima di salare: la feta è già molto salata.",
+    "**Servi con il resto della feta, le olive, altro aneto e un filo d'olio a crudo.**"
+  ],
+  adattare: [
+    "**L'{i:aneto|aneto}** sa di anice e di fresco. Se non piace, sostituiscilo con menta o basilico.",
+    "**Più sostanzioso:** aggiungi un barattolo di ceci insieme al brodo.",
+    "**La {t:pasta-risottata|pasta risottata}** funziona con qualsiasi pasta corta: è la stessa tecnica della pasta e patate o della pasta e ceci."
+  ]
+},
+
+/* ============================ SECONDI ============================ */
+{
+  id: "torta-salata-porri",
+  titolo: "Torta salata ai porri stufati e taleggio",
+  categoria: "secondi", cucina: "italiana",
+  tecnica: "Stufatura lenta e cottura in bianco della pasta",
+  tecniche: ["stufare", "tempo-del-sale", "cottura-in-bianco"],
+  tempi: { prep: "15 min", cottura: "circa 1 ora (porri 25 min, guscio 12 min, forno 35 min)", riposo: "10 min", totale: "circa 1 ora e 20 min (il guscio cuoce mentre stufano i porri)" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  abbinamenti: ["insalata-radicchio-arance"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 1, n: ["rotolo di pasta brisée", "rotoli di pasta brisée"], i: "pasta-brisee" },
+    { q: 3, n: ["porro medio (circa 230 g)", "porri medi (circa 230 g l'uno)"], i: "porri" },
+    { q: 30, u: "g", n: "burro", i: "burro" },
+    { q: 0.75, u: "cucchiaino", n: "sale", i: "sale" },
+    { q: 1, u: "cucchiaino", n: "foglioline di timo fresco", i: "erbe-fresche" },
+    { q: 3, n: ["uovo", "uova"] },
+    { q: 200, u: "ml", n: "panna fresca", i: "panna" },
+    { q: 40, u: "g", n: "parmigiano grattugiato", i: "formaggi" },
+    { q: 120, u: "g", n: "taleggio a cubetti", i: "formaggi" },
+    { q: 1, u: "pizzico", n: "noce moscata" }
+  ]}],
+  passi: [
+    "Taglia la parte bianca e verde chiaro dei porri a rondelle di mezzo centimetro e lavale in una ciotola d'acqua: la terra si nasconde tra gli strati.",
+    "Sciogli il burro in padella e aggiungi porri, sale e timo. Copri e {t:stufare|stufa} a fuoco basso per 20 minuti, mescolando ogni tanto. {t:tempo-del-sale|Il sale messo subito} fa uscire l'acqua: i porri devono diventare morbidi e dolci senza prendere colore.",
+    "Togli il coperchio e lascia evaporare il liquido per 5 minuti, poi fai intiepidire. I porri ancora umidi renderebbero il fondo molle.",
+    "Scalda il forno a 190 °C statico. Fodera uno stampo da 24 cm con la brisée, bucherella il fondo, coprilo con carta forno e legumi secchi come peso e cuoci 12 minuti: è la {t:cottura-in-bianco|cottura in bianco}. Poi togli carta e legumi.",
+    "Sbatti uova, panna, parmigiano, noce moscata e pepe. Distribuisci nel guscio porri e taleggio e versa sopra il composto.",
+    "Abbassa a 180 °C e cuoci per 30–35 minuti, finché il centro è rappreso e la superficie dorata.",
+    "Lascia riposare 10 minuti prima di tagliare, così le fette restano compatte."
+  ],
+  adattare: [
+    "I porri si possono stufare il giorno prima.",
+    "Il taleggio si può sostituire con gruviera o fontina.",
+    "Si serve bene con l'{r:insalata-radicchio-arance|insalata di radicchio, arance e noci}, che con il suo amaro e acido bilancia la torta."
+  ]
+},
+{
+  id: "burger-ceci-patate",
+  titolo: "Burger di ceci e patate",
+  categoria: "secondi", cucina: "italiana",
+  tecnica: "Dare struttura a un impasto vegetale",
+  tecniche: ["impasti-di-legumi", "spezie-nel-grasso", "calore-secco"],
+  tempi: { prep: "30 min", riposo: "30 min in frigo", cottura: "35 min (patate 25 min, burger 8 min)", totale: "circa 1 ora e 15 min" },
+  porzioni: { n: 8, nome: ["burger", "burger"] },
+  abbinamenti: ["cavolfiore-arrosto", "salsa-yogurt-limone"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 480, u: "g", n: "ceci cotti sgocciolati (un barattolo ne dà circa 240 g)", i: "ceci" },
+    { q: 400, u: "g", n: "patate farinose", i: "patate" },
+    { q: 2, n: ["cipollotto", "cipollotti"], i: "cipolle" },
+    { q: 1, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { q: 1, u: "cucchiaino", n: "cumino in polvere", i: "cumino" },
+    { q: 1, u: "cucchiaino", n: "paprika (affumicata o dolce)", i: "paprika" },
+    { q: 0.5, u: "cucchiaino", n: "coriandolo in polvere", i: "coriandolo" },
+    { q: 3, u: "cucchiaio", n: "prezzemolo tritato", i: "erbe-fresche" },
+    { q: 1, n: ["scorza di limone", "scorze di limone"], i: "agrumi" },
+    { q: 40, u: "g", n: "parmigiano grattugiato", i: "formaggi" },
+    { q: 1, n: ["uovo", "uova"] },
+    { q: 60, u: "g", n: "pangrattato per l'impasto", i: "pangrattato" },
+    { q: 40, u: "g", n: "pangrattato per impanare", i: "pangrattato" },
+    { q: 1, u: "cucchiaino", n: "sale", i: "sale" },
+    { n: "olio per cuocere", i: "olio-semi" },
+    { n: "panini da burger (facoltativi)" }
+  ]}],
+  passi: [
+    "Lessa le patate con la buccia finché sono tenere (circa 25 minuti), poi pelale e schiacciale. Il loro amido terrà insieme l'impasto.",
+    "Scola i ceci e asciugali bene con un canovaccio: meno acqua significa burger che non si sfaldano. Schiacciali con una forchetta, lasciando qualche pezzo intero.",
+    "Trita i cipollotti e appassiscili in padella con un filo d'olio per 3 minuti. Aggiungi cumino, paprika e coriandolo e mescola per 30 secondi: le spezie {t:spezie-nel-grasso|si attivano nel grasso}.",
+    "Mescola patate, ceci, cipollotti speziati, aglio grattugiato, prezzemolo, scorza di limone, parmigiano, uovo, il pangrattato per l'impasto e sale. Se l'impasto è troppo morbido, aggiungi altro pangrattato.",
+    "Forma 8 burger alti circa 1,5 cm, passali nel pangrattato rimasto e mettili in frigo per 30 minuti, così si rassodano. Intanto puoi preparare il {r:cavolfiore-arrosto|cavolfiore arrosto} e la {r:salsa-yogurt-limone|salsa allo yogurt}.",
+    "Cuoci i burger in padella antiaderente con 3 cucchiai di olio a fuoco medio, 4 minuti per lato. Non spostarli finché non si è formata la crosta.",
+    "Servi con il cavolfiore, la salsa, la scorza di limone e le erbe tritate."
+  ],
+  adattare: [
+    "I burger crudi si possono congelare dopo averli formati.",
+    "Stesso impasto, altre forme: polpette piccole in padella, oppure al forno a 200 °C per 20 minuti, girandole a metà."
+  ]
+},
+{
+  id: "curry-zucca-ceci",
+  titolo: "Curry di zucca e ceci al latte di cocco",
+  categoria: "secondi", cucina: "indiana",
+  tecnica: "Spezie a strati e brasatura in liquido",
+  tecniche: ["spezie-nel-grasso", "brasare", "soffritto", "acido-alla-fine"],
+  tempi: { prep: "15 min", cottura: "40 min", totale: "circa 1 ora (il riso cuoce in parallelo)" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  abbinamenti: ["riso-basmati"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 700, u: "g", n: "zucca delica pulita (una zucca intera da 1 kg ne dà circa 700 g)", i: "zucca" },
+    { q: 480, u: "g", n: "ceci cotti sgocciolati (un barattolo ne dà circa 240 g)", i: "ceci" },
+    { q: 1, n: ["cipolla dorata", "cipolle dorate"], i: "cipolle" },
+    { q: 3, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { q: 1, u: "cucchiaio", n: "zenzero fresco grattugiato", i: "zenzero" },
+    { q: 3, u: "cucchiaio", n: "olio di semi", i: "olio-semi" },
+    { q: 1, u: "cucchiaino", n: "semi di cumino", i: "cumino" },
+    { q: 1, u: "cucchiaino", n: "semi di senape", i: "semi-senape" },
+    { q: 1, u: "cucchiaino", n: "curcuma", i: "curcuma" },
+    { q: 2, u: "cucchiaino", n: "coriandolo in polvere", i: "coriandolo" },
+    { q: 0.5, u: "cucchiaino", n: "peperoncino in polvere", i: "peperoncino" },
+    { q: 200, u: "g", n: "polpa di pomodoro", i: "pomodoro" },
+    { q: 400, u: "ml", n: "latte di cocco" },
+    { q: 1, u: "cucchiaino", n: "sale", i: "sale" },
+    { q: 1.5, u: "cucchiaino", n: "garam masala", i: "garam-masala" },
+    { q: 100, u: "g", n: "spinaci freschi" },
+    { q: 1, n: ["lime", "lime"], i: "agrumi" },
+    { n: "coriandolo fresco (facoltativo)", i: "coriandolo" }
+  ]}],
+  passi: [
+    "Prepara il {r:riso-basmati|riso basmati}.",
+    "**Semi interi.** Scalda l'olio e aggiungi i semi di cumino e di senape. Quando la senape scoppietta (30–40 secondi) passa subito al passaggio successivo.",
+    "**Cipolla.** Aggiungi la cipolla tritata con un pizzico di sale e cuocila a fuoco medio finché è dorata (circa 9 minuti). Questa doratura è la base del sapore del curry, quindi non avere fretta.",
+    "**Aromi e polveri.** Aggiungi aglio tritato e zenzero e cuoci per 1 minuto. Poi unisci curcuma, coriandolo e peperoncino e mescola per 30 secondi: le spezie in polvere bruciano in fretta, quindi se attaccano aggiungi un goccio d'acqua.",
+    "**Pomodoro.** Versa la polpa e cuoci per 5 minuti, finché si addensa e l'olio comincia a separarsi ai bordi: è il segnale che la base è pronta.",
+    "**{t:brasare|Brasa}.** Aggiungi la zucca a cubi di 2 cm, i ceci, il latte di cocco, 100 ml d'acqua e il sale. Copri e cuoci a fuoco dolce per 20 minuti, finché la zucca è tenera ma ancora intera.",
+    "**Aromi finali.** Spegni il fuoco e aggiungi garam masala e spinaci, mescolando finché appassiscono. Il garam masala va messo alla fine perché i suoi profumi più delicati si perdono con la cottura lunga.",
+    "**Assaggia e servi.** Aggiungi il succo di lime e {t:equilibrio-dei-sapori|correggi di sale o di lime} finché i sapori ti sembrano equilibrati. Servi sul riso con il coriandolo fresco."
+  ],
+  adattare: [
+    "Per un curry poco piccante, dimezza o togli il peperoncino: le altre spezie bastano a dare profumo.",
+    "Il giorno dopo è ancora più buono.",
+    "Al posto della zucca (che a casa non fa impazzire) vanno bene cavolfiore, patate dolci o melanzane; il cumino si può ridurre a metà."
+  ]
+},
+{
+  id: "tacos-ceci",
+  titolo: "Tacos di ceci croccanti con cipolla in salamoia e crema al lime",
+  categoria: "secondi", cucina: "messicana",
+  tecnica: "Salamoia veloce e ceci croccanti in padella · nuovo sapore: cucina messicana",
+  tecniche: ["salamoia", "calore-secco", "spezie-nel-grasso", "equilibrio-dei-sapori"],
+  tempi: { prep: "20 min", riposo: "30 min per la salamoia (nel frattempo cuoci i ceci)", cottura: "15 min", totale: "circa 45 min" },
+  porzioni: { n: 4, nome: ["persona (3 tacos)", "persone (3 tacos a testa)"] },
+  principio: "Un taco riuscito è fatto di contrasti. Caldo e freddo, croccante e morbido, grasso e acido stanno nello stesso morso.",
+  abbinamenti: ["cipolla-in-salamoia"],
+  gruppi: [
+    { titolo: "Per i ceci", voci: [
+      { q: 480, u: "g", n: "ceci cotti sgocciolati (un barattolo ne dà circa 240 g)", i: "ceci" },
+      { q: 3, u: "cucchiaio", n: "olio di semi", i: "olio-semi" },
+      { q: 1, u: "cucchiaino", n: "paprika dolce", i: "paprika" },
+      { q: 0.5, u: "cucchiaino", n: "paprika piccante", i: "paprika" },
+      { q: 0.5, u: "cucchiaino", n: "cumino (semi pestati)", i: "cumino" },
+      { q: 1, u: "cucchiaino", n: "origano secco", i: "erbe-fresche" },
+      { q: 1, n: ["lime", "lime"], i: "agrumi" }
+    ]},
+    { titolo: "Per servire", voci: [
+      { q: 12, n: ["tortilla piccola (di mais o di grano)", "tortillas piccole (di mais o di grano)"], i: "pani-piatti" },
+      { n: "cipolla rossa in salamoia (ricetta a parte)" },
+      { q: 200, u: "g", n: "yogurt greco", i: "yogurt-greco" },
+      { q: 1, n: ["lime", "lime"], i: "agrumi" },
+      { q: 0.25, n: ["cavolo cappuccio", "cavoli cappucci"], i: "cavolo-cappuccio" },
+      { q: 1, n: ["mazzetto di coriandolo fresco", "mazzetti di coriandolo fresco"], i: "coriandolo" },
+      { q: 80, u: "g", n: "feta", i: "feta" },
+      { q: 1, n: ["avocado (facoltativo)", "avocado (facoltativi)"] }
+    ]}
+  ],
+  passi: [
+    "**Prepara per prima la {r:cipolla-in-salamoia|cipolla in salamoia}**, perché le serve mezz'ora.",
+    "**Asciuga i ceci con molta cura e togli le pellicine che si staccano da sole.** L'acqua rimasta li farebbe {t:calore-secco|cuocere a vapore} invece di renderli croccanti.",
+    "**Rosolali in padella larga con l'olio, a fuoco medio-alto, per 10–12 minuti, scuotendo ogni tanto.** Mettili in un solo strato e tieni un coperchio appoggiato di traverso, perché scoppiettano. Sono pronti quando sono dorati e suonano secchi muovendo la padella.",
+    "**Abbassa il fuoco e aggiungi paprika, cumino e origano per 30 secondi, poi sala.** Le spezie in polvere vanno alla fine: messe con 10 minuti di fuoco brucerebbero e diventerebbero amare. Completa con la scorza del lime.",
+    "**Prepara la crema:** yogurt, scorza e succo di un lime, un pizzico di sale.",
+    "**Taglia il cavolo a striscioline sottilissime**, il più fini possibile. Se vuoi, 10 minuti prima di servire condiscilo con un pizzico di sale e un po' di succo di lime: si ammorbidisce appena restando croccante, e arriva già condito. Taglia l'avocado a fette.",
+    "**Scalda le tortillas in padella asciutta per 30 secondi per lato**, finché compaiono macchie dorate. Tienile avvolte in un canovaccio: il vapore le mantiene morbide.",
+    "**Componi i tacos in quest'ordine:** tortilla piegata a U (se quelle di mais si rompono, due sovrapposte); cavolo come base, che protegge la tortilla dai liquidi; circa 2 cucchiai di ceci; avocado; pochi anelli di cipolla ben scolata; crema al lime a filo; feta sbriciolata con le dita (poca, sala già lei); coriandolo e una spruzzata di lime."
+  ],
+  adattare: [
+    "**Non riempirli troppo:** un taco si mangia con le mani in tre o quattro morsi; se è troppo pieno si apre.",
+    "**In famiglia:** tortillas calde in un canovaccio e ingredienti in ciotole separate, così ognuno compone i suoi tacos ed evita quello che non ama.",
+    "**Altri ripieni:** funghi saltati, {r:cavolfiore-arrosto|cavolfiore arrosto}, oppure carne: il resto del taco non cambia.",
+    "**Il {i:coriandolo|coriandolo fresco}** divide: per motivi genetici ad alcune persone sa di sapone. Se a casa non piace, usa prezzemolo con un po' di menta."
+  ]
+},
+{
+  id: "falafel-ceci-piselli",
+  titolo: "Falafel di ceci e piselli con insalata al sumac",
+  categoria: "secondi", cucina: "mediorientale",
+  tecnica: "Frittura e impasti con legumi crudi · nuovo sapore: cucina mediorientale",
+  tecniche: ["frittura", "impasti-di-legumi", "acido-alla-fine"],
+  tempi: { ammollo: "12–24 ore, dalla sera prima", prep: "25 min", riposo: "30–60 min in frigo", cottura: "20 min di frittura", totale: "il giorno stesso circa 1 ora e 15 min" },
+  porzioni: { n: 4, nome: ["persona (circa 6 falafel)", "persone (circa 6 falafel a testa)"] },
+  principio: "I falafel si fanno con ceci secchi ammollati, mai cotti. L'amido crudo dei ceci, scaldato nell'olio, gelatinizza e tiene insieme la polpetta. I ceci cotti hanno l'amido già gelatinizzato e molta acqua: l'impasto si sfalda e assorbe olio.",
+  abbinamenti: ["salsa-tahina-limone"],
+  gruppi: [
+    { titolo: "Per i falafel", voci: [
+      { q: 250, u: "g", n: "ceci secchi (non in barattolo)", i: "ceci" },
+      { q: 150, u: "g", n: "piselli surgelati, scongelati e asciugati", i: "piselli" },
+      { q: 0.5, n: ["cipolla", "cipolle"], i: "cipolle" },
+      { q: 2, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+      { q: 30, u: "g", n: "prezzemolo (un mazzo è circa 30 g)", i: "erbe-fresche" },
+      { q: 20, u: "g", n: "coriandolo fresco (o menta)", i: "coriandolo" },
+      { q: 0.5, u: "cucchiaino", n: "cumino (semi pestati)", i: "cumino" },
+      { q: 1, u: "cucchiaino", n: "coriandolo in polvere", i: "coriandolo" },
+      { q: 1, u: "cucchiaino", n: "sale", i: "sale" },
+      { q: 0.5, u: "cucchiaino", n: "bicarbonato", i: "lievitanti" },
+      { q: 2, u: "cucchiaio", n: "farina di ceci (solo se serve)", i: "ceci" },
+      { q: 1, u: "l", n: "olio di semi di arachide per friggere (o di girasole, da usare una sola volta)", i: "olio-semi" }
+    ]},
+    { titolo: "Per servire", voci: [
+      { n: "salsa tahina al limone (ricetta a parte)" },
+      { q: 4, n: ["pane pita", "pane pita"], i: "pani-piatti" },
+      { q: 1, n: ["cetriolo", "cetrioli"] },
+      { q: 0.25, n: ["cavolo cappuccio", "cavoli cappucci"], i: "cavolo-cappuccio" },
+      { q: 0.5, n: ["cipolla rossa", "cipolle rosse"], i: "cipolle" },
+      { q: 1, u: "cucchiaino", n: "sumac", i: "sumac" },
+      { q: 1, n: ["limone", "limoni"], i: "agrumi" },
+      { n: "olio extravergine", i: "olio-evo" }
+    ]}
+  ],
+  passi: [
+    "**Metti i ceci in ammollo in abbondante acqua fredda per 12–24 ore.** Raddoppiano di volume. Il giorno dopo scolali e asciugali bene.",
+    "**Trita nel mixer a brevi impulsi ceci, piselli, cipolla, aglio, erbe, spezie e sale.** Ti serve una grana simile alla sabbia bagnata, non una crema: la grana grossa dà un interno arioso e una crosta croccante, la crema dà falafel gommosi. I piselli aggiungono dolcezza e colore.",
+    "**Fai riposare l'impasto in frigo per 30–60 minuti.** L'amido assorbe l'umidità e l'impasto si compatta.",
+    "**Aggiungi il bicarbonato e fai la prova.** Il {i:lievitanti|bicarbonato} col calore libera bollicine di gas che rendono l'interno soffice. Stringi una pallina in mano: se tiene, va bene; se si sbriciola, aggiungi un po' di farina di ceci.",
+    "**Forma polpette di 3–4 cm e schiacciale leggermente.** Più sono piatte, più cuociono in modo uniforme.",
+    "**Scalda l'olio a 175–180 °C in una pentola alta, con almeno 5 cm di olio.** Senza termometro: un pezzetto d'impasto deve fare subito bollicine vivaci e risalire in 2–3 secondi. Sotto i 160 °C i falafel assorbono olio e diventano unti; sopra i 190 °C bruciano fuori e restano crudi dentro. Vedi {t:frittura|frittura}.",
+    "**Friggine pochi alla volta per 3–4 minuti, finché sono marrone scuro.** Ogni polpetta fredda abbassa la temperatura dell'olio, quindi una pentola troppo piena li fa cuocere male.",
+    "**Scolali su una griglia o su carta e salali subito,** mentre l'olio in superficie fa ancora aderire il sale.",
+    "**Prepara l'insalata:** cetriolo, cavolo e cipolla a fettine sottili, con limone, olio, sale e {i:sumac|sumac}. Il sumac dà acidità senza aggiungere liquido.",
+    "**Servi nella pita con l'insalata e la {r:salsa-tahina-limone|salsa tahina}.**"
+  ],
+  adattare: [
+    "**Al forno:** spennellali d'olio e cuocili a 200 °C ventilato per 20–25 minuti, girandoli a metà. Vengono meno croccanti ma meno unti; vale anche per la friggitrice ad aria.",
+    "**Erbe:** se il coriandolo non piace, usa solo prezzemolo o prezzemolo e menta.",
+    "**Con i ceci in barattolo** i falafel non vengono: fai invece polpette in padella come i {r:burger-ceci-patate|burger di ceci}. Asciuga benissimo i ceci, aggiungi 3–4 cucchiai di farina di ceci o pangrattato e cuocile con poco olio invece di friggerle."
+  ]
+},
+{
+  id: "tofu-glassato-miso",
+  titolo: "Tofu croccante glassato al miso con zucchine",
+  categoria: "secondi", cucina: "giapponese",
+  tecnica: "Pressare, infarinare e glassare · nuovo sapore: miso, l'umami fermentato giapponese",
+  tecniche: ["tofu", "glassare", "saltare", "calore-secco"],
+  tempi: { prep: "10 min", riposo: "20–30 min di pressatura del tofu (nel frattempo prepari riso e glassa)", cottura: "20 min", totale: "circa 50 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  principio: "Il tofu ha poco sapore e molta acqua. Togliendo l'acqua diventa capace di rosolare e di assorbire i sapori come una spugna.",
+  abbinamenti: ["riso-basmati"],
+  gruppi: [
+    { titolo: "Per il tofu", voci: [
+      { q: 400, u: "g", n: "tofu compatto (extra firm)", i: "tofu" },
+      { q: 2, u: "cucchiaio", n: "amido di mais", i: "amido-mais" },
+      { q: 3, u: "cucchiaio", n: "olio di semi", i: "olio-semi" }
+    ]},
+    { titolo: "Per la glassa", voci: [
+      { q: 2, u: "cucchiaio", n: "miso bianco", i: "miso" },
+      { q: 2, u: "cucchiaio", n: "mirin (oppure 1 cucchiaio di zucchero e 1 di vino bianco)", i: "mirin" },
+      { q: 1, u: "cucchiaio", n: "salsa di soia", i: "salsa-soia" },
+      { q: 1, u: "cucchiaio", n: "aceto di riso (o 2 cucchiaini di aceto di vino bianco con un pizzico di zucchero)", i: "aceti" },
+      { q: 1, u: "cucchiaino", n: "miele o zucchero" },
+      { q: 1, u: "cucchiaino", n: "zenzero fresco grattugiato (facoltativo)", i: "zenzero" },
+      { q: 3, u: "cucchiaio", n: "acqua" }
+    ]},
+    { titolo: "Per servire", voci: [
+      { n: "riso basmati o jasmine (ricetta a parte)", i: "riso" },
+      { q: 2, n: ["zucchina", "zucchine"], i: "zucchine" },
+      { q: 1, u: "cucchiaino", n: "olio di sesamo tostato", i: "olio-sesamo" },
+      { q: 1, u: "cucchiaio", n: "semi di sesamo", i: "frutta-secca-semi" },
+      { q: 1, n: ["cipollotto", "cipollotti"], i: "cipolle" }
+    ]}
+  ],
+  passi: [
+    "**{t:tofu|Pressa il tofu} per 20–30 minuti.** Avvolgilo in un canovaccio e appoggiaci sopra una padella con qualche barattolo. Il tofu è per circa l'80% acqua: meno ne contiene, più rosola e assorbe la glassa.",
+    "**Prepara il {r:riso-basmati|riso}.**",
+    "**Taglia il tofu a cubi di 2 cm, salalo leggermente e rotolalo nell'amido di mais.** L'amido forma una pellicola sottile che in padella diventa crosta croccante e trattiene la glassa.",
+    "**Mescola gli ingredienti della glassa finché il miso è sciolto e assaggia.** Il {i:miso|miso} è una pasta di soia fermentata: salata, profonda, con un fondo quasi di formaggio stagionato. Il {i:mirin|mirin} è un vino di riso dolce che la bilancia.",
+    "**Rosola il tofu in padella antiaderente con l'olio, a fuoco medio-alto, in un solo strato.** Lascia ogni lato fermo per circa 3 minuti, finché si stacca da solo, poi gira con una pinza. In totale servono 10–12 minuti. Toglilo dalla padella.",
+    "**{t:saltare|Salta} le zucchine a mezzelune a fuoco alto per 4 minuti,** poi sala e condisci con l'olio di sesamo. Toglile.",
+    "**Abbassa il fuoco e versa la glassa in padella: deve bollire per 30–60 secondi,** finché diventa lucida e densa. Gli zuccheri del mirin caramellano in fretta e poi bruciano, quindi non allontanarti. Vedi {t:glassare|glassare}.",
+    "**Rimetti il tofu e mescolalo per 1 minuto,** finché è laccato.",
+    "**Servi sul riso con le zucchine, il sesamo e il cipollotto a rondelle.**"
+  ],
+  adattare: [
+    "**La glassa al miso** funziona su melanzane al forno, cavolfiore, salmone e pollo: cambia la base, resta la tecnica.",
+    "**Il miso avanzato** si conserva mesi in frigo. Con un cucchiaio sciolto in una tazza di brodo caldo ottieni una zuppa; non farlo bollire, perché perde aroma. Mescolato al burro, diventa un condimento per pasta o verdure.",
+    "**Con la salsa dei {r:noodles-saltati|noodles}** al posto della glassa ottieni tofu in stile cinese.",
+    "**Senza zenzero:** toglilo pure, non ha un ruolo strutturale; un po' di scorza di lime alla fine dà la stessa freschezza."
+  ]
+},
+
+/* ============================ CONTORNI ============================ */
+{
+  id: "rosti-patate",
+  titolo: "Rösti di patate",
+  categoria: "contorni", cucina: "svizzera",
+  tecnica: "Eliminare l'acqua per ottenere la crosta",
+  tecniche: ["calore-secco", "tempo-del-sale"],
+  tempi: { prep: "15 min (comprese due attese da 5 min)", cottura: "22 min", totale: "circa 40 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  principio: "La croccantezza dipende dall'acqua. Finché nella padella c'è acqua, la temperatura resta intorno ai 100 °C e le patate cuociono al vapore. Solo quando l'acqua se n'è andata la superficie supera i 140 °C e diventa dorata. Dosi per 1 rösti grande da 24–26 cm.",
+  abbinamenti: ["salsa-verde", "crema-peperoni-noci"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 800, u: "g", n: "patate a pasta gialla", i: "patate" },
+    { q: 1, n: ["cipolla piccola (facoltativa)", "cipolle piccole (facoltative)"], i: "cipolle" },
+    { q: 1, u: "cucchiaino", n: "foglioline di timo (facoltativo)", i: "erbe-fresche" },
+    { q: 1, u: "cucchiaino", n: "sale", i: "sale" },
+    { n: "pepe" },
+    { q: 30, u: "g", n: "burro", i: "burro" },
+    { q: 2, u: "cucchiaio", n: "olio di semi o extravergine", i: "olio-semi" },
+    { n: "sale in fiocchi per finire (facoltativo)", i: "sale" }
+  ]}],
+  passi: [
+    "**Grattugia le patate crude con i fori grossi, senza sciacquarle.** I fili spessi restano distinti e diventano croccanti; i fori fini darebbero una poltiglia. Non sciacquarle: in superficie c'è l'amido che terrà insieme il rösti.",
+    "**Sala e aspetta 5 minuti.** {t:tempo-del-sale|Il sale richiama acqua} dalle patate per osmosi, così dopo ne esce di più quando strizzi.",
+    "**Strizza forte in un canovaccio sopra una ciotola.** Torci finché non scende quasi più niente: di solito esce un bicchiere abbondante di liquido. È il passaggio più importante.",
+    "**Recupera l'amido.** Lascia riposare il liquido 5 minuti: sul fondo si deposita uno strato bianco. Versa via l'acqua e rimetti l'amido nelle patate. È il legante naturale, e così non serve aggiungere farina.",
+    "**Condisci.** Aggiungi la cipolla grattugiata e strizzata insieme alle patate, il timo e il pepe.",
+    "**Scalda burro e olio in padella antiaderente o di ferro, a fuoco medio.** Il burro dà sapore e colore, l'olio alza la temperatura a cui il grasso fuma: insieme non bruciano. La padella è pronta quando la schiuma del burro si calma.",
+    "**Stendi le patate e pressale.** Fai un disco alto circa 1,5 cm, compattando i bordi con una spatola. Un rösti compatto si gira senza rompersi.",
+    "**Cuoci 10–12 minuti senza toccarlo.** Il fuoco resta medio perché l'interno deve cuocere prima che l'esterno bruci. È pronto da girare quando i bordi sono dorati e, scuotendo la padella, il disco scivola da solo.",
+    "**Giralo con un piatto.** Fallo scivolare su un piatto, coprilo con un secondo piatto e capovolgi. Aggiungi un po' di grasso in padella e rimettilo dentro dalla parte cruda. Cuoci altri 10 minuti.",
+    "**Fallo riposare 1 minuto su una griglia o su carta assorbente.** Appoggiato su un piatto, il vapore che esce dal fondo lo ammorbidirebbe. Finisci con il sale in fiocchi."
+  ],
+  adattare: [
+    "**Rösti piccoli per i burger:** dischetti di 8–10 cm, 4–5 minuti per lato.",
+    "**Con altre verdure:** fino a un terzo delle patate può essere carota, zucca o sedano rapa grattugiati. Contengono più acqua e meno amido: strizzale con ancora più cura e aggiungi 1 cucchiaio di farina o di fecola.",
+    "**Come secondo:** con un uovo all'occhio di bue sopra, una salsa e un'insalata.",
+    "**Più morbido dentro:** usa patate lessate il giorno prima e raffreddate in frigo. L'amido cotto e poi raffreddato tiene bene la forma, e la crosta viene ugualmente.",
+    "**In anticipo:** cuocilo, poi rimettilo in forno a 200 °C per 10 minuti prima di servire, e torna croccante."
+  ]
+},
+{
+  id: "cavolfiore-arrosto",
+  titolo: "Cavolfiore arrosto con cumino e paprika",
+  categoria: "contorni", cucina: "mediorientale",
+  tecnica: "Arrostire a calore alto e attivare le spezie nel grasso",
+  tecniche: ["arrostire", "calore-secco", "spezie-nel-grasso"],
+  tempi: { prep: "10 min", cottura: "25 min", totale: "circa 35 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  abbinamenti: ["salsa-yogurt-limone", "burger-ceci-patate"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 1, n: ["cavolfiore grande", "cavolfiori grandi"], i: "cavolfiore" },
+    { q: 3, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 1, u: "cucchiaino", n: "semi di cumino", i: "cumino" },
+    { q: 1, u: "cucchiaino", n: "paprika (affumicata o dolce)", i: "paprika" },
+    { q: 0.75, u: "cucchiaino", n: "sale", i: "sale" },
+    { n: "scorza di limone ed erbe tritate (prezzemolo o menta) per finire", i: "erbe-fresche" }
+  ]}],
+  passi: [
+    "**Scalda il forno a 220 °C ventilato con dentro la teglia vuota.** La teglia già calda fa partire subito la doratura.",
+    "**Dividi il cavolfiore in cimette di misura simile, lasciando almeno un lato piatto.** Più superficie a contatto con la teglia significa più crosticina. Asciugale bene.",
+    "**Attiva le spezie.** Scalda l'olio con i semi di cumino per circa 40 secondi, finché profumano. Togli dal fuoco e aggiungi la paprika: brucia facilmente, per questo va a fuoco spento.",
+    "**Condisci e inforna.** Mescola le cimette con l'olio speziato e il sale e stendile sulla teglia calda in un solo strato, senza ammassarle, con il lato piatto verso il basso.",
+    "**Arrostisci per circa 25 minuti, girando una volta a metà.** Sono pronte quando i bordi sono bruniti e l'interno è tenero ma non molle.",
+    "**Servi con la {r:salsa-yogurt-limone|salsa allo yogurt}**, la scorza di limone e le erbe. Assaggia: se il sapore ti sembra piatto, aggiungi sale o limone."
+  ],
+  adattare: [
+    "**Esperimento:** cuoci metà delle cimette ammassate e metà ben distanziate. Vedrai la differenza tra verdura cotta al vapore e verdura arrostita.",
+    "**Altri profili:** curry e cocco, oppure rosmarino e parmigiano. La tecnica resta la stessa.",
+    "**Con poco cumino:** dimezzalo, o sostituiscilo con semi di finocchio o coriandolo."
+  ]
+},
+{
+  id: "insalata-radicchio-arance",
+  titolo: "Insalata di radicchio, arance e noci",
+  categoria: "contorni", cucina: "italiana",
+  tecnica: "Bilanciare un piatto crudo: amaro, dolce, acido e grasso",
+  tecniche: ["equilibrio-dei-sapori", "emulsioni", "tostare"],
+  tempi: { prep: "20 min", totale: "circa 20 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  abbinamenti: ["torta-salata-porri"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 1, n: ["cespo di radicchio (tardivo o Chioggia)", "cespi di radicchio"], i: "radicchio" },
+    { q: 2, n: ["arancia", "arance"], i: "agrumi" },
+    { q: 50, u: "g", n: "gherigli di noce", i: "frutta-secca-semi" },
+    { q: 3, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 1, u: "cucchiaio", n: "aceto di vino rosso", i: "aceti" },
+    { n: "sale" }
+  ]}],
+  passi: [
+    "Taglia il radicchio a strisce e lascialo 10 minuti in acqua fredda: diventa più croccante e un po' meno amaro. Poi asciugalo bene.",
+    "Pela le arance al vivo, togliendo anche la pellicina bianca, e ricava gli spicchi sopra una ciotola, così raccogli il succo.",
+    "{t:tostare|Tosta le noci} in padella asciutta per 3 minuti.",
+    "Emulsiona 2 cucchiai del succo raccolto con aceto, olio e un pizzico di sale.",
+    "Condisci il radicchio e unisci arance e noci. {t:equilibrio-dei-sapori|Assaggia}: se è troppo amaro aggiungi arancia, se è piatto aggiungi aceto o sale."
+  ],
+  adattare: [
+    "Se a casa preferiscono sapori meno amari, usa metà radicchio e metà songino.",
+    "Per un condimento più stabile usa la {r:vinaigrette-senape|vinaigrette alla senape} con un po' di succo d'arancia."
+  ]
+},
+
+/* ============================ SALSE ============================ */
+{
+  id: "salsa-yogurt-limone",
+  titolo: "Salsa allo yogurt, limone e aglio",
+  categoria: "salse", cucina: "mediorientale",
+  tecnica: "Salsa fredda: grasso, acido e sale in equilibrio",
+  tecniche: ["equilibrio-dei-sapori"],
+  tempi: { prep: "5 min", totale: "5 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  abbinamenti: ["cavolfiore-arrosto", "burger-ceci-patate"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 250, u: "g", n: "yogurt greco", i: "yogurt-greco" },
+    { q: 0.5, n: ["limone (succo)", "limoni (succo)"], i: "agrumi" },
+    { q: 1, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { n: "sale" },
+    { n: "menta o prezzemolo tritati (facoltativi)", i: "erbe-fresche" }
+  ]}],
+  passi: [
+    "Mescola yogurt, succo di limone e aglio grattugiato con un pizzico di sale.",
+    "Assaggia: deve essere fresca e leggermente acida. Aggiungi le erbe se vuoi."
+  ],
+  adattare: [
+    "Serve sia per i burger sia per le verdure arrosto. Con aneto e cetriolo grattugiato e strizzato diventa una salsa tipo tzatziki."
+  ]
+},
+{
+  id: "salsa-tahina-limone",
+  titolo: "Salsa tahina al limone",
+  categoria: "salse", cucina: "mediorientale",
+  tecnica: "Un'emulsione che prima si blocca e poi si scioglie",
+  tecniche: ["emulsioni"],
+  tempi: { prep: "5 min", totale: "5 min" },
+  porzioni: { n: 1, nome: ["dose (circa 250 ml)", "dosi"] },
+  conserva: "5 giorni in frigo",
+  abbinamenti: ["falafel-ceci-piselli", "burger-ceci-patate", "rosti-patate"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 100, u: "g", n: "tahina (crema di sesamo)", i: "tahina" },
+    { q: 1, n: ["limone (succo)", "limoni (succo)"], i: "agrumi" },
+    { q: 1, n: ["spicchio d'aglio piccolo, grattugiato", "spicchi d'aglio piccoli, grattugiati"], i: "aglio" },
+    { q: 90, u: "ml", n: "acqua fredda (dose indicativa: aggiungila finché è cremosa)" },
+    { q: 0.5, u: "cucchiaino", n: "sale", i: "sale" }
+  ]}],
+  passi: [
+    "Mescola tahina, limone, aglio e sale. La salsa diventerà densa e granulosa, quasi impazzita: è normale. Le particelle di sesamo assorbono il poco liquido e si legano tra loro.",
+    "Aggiungi l'acqua un cucchiaio alla volta, sbattendo con la frusta. A un certo punto la salsa diventa liscia, chiara e cremosa: l'acqua in più separa le particelle e l'olio del sesamo si disperde in modo uniforme.",
+    "Assaggia e regola: se è amarognola aggiungi limone e sale."
+  ],
+  adattare: [
+    "Più densa per i burger, più liquida per condire le insalate.",
+    "Puoi aggiungere cumino tostato, prezzemolo tritato o 2 cucchiai di yogurt per una versione più morbida.",
+    "In frigo si addensa: basta allungarla con un goccio d'acqua."
+  ]
+},
+{
+  id: "salsa-verde",
+  titolo: "Salsa verde",
+  categoria: "salse", cucina: "italiana",
+  tecnica: "Un'erba fresca sostenuta da acido, sale e un legante",
+  tecniche: ["emulsioni", "equilibrio-dei-sapori"],
+  tempi: { prep: "10 min", riposo: "30 min", totale: "40 min" },
+  porzioni: { n: 1, nome: ["dose (circa 150 ml)", "dosi"] },
+  conserva: "3 giorni in frigo",
+  abbinamenti: ["rosti-patate", "burger-ceci-patate"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 40, u: "g", n: "foglie di prezzemolo (un mazzo grande ne dà circa 40 g)", i: "erbe-fresche" },
+    { q: 1, u: "cucchiaio", n: "capperi sotto sale, sciacquati", i: "acciughe-capperi" },
+    { q: 2, n: ["filetto di acciuga (facoltativo)", "filetti di acciuga (facoltativi)"], i: "acciughe-capperi" },
+    { q: 0.5, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { q: 20, u: "g", n: "mollica di pane raffermo" },
+    { q: 1, u: "cucchiaio", n: "aceto di vino bianco", i: "aceti" },
+    { q: 100, u: "ml", n: "olio extravergine", i: "olio-evo" }
+  ]}],
+  passi: [
+    "Bagna la mollica con l'aceto. Il pane dà corpo e tiene insieme olio ed erbe, così la salsa non si separa.",
+    "Trita prezzemolo, capperi, acciughe e aglio a coltello, oppure nel mixer a brevi impulsi. Il mixer lasciato andare scalda e annerisce le foglie, e la salsa diventa amara.",
+    "Unisci la mollica strizzata e versa l'olio a filo, mescolando.",
+    "Lasciala riposare 30 minuti prima di servirla, così i sapori si amalgamano. Assaggia: deve essere sapida e acidula, perché va su cibi neutri."
+  ],
+  adattare: [
+    "Senza acciughe aumenta i capperi, che danno comunque sapidità.",
+    "Puoi sostituire metà del prezzemolo con menta o basilico.",
+    "Con un tuorlo sodo schiacciato diventa più cremosa."
+  ]
+},
+{
+  id: "crema-peperoni-noci",
+  titolo: "Crema di peperoni arrostiti e noci",
+  categoria: "salse", cucina: "mediorientale",
+  tecnica: "Dare corpo con frutta secca e pane, bilanciare il dolce con l'acido",
+  tecniche: ["tostare", "equilibrio-dei-sapori"],
+  tempi: { prep: "10 min, compresa la tostatura delle noci", totale: "10 min" },
+  porzioni: { n: 1, nome: ["dose (circa 350 g)", "dosi"] },
+  conserva: "5 giorni in frigo",
+  abbinamenti: ["burger-ceci-patate", "rosti-patate"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 250, u: "g", n: "peperoni arrostiti (in vasetto, sgocciolati)" },
+    { q: 60, u: "g", n: "noci", i: "frutta-secca-semi" },
+    { q: 25, u: "g", n: "pangrattato", i: "pangrattato" },
+    { q: 1, n: ["spicchio d'aglio", "spicchi d'aglio"], i: "aglio" },
+    { q: 1, u: "cucchiaino", n: "semi di cumino, tostati e pestati", i: "cumino" },
+    { q: 1, u: "cucchiaino", n: "paprika dolce (più 1 pizzico di piccante)", i: "paprika" },
+    { q: 1, u: "cucchiaio", n: "succo di limone", i: "agrumi" },
+    { q: 1, u: "cucchiaino", n: "miele" },
+    { q: 3, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { n: "sale" }
+  ]}],
+  passi: [
+    "{t:tostare|Tosta le noci} in padella asciutta per 3–4 minuti, finché profumano. Il calore libera gli oli e ne toglie il sapore crudo.",
+    "Frulla tutto fino a una crema granulosa. Noci e pangrattato assorbono l'acqua dei peperoni e danno consistenza.",
+    "Assaggia e bilancia: il peperone è dolce, quindi deve sentirsi l'acido del limone. Se è piatta aggiungi sale e limone; se è aspra, un po' di miele."
+  ],
+  adattare: [
+    "Più pangrattato la rende spalmabile nei panini, un po' d'acqua la trasforma in condimento.",
+    "Con peperoni freschi: arrostiscili in forno a 220 °C finché la pelle si annerisce, chiudili in una ciotola coperta per 10 minuti e pelali.",
+    "Con poco cumino: dimezzalo, la paprika regge da sola."
+  ]
+},
+{
+  id: "vinaigrette-senape",
+  titolo: "Vinaigrette alla senape",
+  categoria: "salse", cucina: "francese",
+  tecnica: "Un'emulsione stabilizzata: 3 parti di olio, 1 di acido",
+  tecniche: ["emulsioni", "equilibrio-dei-sapori"],
+  tempi: { prep: "3 min", totale: "3 min" },
+  porzioni: { n: 1, nome: ["dose (per un'insalata da 4)", "dosi"] },
+  conserva: "1 settimana in frigo",
+  abbinamenti: ["insalata-radicchio-arance"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 1, u: "cucchiaino", n: "senape di Digione", i: "senape" },
+    { q: 1, u: "cucchiaio", n: "aceto (di vino o di mele) o succo di limone", i: "aceti" },
+    { q: 3, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+    { q: 1, u: "pizzico", n: "sale e pepe" },
+    { q: 0.5, u: "cucchiaino", n: "miele (facoltativo)" }
+  ]}],
+  passi: [
+    "Sciogli il sale nell'aceto prima di aggiungere l'olio. Il sale si scioglie nell'acqua e non nell'olio: messo dopo, resta in granelli.",
+    "Aggiungi senape e miele e mescola.",
+    "Versa l'olio a filo sbattendo con una forchetta, oppure agita tutto in un barattolo chiuso. La senape fa da emulsionante: tiene le goccioline di olio sospese nell'aceto, così la vinaigrette resta cremosa invece di separarsi."
+  ],
+  adattare: [
+    "Con insalate amare come il radicchio aumenta il dolce (miele, succo d'arancia).",
+    "Con lattughe delicate riduci l'acido a 1 parte su 4.",
+    "Con le noci prova metà olio di noci.",
+    "Una vinaigrette ben salata e acida fa sembrare saporita anche un'insalata semplice."
+  ]
+},
+
+/* ============================ BASI ============================ */
+{
+  id: "riso-basmati",
+  titolo: "Riso basmati per assorbimento",
+  categoria: "basi", cucina: "indiana",
+  tecnica: "Cottura per assorbimento: tutta l'acqua finisce nel chicco",
+  tecniche: ["cuocere-il-riso"],
+  tempi: { prep: "3 min", cottura: "12 min", riposo: "10 min", totale: "circa 25 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  abbinamenti: ["curry-zucca-ceci", "tofu-glassato-miso"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 300, u: "g", n: "riso basmati (o jasmine)", i: "riso" },
+    { q: 450, u: "ml", n: "acqua" },
+    { q: 1, u: "pizzico", n: "sale", i: "sale" }
+  ]}],
+  passi: [
+    "**Sciacqua il riso sotto l'acqua corrente finché l'acqua esce limpida.** Così togli l'amido in superficie e i chicchi restano separati.",
+    "**Mettilo in pentola con l'acqua e il sale, porta a bollore, poi copri e cuoci a fuoco minimo per 12 minuti.**",
+    "**Spegni e lascia riposare 10 minuti senza aprire.** Il vapore finisce la cottura in modo uniforme. Sgrana con una forchetta prima di servire."
+  ],
+  adattare: [
+    "Il rapporto è 1 parte di riso e 1,5 di acqua in peso. Per il jasmine va bene lo stesso rapporto.",
+    "Riso avanzato, tenuto in frigo, è perfetto il giorno dopo per il riso saltato."
+  ]
+},
+{
+  id: "cipolla-in-salamoia",
+  titolo: "Cipolla rossa in salamoia veloce",
+  categoria: "basi", cucina: "messicana",
+  tecnica: "Salamoia veloce: l'acido “cuoce” senza fuoco",
+  tecniche: ["salamoia"],
+  tempi: { prep: "10 min", riposo: "30–60 min", totale: "circa 40 min" },
+  porzioni: { n: 1, nome: ["barattolo", "barattoli"] },
+  conserva: "circa 2 settimane in frigo, sempre coperta dal liquido",
+  abbinamenti: ["tacos-ceci", "burger-ceci-patate"],
+  gruppi: [{ titolo: "Ingredienti", voci: [
+    { q: 1, n: ["cipolla rossa grande", "cipolle rosse grandi"], i: "cipolle" },
+    { q: 120, u: "ml", n: "aceto di mele (o di vino bianco)", i: "aceti" },
+    { q: 120, u: "ml", n: "acqua" },
+    { q: 1, u: "cucchiaio", n: "zucchero" },
+    { q: 1, u: "cucchiaino", n: "sale", i: "sale" }
+  ]}],
+  passi: [
+    "**Affetta la cipolla sottilissima** e mettila in un barattolo o in una ciotola.",
+    "**Scalda leggermente aceto, acqua, zucchero e sale** finché si sciolgono: non serve che bolla.",
+    "**Versa la salamoia ancora calda sulla cipolla.** Non va cotta: l'acido scioglie pian piano le pareti delle cellule e attenua i composti solforati che la rendono pungente, il calore accelera il processo nei primi minuti, e intanto sale e zucchero penetrano dentro. Cotta diventerebbe molle.",
+    "**Controlla che sia tutta coperta.** Se spunta fuori, schiacciala o appoggiaci sopra un piattino. Nei primi minuti rilascia acqua e si affloscia, poi resta sommersa da sola.",
+    "**Lasciala a temperatura ambiente per almeno 30 minuti, meglio un'ora**, coperta con un piattino o con della pellicola (non serve chiuderla ermeticamente). È pronta quando è fucsia brillante: i pigmenti della cipolla rossa cambiano colore con l'acido.",
+    "**Gli avanzi vanno in un barattolo chiuso in frigo**, sempre coperti dal liquido: chiuso, perché l'odore passerebbe agli altri cibi."
+  ],
+  adattare: [
+    "Con l'aceto di vino rosso, più aggressivo, aggiungi un cucchiaino di zucchero in più.",
+    "La stessa salamoia funziona con carote, ravanelli e cetrioli.",
+    "Col tempo diventa più morbida e più acida. Ravviva burger, insalate e panini."
+  ]
+},
+
+/* ============================ DOLCI ============================ */
+{
+  id: "sachertorte-mini",
+  titolo: "Sachertorte mini vegetali (senza uova, burro e latticini)",
+  categoria: "dolci", cucina: "austriaca",
+  tecnica: "Impasto vegetale non montato, cottura in due infornate, ganache",
+  tecniche: ["impasti-dolci-senza-uova", "ganache"],
+  tempi: { prep: "30 min", cottura: "2 infornate da 20–25 min", riposo: "raffreddamento completo, poi almeno 1 ora in frigo", totale: "circa 3 ore" },
+  porzioni: { n: 12, nome: ["tortina", "tortine"] },
+  principio: "Ricetta originale per 12 tortine nello “stampo furbo” (stampo da cupcake con centro rialzato, che crea già la conca per la confettura). Qui le dosi sono ×1,5, per 12 tortine nei miei stampi: stampo in silicone da 6 cavità tipo muffin grandi, fondo piatto, SENZA centro rialzato, quindi due infornate da 6. Regola: se una cavità contiene meno di 100 ml d'acqua bastano le dosi originali; se ne contiene 120–130 ml o più, ×1,5. Tra parentesi le dosi originali.",
+  fonte: { testo: "Chiarapassion, “Sachertorte mini”", url: "https://www.chiarapassion.com/2024/12/sachertorte-mini.html" },
+  gruppi: [
+    { titolo: "Base", voci: [
+      { q: 270, u: "g", n: "farina 00 (orig. 180 g)" },
+      { q: 225, u: "g", n: "zucchero (orig. 150 g)" },
+      { q: 45, u: "g", n: "cacao amaro (orig. 30 g)", i: "cioccolato-cacao" },
+      { q: 12, u: "g", n: "lievito per dolci (orig. 8 g)", i: "lievitanti" },
+      { q: 1, u: "pizzico", n: "sale" },
+      { q: 360, u: "g", n: "latte vegetale (orig. 240 g); va bene Alpro Barista Avena, un po' più grassa, rende la base leggermente più morbida", i: "latte-vegetale" },
+      { q: 50, u: "g", n: "olio di semi o di oliva delicato (orig. 35 g)", i: "olio-semi" }
+    ]},
+    { titolo: "Farcia", voci: [
+      { q: 150, u: "g", n: "confettura di albicocche (orig. 100 g), passata al colino dopo averla scaldata con un cucchiaio d'acqua", i: "confettura" },
+      { n: "in alternativa: confettura di frutti di bosco (ottima col fondente, più acidula; passala al colino se ha semi)", i: "confettura" }
+    ]},
+    { titolo: "Ganache", voci: [
+      { q: 180, u: "g", n: "cioccolato fondente di buona qualità, senza latte in etichetta (orig. 120 g)", i: "cioccolato-cacao" },
+      { q: 180, u: "g", n: "panna vegetale da montare NON zuccherata (orig. 120 g)", i: "panna" }
+    ]}
+  ],
+  passi: [
+    "Mescola tutti i secchi (farina setacciata, cacao, zucchero, lievito, sale) e DIVIDILI A METÀ. Il {i:lievitanti|lievito} parte appena è bagnato: un impasto lasciato ad aspettare la seconda infornata cresce meno, quindi i liquidi si aggiungono a ogni metà solo quando sei pronto a infornarla (180 g di latte + 25 g di olio per metà).",
+    "Frusta A MANO, non elettrica: l'impasto va solo amalgamato, non montato. Lavorarlo troppo sviluppa il glutine e le tortine vengono gommose e con buchi. Basta circa 1 minuto, fino a che non si vede più farina asciutta.",
+    "Non serve versare olio e latte a filo (non c'è niente da emulsionare). Per evitare i grumi di cacao, versali in 2–3 aggiunte mescolando dal centro, oppure mescola prima latte e olio insieme.",
+    "Ungi lo stampo e riempi le cavità per 2/3, così c'è spazio per la crescita.",
+    "Forno statico preriscaldato a 170 °C per 20–25 minuti (più dei 15 della ricetta originale, perché le tortine sono più grosse). Prova stecchino dal minuto 18. La temperatura moderata fa crescere le tortine in modo uniforme, senza una cupola che si crepa.",
+    "Lasciale 10 minuti nello stampo (da calde sono fragili, in quel tempo la struttura si assesta), poi sformale su una griglia, così il vapore esce e il fondo non si inumidisce. Falle raffreddare del tutto.",
+    "Tra un'infornata e l'altra raffredda lo stampo sotto l'acqua fredda, asciugalo e ungilo di nuovo: in uno stampo caldo i bordi cuociono prima del resto e le tortine crescono storte.",
+    "Siccome lo stampo non ha il centro rialzato: taglia la cupoletta per pareggiare, CAPOVOLGI la tortina (il fondo piatto diventa la parte di sopra, più regolare, e il medaglione viene più pulito) e scava una conca con un cucchiaino o uno scavino. Riempila con un cucchiaino di confettura.",
+    "{t:ganache|Ganache}, UNA sola per tutte e 12, alla fine: porta la panna a bollore, togli dal fuoco, aggiungi il cioccolato tritato, aspetta 1 minuto e mescola piano con una spatola (mescolando piano non entra aria, che renderebbe il medaglione opaco e con bollicine) finché è liscia.",
+    "Lascia intiepidire la ganache circa 20 minuti, finché è leggermente cremosa: troppo calda cola dai bordi, troppo fredda non si stende. Le tortine devono essere completamente fredde. Versala al centro e lasciala allargare da sola: si forma il medaglione.",
+    "In frigo per almeno 1 ora per far rassodare. Se fai gusti diversi, segna quelle ai frutti di bosco (con un lampone o un pezzetto di cioccolato)."
+  ],
+  extra: [
+    { titolo: "Organizzazione delle infornate", testo: [
+      "Prima infornata → sforna, raffredda e ungi lo stampo → secondo impasto e infornata → intanto pareggia, scava e farcisci le prime 6 → quando tutte sono fredde, ganache e copertura."
+    ]},
+    { titolo: "La ganache", testo: [
+      "Rapporto 1:1 = medaglione morbido e fondente; più cioccolato (fino a circa 2:1) = più sodo.",
+      "La bevanda vegetale NON sostituisce la panna nella ganache: troppo liquida e magra, non si rapprende.",
+      "Variante non vegetale: panna fresca (35% di grassi); viene più ricca e morbida, se serve aumenta il cioccolato a 200–220 g."
+    ]},
+    { titolo: "Conservazione", testo: [
+      "Versione con panna vegetale: 2–3 giorni a temperatura ambiente in un porta torta, oppure 4–5 giorni in frigo.",
+      "Con panna fresca: in frigo, in un contenitore chiuso, 3–4 giorni (4 giorni è il limite); fuori dal frigo al massimo qualche ora.",
+      "Il frigo secca la base (l'amido rafferma più in fretta al freddo) e il cioccolato prende gli odori, quindi sempre chiuse. Toglile dal frigo 20–30 minuti prima di servirle: la ganache torna morbida e più profumata.",
+      "Freezer: fino a circa 1 mese. Un'ora scoperte in freezer per indurire la ganache, poi in un contenitore chiuso. Scongela in frigo per qualche ora, non a temperatura ambiente, altrimenti si forma condensa e il medaglione diventa opaco. Il freezer è il modo migliore per prepararle in anticipo."
+    ]},
+    { titolo: "Ganache avanzata", testo: [
+      "In frigo con la pellicola a contatto con la superficie: circa 4–5 giorni con panna fresca. In freezer: 2–3 mesi.",
+      "Per riusarla fluida: bagnomaria o microonde a colpi di 10 secondi, mescolando ogni volta (se si scalda troppo si separa e diventa granulosa).",
+      "Montata: a temperatura ambiente, morbida ma fredda, con le fruste elettriche diventa una crema per farcire.",
+      "Tartufi: fredda e soda, fai delle palline e passale nel cacao amaro."
+    ]}
+  ],
+  adattare: [
+    "Con le stesse dosi originali: una torta da 20 cm (circa 20 minuti o più di cottura) oppure muffin tagliati a metà, farciti e ricoperti di ganache."
+  ]
+}
+];
