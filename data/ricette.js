@@ -46,8 +46,8 @@ window.RICETTE = [
   ]
 },
 {
-  id: "tagliatelle-zucchine-funghi",
-  titolo: "Tagliatelle di zucchine al ragù di funghi",
+  id: "nastri-zucchine-funghi",
+  titolo: "Nastri di zucchine al ragù di funghi",
   categoria: "primi", cucina: "italiana",
   tecnica: "Tagliare le zucchine a nastro, rosolare i funghi e costruire un ragù saporito",
   tecniche: ["soffritto", "calore-secco", "tempo-del-sale"],
@@ -76,10 +76,10 @@ window.RICETTE = [
     "Trita grossolanamente gli champignon. In una padella a parte, molto calda, cuocili con 1 cucchiaio di olio e {t:tempo-del-sale|senza sale} finché l'acqua evapora e si dorano (circa 8 minuti): {t:calore-secco|solo quando l'acqua se ne va} i funghi rosolano.",
     "Unisci al soffritto i funghi, i porcini, l'aglio, il rosmarino tritato e il concentrato. Cuoci 1 minuto, poi sfuma con il vino.",
     "Aggiungi passata, acqua dei porcini e soia. Cuoci a fuoco basso per 25 minuti, finché il ragù è denso. Regola di sale e pepe.",
-    "Mentre il ragù cuoce, spunta le zucchine e affettale per il lungo, spesse 2–3 mm, con la mandolina o un coltello ben affilato. Taglia ogni fetta in strisce larghe circa 1 cm, come tagliatelle. Le fette centrali piene di semi sono acquose: tritale e aggiungile al soffritto.",
+    "Mentre il ragù cuoce, spunta le zucchine e affettale per il lungo, spesse 2–3 mm, con la mandolina o un coltello ben affilato. Taglia ogni fetta in nastri larghi circa 1 cm. Le fette centrali piene di semi sono acquose: tritale e aggiungile al soffritto.",
     "Sala leggermente le strisce e lasciale in un colino per 15 minuti, poi tamponale con un canovaccio. {t:tempo-del-sale|Il sale fa uscire l'acqua}, così non annacquano il ragù.",
     "Saltale poche alla volta in una padella larga e molto calda, con un filo d'olio, per 1–2 minuti: devono ammorbidirsi ma restare al dente.",
-    "Disponi le tagliatelle nei piatti con il ragù sopra, oppure mescolale con delicatezza perché non si rompano. Finisci con parmigiano e prezzemolo."
+    "Disponi i nastri nei piatti con il ragù sopra, oppure mescolale con delicatezza perché non si rompano. Finisci con parmigiano e prezzemolo."
   ],
   adattare: [
     "Fuori stagione (inverno) le zucchine sanno meno: scegli quelle sode e di media misura, che hanno meno semi.",
@@ -287,13 +287,13 @@ window.RICETTE = [
   ]
 },
 {
-  id: "burger-ceci-patate",
-  titolo: "Burger di ceci e patate",
+  id: "medaglioni-ceci-patate",
+  titolo: "Medaglioni di ceci e patate",
   categoria: "secondi", cucina: "italiana",
   tecnica: "Dare struttura a un impasto vegetale",
   tecniche: ["impasti-di-legumi", "spezie-nel-grasso", "calore-secco"],
-  tempi: { prep: "30 min", riposo: "30 min in frigo", cottura: "35 min (patate 25 min, burger 8 min)", totale: "circa 1 ora e 15 min" },
-  porzioni: { n: 8, nome: ["burger", "burger"] },
+  tempi: { prep: "30 min", riposo: "30 min in frigo", cottura: "35 min (patate 25 min, medaglioni 8 min)", totale: "circa 1 ora e 15 min" },
+  porzioni: { n: 8, nome: ["medaglione", "medaglioni"] },
   abbinamenti: ["cavolfiore-arrosto", "salsa-yogurt-limone"],
   gruppi: [{ titolo: "Ingredienti", voci: [
     { q: 480, u: "g", n: "ceci cotti sgocciolati (un barattolo ne dà circa 240 g)", i: "ceci" },
@@ -311,19 +311,19 @@ window.RICETTE = [
     { q: 40, u: "g", n: "pangrattato per impanare", i: "pangrattato" },
     { q: 1, u: "cucchiaino", n: "sale", i: "sale" },
     { n: "olio per cuocere", i: "olio-semi" },
-    { n: "panini da burger (facoltativi)" }
+    { n: "panini morbidi (facoltativi)" }
   ]}],
   passi: [
     "Lessa le patate con la buccia finché sono tenere (circa 25 minuti), poi pelale e schiacciale. Il loro amido terrà insieme l'impasto.",
-    "Scola i ceci e asciugali bene con un canovaccio: meno acqua significa burger che non si sfaldano. Schiacciali con una forchetta, lasciando qualche pezzo intero.",
+    "Scola i ceci e asciugali bene con un canovaccio: meno acqua significa medaglioni che non si sfaldano. Schiacciali con una forchetta, lasciando qualche pezzo intero.",
     "Trita i cipollotti e appassiscili in padella con un filo d'olio per 3 minuti. Aggiungi cumino, paprika e coriandolo e mescola per 30 secondi: le spezie {t:spezie-nel-grasso|si attivano nel grasso}.",
     "Mescola patate, ceci, cipollotti speziati, aglio grattugiato, prezzemolo, scorza di limone, parmigiano, uovo, il pangrattato per l'impasto e sale. Se l'impasto è troppo morbido, aggiungi altro pangrattato.",
-    "Forma 8 burger alti circa 1,5 cm, passali nel pangrattato rimasto e mettili in frigo per 30 minuti, così si rassodano. Intanto puoi preparare il {r:cavolfiore-arrosto|cavolfiore arrosto} e la {r:salsa-yogurt-limone|salsa allo yogurt}.",
-    "Cuoci i burger in padella antiaderente con 3 cucchiai di olio a fuoco medio, 4 minuti per lato. Non spostarli finché non si è formata la crosta.",
+    "Forma 8 medaglioni alti circa 1,5 cm, passali nel pangrattato rimasto e mettili in frigo per 30 minuti, così si rassodano. Intanto puoi preparare il {r:cavolfiore-arrosto|cavolfiore arrosto} e la {r:salsa-yogurt-limone|salsa allo yogurt}.",
+    "Cuoci i medaglioni in padella antiaderente con 3 cucchiai di olio a fuoco medio, 4 minuti per lato. Non spostarli finché non si è formata la crosta.",
     "Servi con il cavolfiore, la salsa, la scorza di limone e le erbe tritate."
   ],
   adattare: [
-    "I burger crudi si possono congelare dopo averli formati.",
+    "I medaglioni crudi si possono congelare dopo averli formati.",
     "Stesso impasto, altre forme: polpette piccole in padella, oppure al forno a 200 °C per 20 minuti, girandole a metà."
   ]
 },
@@ -471,7 +471,7 @@ window.RICETTE = [
   adattare: [
     "**Al forno:** spennellali d'olio e cuocili a 200 °C ventilato per 20–25 minuti, girandoli a metà. Vengono meno croccanti ma meno unti; vale anche per la friggitrice ad aria.",
     "**Erbe:** se il coriandolo non piace, usa solo prezzemolo o prezzemolo e menta.",
-    "**Con i ceci in barattolo** i falafel non vengono: fai invece polpette in padella come i {r:burger-ceci-patate|burger di ceci}. Asciuga benissimo i ceci, aggiungi 3–4 cucchiai di farina di ceci o pangrattato e cuocile con poco olio invece di friggerle."
+    "**Con i ceci in barattolo** i falafel non vengono: fai invece polpette in padella come i {r:medaglioni-ceci-patate|medaglioni di ceci}. Asciuga benissimo i ceci, aggiungi 3–4 cucchiai di farina di ceci o pangrattato e cuocile con poco olio invece di friggerle."
   ]
 },
 {
@@ -560,7 +560,7 @@ window.RICETTE = [
     "**Fallo riposare 1 minuto su una griglia o su carta assorbente.** Appoggiato su un piatto, il vapore che esce dal fondo lo ammorbidirebbe. Finisci con il sale in fiocchi."
   ],
   adattare: [
-    "**Rösti piccoli per i burger:** dischetti di 8–10 cm, 4–5 minuti per lato.",
+    "**Rösti piccoli per accompagnare i medaglioni:** dischetti di 8–10 cm, 4–5 minuti per lato.",
     "**Con altre verdure:** fino a un terzo delle patate può essere carota, zucca o sedano rapa grattugiati. Contengono più acqua e meno amido: strizzale con ancora più cura e aggiungi 1 cucchiaio di farina o di fecola.",
     "**Come secondo:** con un uovo all'occhio di bue sopra, una salsa e un'insalata.",
     "**Più morbido dentro:** usa patate lessate il giorno prima e raffreddate in frigo. L'amido cotto e poi raffreddato tiene bene la forma, e la crosta viene ugualmente.",
@@ -575,7 +575,7 @@ window.RICETTE = [
   tecniche: ["arrostire", "calore-secco", "spezie-nel-grasso"],
   tempi: { prep: "10 min", cottura: "25 min", totale: "circa 35 min" },
   porzioni: { n: 4, nome: ["persona", "persone"] },
-  abbinamenti: ["salsa-yogurt-limone", "burger-ceci-patate"],
+  abbinamenti: ["salsa-yogurt-limone", "medaglioni-ceci-patate"],
   gruppi: [{ titolo: "Ingredienti", voci: [
     { q: 1, n: ["cavolfiore grande", "cavolfiori grandi"], i: "cavolfiore" },
     { q: 3, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
@@ -637,7 +637,7 @@ window.RICETTE = [
   tecniche: ["equilibrio-dei-sapori"],
   tempi: { prep: "5 min", totale: "5 min" },
   porzioni: { n: 4, nome: ["persona", "persone"] },
-  abbinamenti: ["cavolfiore-arrosto", "burger-ceci-patate"],
+  abbinamenti: ["cavolfiore-arrosto", "medaglioni-ceci-patate"],
   gruppi: [{ titolo: "Ingredienti", voci: [
     { q: 250, u: "g", n: "yogurt greco", i: "yogurt-greco" },
     { q: 0.5, n: ["limone (succo)", "limoni (succo)"], i: "agrumi" },
@@ -650,7 +650,7 @@ window.RICETTE = [
     "Assaggia: deve essere fresca e leggermente acida. Aggiungi le erbe se vuoi."
   ],
   adattare: [
-    "Serve sia per i burger sia per le verdure arrosto. Con aneto e cetriolo grattugiato e strizzato diventa una salsa tipo tzatziki."
+    "Serve sia per i medaglioni sia per le verdure arrosto. Con aneto e cetriolo grattugiato e strizzato diventa una salsa tipo tzatziki."
   ]
 },
 {
@@ -662,7 +662,7 @@ window.RICETTE = [
   tempi: { prep: "5 min", totale: "5 min" },
   porzioni: { n: 1, nome: ["dose (circa 250 ml)", "dosi"] },
   conserva: "5 giorni in frigo",
-  abbinamenti: ["falafel-ceci-piselli", "burger-ceci-patate", "rosti-patate"],
+  abbinamenti: ["falafel-ceci-piselli", "medaglioni-ceci-patate", "rosti-patate"],
   gruppi: [{ titolo: "Ingredienti", voci: [
     { q: 100, u: "g", n: "tahina (crema di sesamo)", i: "tahina" },
     { q: 1, n: ["limone (succo)", "limoni (succo)"], i: "agrumi" },
@@ -676,7 +676,7 @@ window.RICETTE = [
     "Assaggia e regola: se è amarognola aggiungi limone e sale."
   ],
   adattare: [
-    "Più densa per i burger, più liquida per condire le insalate.",
+    "Più densa per i medaglioni, più liquida per condire le insalate.",
     "Puoi aggiungere cumino tostato, prezzemolo tritato o 2 cucchiai di yogurt per una versione più morbida.",
     "In frigo si addensa: basta allungarla con un goccio d'acqua."
   ]
@@ -690,7 +690,7 @@ window.RICETTE = [
   tempi: { prep: "10 min", riposo: "30 min", totale: "40 min" },
   porzioni: { n: 1, nome: ["dose (circa 150 ml)", "dosi"] },
   conserva: "3 giorni in frigo",
-  abbinamenti: ["rosti-patate", "burger-ceci-patate"],
+  abbinamenti: ["rosti-patate", "medaglioni-ceci-patate"],
   gruppi: [{ titolo: "Ingredienti", voci: [
     { q: 40, u: "g", n: "foglie di prezzemolo (un mazzo grande ne dà circa 40 g)", i: "erbe-fresche" },
     { q: 1, u: "cucchiaio", n: "capperi sotto sale, sciacquati", i: "acciughe-capperi" },
@@ -721,7 +721,7 @@ window.RICETTE = [
   tempi: { prep: "10 min, compresa la tostatura delle noci", totale: "10 min" },
   porzioni: { n: 1, nome: ["dose (circa 350 g)", "dosi"] },
   conserva: "5 giorni in frigo",
-  abbinamenti: ["burger-ceci-patate", "rosti-patate"],
+  abbinamenti: ["medaglioni-ceci-patate", "rosti-patate"],
   gruppi: [{ titolo: "Ingredienti", voci: [
     { q: 250, u: "g", n: "peperoni arrostiti (in vasetto, sgocciolati)" },
     { q: 60, u: "g", n: "noci", i: "frutta-secca-semi" },
@@ -809,7 +809,7 @@ window.RICETTE = [
   tempi: { prep: "10 min", riposo: "30–60 min", totale: "circa 40 min" },
   porzioni: { n: 1, nome: ["barattolo", "barattoli"] },
   conserva: "circa 2 settimane in frigo, sempre coperta dal liquido",
-  abbinamenti: ["tacos-ceci", "burger-ceci-patate"],
+  abbinamenti: ["tacos-ceci", "medaglioni-ceci-patate"],
   gruppi: [{ titolo: "Ingredienti", voci: [
     { q: 1, n: ["cipolla rossa grande", "cipolle rosse grandi"], i: "cipolle" },
     { q: 120, u: "ml", n: "aceto di mele (o di vino bianco)", i: "aceti" },
@@ -828,7 +828,7 @@ window.RICETTE = [
   adattare: [
     "Con l'aceto di vino rosso, più aggressivo, aggiungi un cucchiaino di zucchero in più.",
     "La stessa salamoia funziona con carote, ravanelli e cetrioli.",
-    "Col tempo diventa più morbida e più acida. Ravviva burger, insalate e panini."
+    "Col tempo diventa più morbida e più acida. Ravviva medaglioni, insalate e panini."
   ]
 },
 
@@ -899,6 +899,73 @@ window.RICETTE = [
   ],
   adattare: [
     "Con le stesse dosi originali: una torta da 20 cm (circa 20 minuti o più di cottura) oppure muffin tagliati a metà, farciti e ricoperti di ganache."
+  ]
+},
+
+/* ============================ ALTRE RICETTE ============================ */
+{
+  id: "vellutata-patate-porcini-lenticchie",
+  titolo: "Vellutata di patate e porcini con lenticchie intere",
+  categoria: "primi", cucina: "italiana", senzaGlutine: true,
+  tecnica: "Vellutata frullata e legumi cotti a parte: due consistenze nello stesso piatto",
+  tecniche: ["vellutate", "cuocere-legumi-secchi", "calore-secco", "cucina-senza-glutine"],
+  tempi: { prep: "15 min (più 20 min di ammollo dei porcini, nel frattempo)", cottura: "35 min", totale: "circa 50 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  principio: "Il piatto gioca sul contrasto tra una crema liscia e un elemento intero. La vellutata prende corpo dall'amido delle patate e profondità dai porcini e dalla loro acqua di ammollo. Le lenticchie con la buccia, cotte a parte e tenute al dente, danno consistenza e trasformano una crema in un piatto completo. Versione pensata per un ospite celiaco.",
+  gruppi: [
+    { titolo: "Per le lenticchie intere (al dente)", voci: [
+      { q: 200, u: "g", n: "lenticchie secche con buccia (Castelluccio, Colfiorito o di montagna)", i: "lenticchie" },
+      { q: 1, n: ["foglia di alloro", "foglie di alloro"], i: "erbe-fresche" },
+      { q: 1, n: ["spicchio d'aglio schiacciato", "spicchi d'aglio schiacciati"], i: "aglio" },
+      { n: "sale (solo a fine cottura)", i: "sale" },
+      { q: 1, u: "cucchiaio", n: "olio extravergine d'oliva", i: "olio-evo" }
+    ]},
+    { titolo: "Per la vellutata di patate e porcini", voci: [
+      { q: 400, u: "g", n: "patate a pasta gialla (sbucciate e tagliate a fettine sottili)", i: "patate" },
+      { q: 35, u: "g", n: "funghi porcini secchi (oppure circa 250 g freschi affettati)", i: "funghi" },
+      { q: 1, n: ["scalogno (o mezza cipolla dorata) tritato finemente", "scalogni (o mezze cipolle dorate) tritati finemente"], i: "cipolle" },
+      { q: 800, u: "ml", n: "brodo vegetale caldo, certificato senza glutine (circa)", i: "brodo-vegetale" },
+      { q: 150, u: "ml", n: "acqua di ammollo dei funghi filtrata (circa, se usi porcini secchi)", i: "funghi" },
+      { q: 40, u: "ml", n: "vino bianco secco (facoltativo, per sfumare)" },
+      { q: 4, u: "cucchiaio", n: "olio extravergine d'oliva (2 per la base e 2 a crudo per emulsionare)", i: "olio-evo" }
+    ]},
+    { titolo: "Aromi e finitura", voci: [
+      { q: 3, n: ["rametto di timo fresco (solo foglioline)", "rametti di timo fresco (solo foglioline)"], i: "erbe-fresche" },
+      { n: "una leggera grattugiata di noce moscata" },
+      { n: "pepe nero macinato fresco" },
+      { n: "olio extravergine d'oliva a crudo", i: "olio-evo" }
+    ]}
+  ],
+  passi: [
+    "**Funghi e lenticchie (senza ammollo):** metti in ammollo i porcini secchi in 200 ml di acqua tiepida per 20 minuti, poi scolali (conservando e filtrando il liquido con un colino a maglie fitte) e tritali. Nel frattempo, sciacqua le lenticchie e {t:cuocere-legumi-secchi|cuocile partendo da acqua fredda} con aglio e alloro a fuoco dolce per 20–25 minuti finché sono tenere ma integre. Sala solo a fine cottura, scola, elimina aglio e alloro e condiscile con 1 cucchiaio di olio.",
+    "**Rosolatura dei porcini:** in padella scalda un filo d'olio e {t:calore-secco|rosola i porcini a fiamma viva} per 3–4 minuti; metti da parte 2 cucchiai di tocchetti per la decorazione finale.",
+    "**Cottura di patate e funghi:** stufa lo scalogno in casseruola con 2 cucchiai d'olio per 4–5 minuti, unisci le patate e i porcini restanti, sfuma con il vino bianco (se lo usi) e lascia evaporare. Copri a filo con l'acqua filtrata dei funghi e il brodo caldo; cuoci coperto per 18–20 minuti finché le patate sono morbide.",
+    "**Frullatura:** unisci le foglioline di timo, un pizzico di noce moscata, sale e 2 cucchiai d'olio a crudo. {t:vellutate|Frulla con il mixer a immersione} fino a ottenere una crema liscia e setosa (regolando la densità con altro brodo caldo se serve).",
+    "**Impiattamento:** versa la vellutata calda sul fondo di ciascun piatto, adagia al centro le lenticchie intere e i tocchetti di porcino tenuti da parte, quindi completa con timo fresco, pepe nero e un filo d'olio a crudo."
+  ],
+  extra: [
+    { titolo: "Note importanti (celiachia e legumi)", testo: [
+      "**Senza glutine:** usa solo brodo vegetale (o dado/granulare) certificato senza glutine e fai attenzione a eventuali contaminazioni crociate. Vedi {t:cucina-senza-glutine|cucinare senza glutine}.",
+      "**Lenticchie:** servono **lenticchie secche con buccia** (Castelluccio, Colfiorito o di montagna). **Non** usare le {i:lenticchie-rosse|lenticchie rosse decorticate} per questo impiattamento perché si sfaldano e perdono il contrasto di consistenza.",
+      "**Ammollo lenticchie:** **no**, basta sciacquarle sotto acqua corrente fredda."
+    ]},
+    { titolo: "Perché si fa così", testo: [
+      "**Porcini secchi e acqua di ammollo:** l'essiccazione concentra il sapore. L'acqua di ammollo ne trattiene una parte importante ed è un brodo di funghi già pronto; va filtrata perché sul fondo si deposita la terra.",
+      "**Lenticchie da acqua fredda e a fuoco dolce:** partendo a freddo cuociono in modo uniforme, e il bollore leggero non rompe la buccia. Il bollore forte le fa aprire e sfaldare.",
+      "**Sale a fine cottura:** è la regola tradizionale per i legumi che devono restare interi, e permette di dosarlo sul legume ormai cotto. Salare prima non è un errore grave: è un'abitudine di prudenza più che una legge.",
+      "**Rosolare i porcini a fiamma viva:** sviluppa sapori tostati. I tocchetti tenuti da parte danno anche un punto croccante nel piatto.",
+      "**Patate a fettine sottili:** cuociono in fretta e in modo uniforme.",
+      "**Frullare le patate qui va bene, a differenza del purè:** in una vellutata sono diluite in molto liquido, e un po' di amido liberato dà proprio la consistenza setosa che cerchi. Frulla comunque solo il tempo necessario: troppo a lungo la crema diventa collosa.",
+      "**Olio a crudo nel frullatore:** frullato con la crema si {t:emulsioni|emulsiona} in goccioline finissime. Rende la vellutata più lucida e porta il profumo dell'olio, che la cottura farebbe perdere."
+    ]}
+  ],
+  adattare: [
+    "**Densità:** più patate o meno brodo per una crema da cucchiaio; più brodo per una zuppa da bere in tazza.",
+    "**Altri funghi:** con gli champignon il sapore è più delicato; aggiungi comunque una manciata di porcini secchi per la profondità.",
+    "**Altri elementi interi:** ceci o cannellini cotti, oppure orzo o farro (che però contengono glutine).",
+    "**Altre vellutate con la stessa tecnica:** cavolfiore e patate, porri e patate, piselli e menta.",
+    "**Senza vino:** sfuma con un mestolo di acqua dei funghi.",
+    "**Elemento croccante senza glutine:** semi di zucca o nocciole tostati; crostini solo se di pane senza glutine."
   ]
 }
 ];

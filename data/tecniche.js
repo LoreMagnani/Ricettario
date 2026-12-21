@@ -158,6 +158,33 @@ window.TECNICHE = [
   ]
 },
 
+{
+  id: "cucina-senza-glutine", tipo: "principio",
+  titolo: "Cucinare per chi è celiaco",
+  sintesi: "Molti piatti sono naturalmente senza glutine; il rischio sta nei prodotti confezionati e nella contaminazione in cucina.",
+  perche: [
+    "Per una persona celiaca anche piccole tracce di glutine fanno male: non basta togliere pane e pasta, bisogna evitare che il glutine arrivi nel piatto per altre strade.",
+    "Contengono glutine frumento (e farro, kamut), orzo e segale, e tutto ciò che ne deriva: farine, pangrattato, pasta, cous cous, malto d'orzo. Sono invece naturalmente senza glutine riso, mais, patate, legumi, grano saraceno, quinoa e miglio."
+  ],
+  come: [
+    "**Controlla le etichette** dei prodotti confezionati, soprattutto brodi, dadi, salse, spezie miste, legumi secchi, salsa di soia (di solito contiene frumento; esiste il tamari senza glutine). Cerca la dicitura “senza glutine”.",
+    "**Pulisci prima** pentole, taglieri, mestoli e piano di lavoro; non usare la stessa acqua, lo stesso colino o lo stesso olio usati per pasta, pane o fritture impanate.",
+    "**Cucina prima** il piatto senza glutine, e tienilo coperto e separato.",
+    "**Al momento di servire** niente crostini, pane o formaggi grattugiati da confezioni aperte e “condivise” con il pane."
+  ],
+  segnali: [
+    "Ogni ingrediente confezionato del piatto ha la dicitura “senza glutine” o è naturalmente privo di glutine e non lavorato."
+  ],
+  errori: [
+    "Pensare che basti togliere la pasta: il glutine si nasconde in dadi, salse, panature, farine usate per infarinare o addensare.",
+    "Infarinare o legare con farina di frumento: usa amido di mais, fecola di patate o farina di riso."
+  ],
+  adattare: [
+    "Molte ricette del ricettario si adattano facilmente: la besciamella con farina di riso o amido di mais, le panature con farina di mais o pangrattato senza glutine.",
+    "In caso di dubbi su un prodotto o su una persona con celiachia grave, vale l'indicazione di chi la segue (medico o associazione dei celiaci)."
+  ]
+},
+
 /* ============================ TECNICHE ============================ */
 {
   id: "saltare", tipo: "tecnica",
@@ -278,6 +305,64 @@ window.TECNICHE = [
   ],
   adattare: [
     "Curry, spezzatini, verdure brasate (finocchi con brodo e agrumi), legumi in umido."
+  ]
+},
+{
+  id: "vellutate", tipo: "tecnica",
+  titolo: "Vellutate e creme di verdure",
+  sintesi: "Soffritto delicato, verdura, brodo a filo, frullatura con olio a crudo e un elemento intero per contrasto.",
+  perche: [
+    "Il corpo della vellutata viene dall'amido (patate, legumi) o dalle fibre della verdura frullata; il sapore dal soffritto, dal brodo e dagli aromi.",
+    "Frullare l'olio a crudo nella crema lo emulsiona: la vellutata diventa più lucida e profumata, senza panna.",
+    "Una crema da sola stanca al terzo cucchiaio: un elemento intero e croccante (legumi, crostini, semi tostati, funghi rosolati) dà contrasto."
+  ],
+  come: [
+    "Stufa piano scalogno o cipolla nell'olio.",
+    "Aggiungi la verdura tagliata sottile o a pezzi piccoli, così cuoce in fretta e in modo uniforme.",
+    "Copri **a filo** con brodo caldo: troppo liquido dà una crema acquosa; si può sempre allungare dopo.",
+    "Cuoci finché la verdura si schiaccia con un cucchiaio.",
+    "Frulla con aromi e olio a crudo; regola la densità con brodo caldo e assaggia di sale.",
+    "Servi con un elemento intero, un filo d'olio e pepe."
+  ],
+  segnali: [
+    "La crema vela il cucchiaio e scende lenta, liscia e lucida."
+  ],
+  errori: [
+    "Troppo brodo all'inizio.",
+    "Frullare a lungo le patate: liberano troppo amido e la crema diventa collosa. Frulla il giusto.",
+    "Frullare molto caldo in un frullatore a bicchiere chiuso: il vapore spinge il coperchio. Meglio il minipimer, o il bicchiere riempito a metà con il tappo aperto e coperto da un canovaccio."
+  ],
+  adattare: [
+    "Cavolfiore e patate, porri e patate, piselli e menta, ceci e rosmarino: stessa tecnica, cambia la verdura.",
+    "Per una crema più ricca senza panna: una patata in più o un cucchiaio di parmigiano; per una versione vegana, solo olio extravergine."
+  ]
+},
+{
+  id: "cuocere-legumi-secchi", tipo: "tecnica",
+  titolo: "Cuocere i legumi secchi",
+  sintesi: "Ammollo quando serve, partenza da acqua fredda, fuoco dolce, aromi in pentola; il sale quando preferisci, ma di solito alla fine.",
+  perche: [
+    "I legumi secchi devono riassorbire acqua prima di ammorbidirsi. Quelli grandi (ceci, fagioli) hanno bisogno di ammollo; lenticchie e piselli spezzati no.",
+    "Partire da acqua fredda li porta a cuocere in modo uniforme, dall'esterno al centro.",
+    "Il bollore forte li sbatte e ne rompe la buccia: per legumi interi serve un sobbollire leggero."
+  ],
+  come: [
+    "Sciacqua sempre i legumi; metti in ammollo ceci e fagioli per 12–24 ore in abbondante acqua fredda.",
+    "Coprili di acqua fredda abbondante con aromi (alloro, aglio, rosmarino, salvia).",
+    "Porta a bollore piano e abbassa: devono sobbollire appena, semicoperti.",
+    "Tempi indicativi: lenticchie piccole 20–30 min; lenticchie rosse 15–20 min (si sfaldano); ceci e fagioli ammollati 1–2 ore.",
+    "Sala verso la fine e lasciali qualche minuto nel loro liquido, che li insaporisce."
+  ],
+  segnali: [
+    "Schiacciati tra lingua e palato sono cremosi dentro, senza farinosità, e la buccia è morbida."
+  ],
+  errori: [
+    "Bollore forte con legumi che devono restare interi.",
+    "Buttare il liquido di cottura: è pieno di amido e sapore, utile per legare creme e zuppe."
+  ],
+  adattare: [
+    "Sul sale c'è un dibattito: la regola tradizionale è salare alla fine, ma salare prima non indurisce i legumi come si dice. Alla fine resta comodo per dosarlo meglio.",
+    "Si cuociono in quantità e si congelano nel loro liquido, porzionati."
   ]
 },
 {
@@ -476,7 +561,7 @@ window.TECNICHE = [
 },
 {
   id: "impasti-di-legumi", tipo: "tecnica",
-  titolo: "Impasti di legumi: burger, polpette, falafel",
+  titolo: "Impasti di legumi: medaglioni, polpette, falafel",
   sintesi: "Legumi cotti vogliono un legante e poca acqua; legumi crudi ammollati si legano da soli in frittura.",
   perche: [
     "I legumi cotti hanno l'amido già gelatinizzato e sono pieni d'acqua: da soli non tengono la forma. Servono asciugatura e un legante (patata, pangrattato, uovo, farina di ceci).",

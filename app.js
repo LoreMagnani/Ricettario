@@ -100,10 +100,13 @@
     backBtn.hidden = !showBack;
   }
 
+  const BADGE_SG = `<span class="badge-sg" title="Senza glutine"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.8 8.2l2.1 2.1 4.3-4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>senza glutine</span>`;
+
   function cardRicetta(r) {
     return `<a class="card" href="#/ricetta/${r.id}">
       <span class="card-t">${esc(r.titolo)}</span>
       <span class="card-m">${esc(r.tempi && r.tempi.totale ? r.tempi.totale : "")}${r.cucina ? " · " + esc(r.cucina) : ""}</span>
+      ${r.senzaGlutine ? BADGE_SG : ""}
     </a>`;
   }
 
@@ -120,6 +123,7 @@
       </form>
       <h2 class="sec">Categorie</h2>
       <div class="cats">${cats}</div>
+      ${R.some((r) => r.senzaGlutine) ? `<a class="filtro-sg" href="#/senza-glutine">${BADGE_SG}<span>${(() => { const n = R.filter((r) => r.senzaGlutine).length; return n === 1 ? "1 ricetta adatta" : n + " ricette adatte"; })()} a chi è celiaco</span></a>` : ""}
       <h2 class="sec">Tutte le ricette</h2>
       ${CATEGORIE.filter((c) => R.some((r) => r.categoria === c.id)).map((c) => `
         <h3 class="sub">${esc(c.nome)}</h3>
@@ -171,6 +175,7 @@
       <article class="ricetta">
         <p class="kicker">${esc(catNome(r.categoria))}${r.cucina ? " · cucina " + esc(r.cucina) : ""}</p>
         <h1>${esc(r.titolo)}</h1>
+        ${r.senzaGlutine ? `<p class="sg-line">${BADGE_SG} <a href="#/tecnica/cucina-senza-glutine">cosa controllare</a></p>` : ""}
         ${r.tecnica ? `<p class="lead">${esc(r.tecnica)}</p>` : ""}
         ${tempi ? `<div class="tempi">${tempi}</div>` : ""}
         ${r.conserva ? `<p class="meta"><b>Si conserva:</b> ${esc(r.conserva)}</p>` : ""}
@@ -265,7 +270,7 @@
   function vistaCerca(q) {
     setTab("ricette"); header("Cerca", true);
     const nq = norm(q || "");
-    const testo = (o) => norm(JSON.stringify(o).replace(/\{[tir]:[\w-]+\|/g, ""));
+    const testo = (o) => norm(JSON.stringify(o).replace(/\{[tir]:[\w-]+\|/g, "") + (o.senzaGlutine ? " senza glutine celiaco gluten free" : ""));
     const hit = (o) => nq.split(/\s+/).filter(Boolean).every((w) => testo(o).includes(w));
     const tit = (o, k) => norm(o[k]).includes(nq);
     const ord = (arr, k) => arr.sort((a, b) => tit(b, k) - tit(a, k));
@@ -298,6 +303,13 @@
     if (keepFocus) { q.focus(); const l = q.value.length; q.setSelectionRange(l, l); }
   }
 
+  function vistaSenzaGlutine() {
+    setTab("ricette"); header("Senza glutine", true);
+    const list = R.filter((r) => r.senzaGlutine);
+    app.innerHTML = `<p class="intro">Ricette senza glutine se usi prodotti confezionati con la dicitura “senza glutine” (brodi, dadi, legumi secchi). <a class="lnk lnk-t" href="#/tecnica/cucina-senza-glutine">Cosa controllare</a></p>
+      <div class="list">${list.map(cardRicetta).join("")}</div>`;
+  }
+
   function vistaNonTrovato() {
     header("Non trovato", true);
     app.innerHTML = `<p class="empty">Pagina non trovata. <a href="#/">Torna alle ricette</a>.</p>`;
@@ -312,6 +324,7 @@
     switch (route) {
       case "": return vistaHome(fromSearch);
       case "categoria": return vistaCategoria(arg);
+      case "senza-glutine": return vistaSenzaGlutine();
       case "ricetta": return vistaRicetta(arg);
       case "ingredienti": return vistaIngredienti();
       case "ingrediente": return vistaIngrediente(arg);
