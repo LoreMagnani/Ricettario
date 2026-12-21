@@ -169,6 +169,7 @@ window.TECNICHE = [
   come: [
     "**Controlla le etichette** dei prodotti confezionati, soprattutto brodi, dadi, salse, spezie miste, legumi secchi, salsa di soia (di solito contiene frumento; esiste il tamari senza glutine). Cerca la dicitura “senza glutine”.",
     "**Pulisci prima** pentole, taglieri, mestoli e piano di lavoro; non usare la stessa acqua, lo stesso colino o lo stesso olio usati per pasta, pane o fritture impanate.",
+    "**Niente legno già usato:** taglieri, cucchiai e mestoli di legno sono porosi e nelle fessure trattengono residui di farina, pane e pasta che il lavaggio non toglie. Usa acciaio, silicone o plastica, oppure utensili di legno riservati solo alla cucina senza glutine.",
     "**Cucina prima** il piatto senza glutine, e tienilo coperto e separato.",
     "**Al momento di servire** niente crostini, pane o formaggi grattugiati da confezioni aperte e “condivise” con il pane."
   ],
@@ -176,6 +177,7 @@ window.TECNICHE = [
     "Ogni ingrediente confezionato del piatto ha la dicitura “senza glutine” o è naturalmente privo di glutine e non lavorato."
   ],
   errori: [
+    "Usare il tagliere o il mestolo di legno di tutti i giorni.",
     "Pensare che basti togliere la pasta: il glutine si nasconde in dadi, salse, panature, farine usate per infarinare o addensare.",
     "Infarinare o legare con farina di frumento: usa amido di mais, fecola di patate o farina di riso."
   ],

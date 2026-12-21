@@ -48,7 +48,7 @@ window.RICETTE = [
 {
   id: "nastri-zucchine-funghi",
   titolo: "Nastri di zucchine al ragù di funghi",
-  categoria: "primi", cucina: "italiana",
+  categoria: "primi", cucina: "italiana", glutine: "possibile", noteGlutine: "Salsa di soia: usa un tamari o una salsa di soia certificata senza glutine, oppure omettila.",
   tecnica: "Tagliare le zucchine a nastro, rosolare i funghi e costruire un ragù saporito",
   tecniche: ["soffritto", "calore-secco", "tempo-del-sale"],
   tempi: { prep: "20 min (più 20 min di ammollo dei porcini, nel frattempo)", cottura: "45 min", totale: "circa 1 ora" },
@@ -89,7 +89,7 @@ window.RICETTE = [
 {
   id: "zuppa-lenticchie-rosse",
   titolo: "Zuppa di lenticchie rosse alla turca con burro alla paprika e menta",
-  categoria: "primi", cucina: "turca",
+  categoria: "primi", cucina: "turca", glutine: "possibile", noteGlutine: "Brodo o dado, spezie e lenticchie con la dicitura “senza glutine”; per servire, pane senza glutine.",
   tecnica: "Soffritto, concentrato tostato e burro speziato finale",
   tecniche: ["soffritto", "spezie-nel-grasso", "acido-alla-fine"],
   tempi: { prep: "10 min", cottura: "35 min", totale: "circa 45 min" },
@@ -127,7 +127,7 @@ window.RICETTE = [
 {
   id: "risotto-piselli-menta",
   titolo: "Risotto ai piselli, menta e limone",
-  categoria: "primi", cucina: "italiana",
+  categoria: "primi", cucina: "italiana", glutine: "possibile", noteGlutine: "Brodo o dado certificato senza glutine.",
   tecnica: "Risotto: tostatura e mantecatura · nuovo abbinamento: piselli e menta",
   tecniche: ["risotto", "mantecare", "soffritto"],
   tempi: { prep: "10 min", cottura: "25 min", riposo: "2 min", totale: "circa 40 min" },
@@ -330,7 +330,7 @@ window.RICETTE = [
 {
   id: "curry-zucca-ceci",
   titolo: "Curry di zucca e ceci al latte di cocco",
-  categoria: "secondi", cucina: "indiana",
+  categoria: "secondi", cucina: "indiana", glutine: "possibile", noteGlutine: "Spezie e garam masala con la dicitura “senza glutine”; controlla in etichetta ceci in barattolo e latte di cocco.",
   tecnica: "Spezie a strati e brasatura in liquido",
   tecniche: ["spezie-nel-grasso", "brasare", "soffritto", "acido-alla-fine"],
   tempi: { prep: "15 min", cottura: "40 min", totale: "circa 1 ora (il riso cuoce in parallelo)" },
@@ -375,7 +375,7 @@ window.RICETTE = [
 {
   id: "tacos-ceci",
   titolo: "Tacos di ceci croccanti con cipolla in salamoia e crema al lime",
-  categoria: "secondi", cucina: "messicana",
+  categoria: "secondi", cucina: "messicana", glutine: "possibile", noteGlutine: "Tortillas 100% mais certificate senza glutine (molte contengono anche frumento); spezie con la dicitura “senza glutine”.",
   tecnica: "Salamoia veloce e ceci croccanti in padella · nuovo sapore: cucina messicana",
   tecniche: ["salamoia", "calore-secco", "spezie-nel-grasso", "equilibrio-dei-sapori"],
   tempi: { prep: "20 min", riposo: "30 min per la salamoia (nel frattempo cuoci i ceci)", cottura: "15 min", totale: "circa 45 min" },
@@ -423,7 +423,7 @@ window.RICETTE = [
 {
   id: "falafel-ceci-piselli",
   titolo: "Falafel di ceci e piselli con insalata al sumac",
-  categoria: "secondi", cucina: "mediorientale",
+  categoria: "secondi", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Spezie e farina di ceci con la dicitura “senza glutine”; pita senza glutine, oppure falafel serviti nel piatto con l'insalata.",
   tecnica: "Frittura e impasti con legumi crudi · nuovo sapore: cucina mediorientale",
   tecniche: ["frittura", "impasti-di-legumi", "acido-alla-fine"],
   tempi: { ammollo: "12–24 ore, dalla sera prima", prep: "25 min", riposo: "30–60 min in frigo", cottura: "20 min di frittura", totale: "il giorno stesso circa 1 ora e 15 min" },
@@ -477,7 +477,7 @@ window.RICETTE = [
 {
   id: "tofu-glassato-miso",
   titolo: "Tofu croccante glassato al miso con zucchine",
-  categoria: "secondi", cucina: "giapponese",
+  categoria: "secondi", cucina: "giapponese", glutine: "possibile", noteGlutine: "Miso di soia o di riso certificato (alcuni miso contengono orzo); tamari al posto della salsa di soia; mirin controllato in etichetta.",
   tecnica: "Pressare, infarinare e glassare · nuovo sapore: miso, l'umami fermentato giapponese",
   tecniche: ["tofu", "glassare", "saltare", "calore-secco"],
   tempi: { prep: "10 min", riposo: "20–30 min di pressatura del tofu (nel frattempo prepari riso e glassa)", cottura: "20 min", totale: "circa 50 min" },
@@ -530,7 +530,7 @@ window.RICETTE = [
 {
   id: "rosti-patate",
   titolo: "Rösti di patate",
-  categoria: "contorni", cucina: "svizzera",
+  categoria: "contorni", cucina: "svizzera", glutine: "senza",
   tecnica: "Eliminare l'acqua per ottenere la crosta",
   tecniche: ["calore-secco", "tempo-del-sale"],
   tempi: { prep: "15 min (comprese due attese da 5 min)", cottura: "22 min", totale: "circa 40 min" },
@@ -570,7 +570,7 @@ window.RICETTE = [
 {
   id: "cavolfiore-arrosto",
   titolo: "Cavolfiore arrosto con cumino e paprika",
-  categoria: "contorni", cucina: "mediorientale",
+  categoria: "contorni", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Paprika e cumino con la dicitura “senza glutine”.",
   tecnica: "Arrostire a calore alto e attivare le spezie nel grasso",
   tecniche: ["arrostire", "calore-secco", "spezie-nel-grasso"],
   tempi: { prep: "10 min", cottura: "25 min", totale: "circa 35 min" },
@@ -601,7 +601,7 @@ window.RICETTE = [
 {
   id: "insalata-radicchio-arance",
   titolo: "Insalata di radicchio, arance e noci",
-  categoria: "contorni", cucina: "italiana",
+  categoria: "contorni", cucina: "italiana", glutine: "senza",
   tecnica: "Bilanciare un piatto crudo: amaro, dolce, acido e grasso",
   tecniche: ["equilibrio-dei-sapori", "emulsioni", "tostare"],
   tempi: { prep: "20 min", totale: "circa 20 min" },
@@ -632,7 +632,7 @@ window.RICETTE = [
 {
   id: "salsa-yogurt-limone",
   titolo: "Salsa allo yogurt, limone e aglio",
-  categoria: "salse", cucina: "mediorientale",
+  categoria: "salse", cucina: "mediorientale", glutine: "senza", noteGlutine: "Usa uno yogurt greco bianco, senza aggiunte.",
   tecnica: "Salsa fredda: grasso, acido e sale in equilibrio",
   tecniche: ["equilibrio-dei-sapori"],
   tempi: { prep: "5 min", totale: "5 min" },
@@ -656,7 +656,7 @@ window.RICETTE = [
 {
   id: "salsa-tahina-limone",
   titolo: "Salsa tahina al limone",
-  categoria: "salse", cucina: "mediorientale",
+  categoria: "salse", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Tahina con la dicitura “senza glutine”.",
   tecnica: "Un'emulsione che prima si blocca e poi si scioglie",
   tecniche: ["emulsioni"],
   tempi: { prep: "5 min", totale: "5 min" },
@@ -684,7 +684,7 @@ window.RICETTE = [
 {
   id: "salsa-verde",
   titolo: "Salsa verde",
-  categoria: "salse", cucina: "italiana",
+  categoria: "salse", cucina: "italiana", glutine: "possibile", noteGlutine: "Mollica di pane senza glutine.",
   tecnica: "Un'erba fresca sostenuta da acido, sale e un legante",
   tecniche: ["emulsioni", "equilibrio-dei-sapori"],
   tempi: { prep: "10 min", riposo: "30 min", totale: "40 min" },
@@ -715,7 +715,7 @@ window.RICETTE = [
 {
   id: "crema-peperoni-noci",
   titolo: "Crema di peperoni arrostiti e noci",
-  categoria: "salse", cucina: "mediorientale",
+  categoria: "salse", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Pangrattato senza glutine; spezie con la dicitura “senza glutine”.",
   tecnica: "Dare corpo con frutta secca e pane, bilanciare il dolce con l'acido",
   tecniche: ["tostare", "equilibrio-dei-sapori"],
   tempi: { prep: "10 min, compresa la tostatura delle noci", totale: "10 min" },
@@ -748,7 +748,7 @@ window.RICETTE = [
 {
   id: "vinaigrette-senape",
   titolo: "Vinaigrette alla senape",
-  categoria: "salse", cucina: "francese",
+  categoria: "salse", cucina: "francese", glutine: "possibile", noteGlutine: "Senape con la dicitura “senza glutine”.",
   tecnica: "Un'emulsione stabilizzata: 3 parti di olio, 1 di acido",
   tecniche: ["emulsioni", "equilibrio-dei-sapori"],
   tempi: { prep: "3 min", totale: "3 min" },
@@ -779,7 +779,7 @@ window.RICETTE = [
 {
   id: "riso-basmati",
   titolo: "Riso basmati per assorbimento",
-  categoria: "basi", cucina: "indiana",
+  categoria: "basi", cucina: "indiana", glutine: "senza",
   tecnica: "Cottura per assorbimento: tutta l'acqua finisce nel chicco",
   tecniche: ["cuocere-il-riso"],
   tempi: { prep: "3 min", cottura: "12 min", riposo: "10 min", totale: "circa 25 min" },
@@ -803,7 +803,7 @@ window.RICETTE = [
 {
   id: "cipolla-in-salamoia",
   titolo: "Cipolla rossa in salamoia veloce",
-  categoria: "basi", cucina: "messicana",
+  categoria: "basi", cucina: "messicana", glutine: "senza", noteGlutine: "Usa aceto di vino o di mele (non aceto di malto).",
   tecnica: "Salamoia veloce: l'acido “cuoce” senza fuoco",
   tecniche: ["salamoia"],
   tempi: { prep: "10 min", riposo: "30–60 min", totale: "circa 40 min" },
@@ -906,7 +906,7 @@ window.RICETTE = [
 {
   id: "vellutata-patate-porcini-lenticchie",
   titolo: "Vellutata di patate e porcini con lenticchie intere",
-  categoria: "primi", cucina: "italiana", senzaGlutine: true,
+  categoria: "primi", cucina: "italiana", glutine: "senza", noteGlutine: "Brodo vegetale (o dado) certificato senza glutine; lenticchie con la dicitura “senza glutine”.",
   tecnica: "Vellutata frullata e legumi cotti a parte: due consistenze nello stesso piatto",
   tecniche: ["vellutate", "cuocere-legumi-secchi", "calore-secco", "cucina-senza-glutine"],
   tempi: { prep: "15 min (più 20 min di ammollo dei porcini, nel frattempo)", cottura: "35 min", totale: "circa 50 min" },
