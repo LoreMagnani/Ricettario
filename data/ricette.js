@@ -893,6 +893,7 @@ window.RICETTE = [
     { titolo: "Ganache avanzata", testo: [
       "In frigo con la pellicola a contatto con la superficie: circa 4–5 giorni con panna fresca. In freezer: 2–3 mesi.",
       "Per riusarla fluida: bagnomaria o microonde a colpi di 10 secondi, mescolando ogni volta (se si scalda troppo si separa e diventa granulosa).",
+      "**Se si separa** (da una parte un liquido oleoso, giallognolo o trasparente, dall'altra cioccolato granuloso) non è andata a male: è l'{t:emulsioni|emulsione} che si è rotta, perché il grasso fuso si è staccato dalla parte acquosa. Con la panna vegetale capita più facilmente. Si recupera: toglila dal calore, aggiungi un cucchiaio di panna o latte vegetale tiepido e mescola energicamente partendo dal centro (o con il frullatore a immersione ben immerso), ripetendo se serve. Fermati appena è fluida: tiepida, non calda. Da buttare solo se ha odore acido, sapore strano o muffa.",
       "Montata: a temperatura ambiente, morbida ma fredda, con le fruste elettriche diventa una crema per farcire.",
       "Tartufi: fredda e soda, fai delle palline e passale nel cacao amaro."
     ]}

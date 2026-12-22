@@ -696,11 +696,13 @@ window.TECNICHE = [
   ],
   errori: [
     "Usare bevanda vegetale al posto della panna: troppo magra, non si rapprende.",
+    "Riscaldarla troppo o troppo in fretta: l'emulsione si rompe e il grasso si separa.",
     "Versarla bollente su un dolce: cola dai bordi."
   ],
   adattare: [
     "1:1 morbida e fondente; fino a 2:1 (cioccolato:panna) più soda.",
-    "Avanzata: si scioglie a colpi di 10 secondi al microonde, si monta da fredda per farcire, si arrotola in tartufi."
+    "Avanzata: si scioglie a colpi di 10 secondi al microonde, si monta da fredda per farcire, si arrotola in tartufi.",
+    "Se riscaldandola si separa (grasso oleoso da una parte, cioccolato granuloso dall'altra), si recupera con un cucchiaio di panna o latte tiepido, mescolando energicamente dal centro."
   ]
 }
 ];
