@@ -161,7 +161,7 @@ window.RICETTE = [
   ]}],
   passi: [
     "**Tieni il brodo caldo sul fuoco basso per tutta la cottura.** Il brodo freddo abbassa la temperatura a ogni aggiunta: la cottura si ferma e i chicchi cuociono in modo irregolare.",
-    "**Prepara la crema di piselli.** Cuoci 150 g di piselli nel brodo per 3 minuti e frullali con un mestolo di brodo e metà della menta. La crema dà colore e sapore di pisello a tutto il risotto; i piselli interi daranno consistenza.",
+    "**Prepara la crema di piselli.** Cuoci 150 g di piselli nel brodo per 3 minuti e frullali con un mestolo di brodo e metà della menta. Dei 400 g, 150 g diventano crema e 250 g restano interi, perché fanno due lavori diversi. La crema si distribuisce in ogni chicco: dà colore e sapore di pisello a tutto il risotto e aggiunge cremosità; si unisce alla fine perché con la cottura lunga il verde vira all'oliva e il sapore fresco si spegne. I piselli interi danno consistenza, piccoli scoppi dolci che spezzano la cremosità; entrano a metà cottura perché quelli surgelati cuociono in 5–6 minuti, e messi all'inizio diventerebbero grigi e sfatti.",
     "**Soffriggi la cipolla tritata finissima nell'olio a fuoco basso per 5 minuti.** Deve diventare trasparente ma non dorata: deve dare dolcezza senza coprire i piselli.",
     "**Tosta il riso per 2–3 minuti a fuoco medio, mescolando.** È pronto quando i chicchi sono traslucidi ai bordi e scottano al tatto. La tostatura indurisce la superficie del chicco, che rilascerà l'amido gradualmente e resterà al dente.",
     "**Sfuma con il vino** e aspetta che l'odore di alcol sparisca.",
@@ -178,6 +178,7 @@ window.RICETTE = [
   adattare: [
     "**Dosi:** circa 80 g di riso a persona e quattro volte il suo peso in brodo; tieni sempre un po' di brodo in più.",
     "**Altre verdure:** le zucchine vanno rosolate a parte a fuoco alto e unite alla fine, altrimenti si sfaldano. Gli asparagi seguono lo stesso schema dei piselli: crema dai gambi, punte intere.",
+    "**Proporzioni dei piselli:** tutti interi per un risotto più rustico, vicino ai risi e bisi veneti; tutti frullati per uno cremosissimo ma senza niente da masticare.",
     "**Senza menta:** basilico o erba cipollina."
   ]
 },
