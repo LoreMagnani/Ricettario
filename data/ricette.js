@@ -163,7 +163,7 @@ window.RICETTE = [
     "**Tieni il brodo caldo sul fuoco basso per tutta la cottura.** Il brodo freddo abbassa la temperatura a ogni aggiunta: la cottura si ferma e i chicchi cuociono in modo irregolare.",
     "**Prepara la crema di piselli.** Cuoci 150 g di piselli nel brodo per 3 minuti e frullali con un mestolo di brodo e metà della menta. Dei 400 g, 150 g diventano crema e 250 g restano interi, perché fanno due lavori diversi. La crema si distribuisce in ogni chicco: dà colore e sapore di pisello a tutto il risotto e aggiunge cremosità; si unisce alla fine perché con la cottura lunga il verde vira all'oliva e il sapore fresco si spegne. I piselli interi danno consistenza, piccoli scoppi dolci che spezzano la cremosità; entrano a metà cottura perché quelli surgelati cuociono in 5–6 minuti, e messi all'inizio diventerebbero grigi e sfatti.",
     "**Soffriggi la cipolla tritata finissima nell'olio a fuoco basso per 5 minuti.** Deve diventare trasparente ma non dorata: deve dare dolcezza senza coprire i piselli.",
-    "**Tosta il riso per 2–3 minuti a fuoco medio, mescolando.** È pronto quando i chicchi sono traslucidi ai bordi e scottano al tatto. La tostatura indurisce la superficie del chicco, che rilascerà l'amido gradualmente e resterà al dente.",
+    "**Aggiungi il riso nello stesso tegame della cipolla e tostalo per 2–3 minuti a fuoco medio, mescolando.** È pronto quando i chicchi sono traslucidi ai bordi e scottano al tatto. La tostatura indurisce la superficie del chicco, che rilascerà l'amido gradualmente e resterà al dente. Tostarlo con la cipolla lo avvolge nell'olio già aromatizzato; usa un tegame largo dal fondo spesso, e se la cipolla è già dorata abbassa un po' il fuoco perché non bruci.",
     "**Sfuma con il vino** e aspetta che l'odore di alcol sparisca.",
     "**Aggiungi il brodo un mestolo alla volta, mescolando spesso.** Versa il mestolo successivo quando il precedente è quasi assorbito. Lo sfregamento tra i chicchi stacca l'amido dalla superficie, ed è questo che crea la crema. Dopo 10 minuti unisci i piselli interi.",
     "**Assaggia dal 16° minuto.** Il chicco è pronto quando è morbido fuori ma ha ancora un puntino consistente al centro. Unisci la crema di piselli.",
@@ -179,6 +179,7 @@ window.RICETTE = [
     "**Dosi:** circa 80 g di riso a persona e quattro volte il suo peso in brodo; tieni sempre un po' di brodo in più.",
     "**Altre verdure:** le zucchine vanno rosolate a parte a fuoco alto e unite alla fine, altrimenti si sfaldano. Gli asparagi seguono lo stesso schema dei piselli: crema dai gambi, punte intere.",
     "**Proporzioni dei piselli:** tutti interi per un risotto più rustico, vicino ai risi e bisi veneti; tutti frullati per uno cremosissimo ma senza niente da masticare.",
+    "**Tostatura separata:** alcuni cuochi tostano il riso a secco in un tegame a parte e preparano la cipolla separatamente, unendo tutto con il brodo. Il risultato è più delicato; in casa il metodo nello stesso tegame è quello classico.",
     "**Senza menta:** basilico o erba cipollina."
   ]
 },
