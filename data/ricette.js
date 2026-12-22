@@ -40,6 +40,11 @@ window.RICETTE = [
     "Unisci la pasta con un altro mestolo di acqua e falla saltare per 2 minuti, finché il condimento diventa cremoso: è la {t:mantecare|mantecatura}.",
     "A fuoco spento aggiungi scorza e un po' di succo di limone, poi il pecorino. Metti il pangrattato sopra al momento di servire, così resta croccante."
   ],
+  rimedi: [
+    "**Condimento asciutto o pasta che si attacca.** Aggiungi un mestolo di acqua di cottura e salta di nuovo. **Per evitarlo:** prima di scolare tieni sempre da parte una tazza di acqua di cottura.",
+    "**Aglio scuro e amaro.** Non si recupera: toglilo e rifai l'olio aromatico. **Per evitarlo:** fuoco basso finché le acciughe si sciolgono.",
+    "**Pangrattato molle.** Mettilo solo all'ultimo momento, sul piatto."
+  ],
   adattare: [
     "Se le acciughe non piacciono, lasciale fuori e aumenta il pecorino.",
     "Al posto del cavolo nero vanno bene le cime di rapa, sbollentate 2 minuti prima di saltarle."
@@ -81,6 +86,10 @@ window.RICETTE = [
     "Saltale poche alla volta in una padella larga e molto calda, con un filo d'olio, per 1–2 minuti: devono ammorbidirsi ma restare al dente.",
     "Disponi i nastri nei piatti con il ragù sopra, oppure mescolale con delicatezza perché non si rompano. Finisci con parmigiano e prezzemolo."
   ],
+  rimedi: [
+    "**Ragù acquoso.** Lascialo restringere scoperto qualche minuto in più. **Per evitarlo:** funghi rosolati finché l'acqua è evaporata, zucchine salate e tamponate.",
+    "**Nastri molli o spezzati.** Non tornano croccanti, ma il piatto resta buono. **Per evitarlo:** 1–2 minuti in padella caldissima, pochi alla volta."
+  ],
   adattare: [
     "Fuori stagione (inverno) le zucchine sanno meno: scegli quelle sode e di media misura, che hanno meno semi.",
     "Il ragù di funghi funziona anche con tagliatelle all'uovo o pasta corta, se vuoi un primo più sostanzioso."
@@ -119,6 +128,11 @@ window.RICETTE = [
     "Sciogli il burro in un pentolino finché smette di sfrigolare. Spegni il fuoco e aggiungi paprika piccante e menta: il burro diventa rosso e profumato, senza fumare.",
     "Servi con un filo di burro speziato, una spruzzata di limone e, se vuoi, lo yogurt."
   ],
+  rimedi: [
+    "**Troppo densa** (succede anche raffreddandosi). Allunga con acqua o brodo caldo. **Troppo liquida:** falla sobbollire scoperta.",
+    "**Attaccata sul fondo.** Non raschiare: versa la parte sopra in un'altra pentola. Se sa un po' di bruciato, limone e yogurt aiutano. **Per evitarlo:** mescola ogni tanto, le lenticchie rosse si depositano.",
+    "**Burro alla paprika nero o amaro.** La paprika è bruciata: rifallo. **Per evitarlo:** paprika a fuoco spento."
+  ],
   adattare: [
     "Per capire a cosa serve {t:acido-alla-fine|l'acido}, assaggia la zuppa prima e dopo aver aggiunto il limone: senza resta piatta.",
     "Se ne avanza, in frigo si addensa: basta allungarla con un po' d'acqua."
@@ -155,6 +169,11 @@ window.RICETTE = [
     "**Assaggia dal 16° minuto.** Il chicco è pronto quando è morbido fuori ma ha ancora un puntino consistente al centro. Unisci la crema di piselli.",
     "**{t:mantecare|Manteca} a fuoco spento.** Aggiungi burro freddo e parmigiano e mescola energicamente per 1 minuto, poi copri e lascia riposare 2 minuti. Il burro freddo si scioglie lentamente e si lega all'amido invece di separarsi in olio. Il risotto è giusto quando, versato nel piatto, si allarga “all'onda” invece di restare a mucchio.",
     "**Finisci con scorza di limone, qualche goccia di succo e la menta spezzettata a mano.** Il coltello schiaccia le foglie e le fa annerire."
+  ],
+  rimedi: [
+    "**Asciutto o colloso a fine cottura.** Un mestolo di brodo caldo e mescola: torna all'onda. **Per evitarlo:** mantecalo un po' più morbido di come lo vuoi, perché nel piatto si asciuga.",
+    "**Chicco ancora duro e brodo finito.** Continua con acqua bollente. **Per evitarlo:** prepara 200 ml di brodo in più.",
+    "**Scotto.** Come risotto non si recupera; il giorno dopo diventa ottimo per frittelle o al forno."
   ],
   adattare: [
     "**Dosi:** circa 80 g di riso a persona e quattro volte il suo peso in brodo; tieni sempre un po' di brodo in più.",
@@ -204,6 +223,11 @@ window.RICETTE = [
     "**Unisci piselli (2 minuti), poi noodles, zucchine, uova e la salsa rimescolata.** Salta per 1–2 minuti: l'{i:amido-mais|amido di mais} addensa la salsa, che diventa lucida e avvolge i noodles.",
     "**Finisci con il verde dei cipollotti, il sesamo e il peperoncino.**"
   ],
+  rimedi: [
+    "**Noodles incollati.** Passali un attimo sotto l'acqua calda, separali con le mani e condiscili con un filo d'olio. **Per evitarlo:** sciacquali e ungili subito dopo la cottura.",
+    "**Salsa troppo densa.** Un goccio d'acqua in padella. **Troppo liquida:** ancora 30 secondi sul fuoco, l'amido addensa col calore.",
+    "**Troppo salato.** Più verdure, un uovo in più, qualche goccia di aceto."
+  ],
   adattare: [
     "**La salsa è una base per qualsiasi saltato:** 4 parti di soia, 1 di aceto, 1 di zucchero e 1 di olio di sesamo.",
     "**Altre verdure:** broccoli, peperoni, funghi o cavolo. Quelle più dure vanno in padella per prime.",
@@ -242,6 +266,11 @@ window.RICETTE = [
     "**A fuoco spento unisci metà della feta sbriciolata, le zucchine, la scorza e il succo del limone e l'aneto.** La feta in parte si scioglie e rende la crema sapida e leggermente acida. Assaggia prima di salare: la feta è già molto salata.",
     "**Servi con il resto della feta, le olive, altro aneto e un filo d'olio a crudo.**"
   ],
+  rimedi: [
+    "**Troppo asciutto.** Brodo caldo e mescola.",
+    "**Troppo salato.** Limone e un filo d'olio. **Per evitarlo:** sala solo dopo aver aggiunto la feta.",
+    "**Attacca sul fondo.** Mescola più spesso, soprattutto verso la fine."
+  ],
   adattare: [
     "**L'{i:aneto|aneto}** sa di anice e di fresco. Se non piace, sostituiscilo con menta o basilico.",
     "**Più sostanzioso:** aggiungi un barattolo di ceci insieme al brodo.",
@@ -279,6 +308,11 @@ window.RICETTE = [
     "Sbatti uova, panna, parmigiano, noce moscata e pepe. Distribuisci nel guscio porri e taleggio e versa sopra il composto.",
     "Abbassa a 180 °C e cuoci per 30–35 minuti, finché il centro è rappreso e la superficie dorata.",
     "Lascia riposare 10 minuti prima di tagliare, così le fette restano compatte."
+  ],
+  rimedi: [
+    "**Fondo molle.** Rimettila in forno sul ripiano più basso per 5–10 minuti. **Per evitarlo:** cottura in bianco e porri ben asciutti.",
+    "**Superficie troppo scura prima che il centro sia rappreso.** Coprila con un foglio di alluminio.",
+    "**Bordi della pasta crollati nella cottura in bianco.** Va bene lo stesso. **Per evitarlo:** pasta fredda, ben aderente ai bordi, che sporga un po'."
   ],
   adattare: [
     "I porri si possono stufare il giorno prima.",
@@ -321,6 +355,10 @@ window.RICETTE = [
     "Forma 8 medaglioni alti circa 1,5 cm, passali nel pangrattato rimasto e mettili in frigo per 30 minuti, così si rassodano. Intanto puoi preparare il {r:cavolfiore-arrosto|cavolfiore arrosto} e la {r:salsa-yogurt-limone|salsa allo yogurt}.",
     "Cuoci i medaglioni in padella antiaderente con 3 cucchiai di olio a fuoco medio, 4 minuti per lato. Non spostarli finché non si è formata la crosta.",
     "Servi con il cavolfiore, la salsa, la scorza di limone e le erbe tritate."
+  ],
+  rimedi: [
+    "**Si sfaldano in padella.** Rimetti l'impasto in frigo, aggiungi un cucchiaio di pangrattato e cuoci un medaglione di prova. **Per evitarlo:** ceci asciutti, riposo in frigo, non spostarli finché non c'è la crosta.",
+    "**Bruciati fuori e freddi dentro.** Abbassa il fuoco e finiscili in forno a 180 °C per 10 minuti."
   ],
   adattare: [
     "I medaglioni crudi si possono congelare dopo averli formati.",
@@ -365,6 +403,12 @@ window.RICETTE = [
     "**{t:brasare|Brasa}.** Aggiungi la zucca a cubi di 2 cm, i ceci, il latte di cocco, 100 ml d'acqua e il sale. Copri e cuoci a fuoco dolce per 20 minuti, finché la zucca è tenera ma ancora intera.",
     "**Aromi finali.** Spegni il fuoco e aggiungi garam masala e spinaci, mescolando finché appassiscono. Il garam masala va messo alla fine perché i suoi profumi più delicati si perdono con la cottura lunga.",
     "**Assaggia e servi.** Aggiungi il succo di lime e {t:equilibrio-dei-sapori|correggi di sale o di lime} finché i sapori ti sembrano equilibrati. Servi sul riso con il coriandolo fresco."
+  ],
+  rimedi: [
+    "**Troppo piccante.** Più latte di cocco, uno yogurt a parte, riso in più. **Per evitarlo:** metà peperoncino; puoi sempre aggiungerne.",
+    "**Spezie bruciate (odore acre).** Non si recupera: l'amaro passa a tutto il piatto, ricomincia dalla base. **Per evitarlo:** polveri a fuoco medio-basso per 30 secondi, con un goccio d'acqua se attaccano.",
+    "**Troppo liquido.** Fallo sobbollire scoperto, oppure schiaccia qualche pezzo di zucca e ceci per addensare.",
+    "**Puntini d'olio in superficie.** Il latte di cocco bollito forte si separa un po': è normale, mescola e tieni il fuoco dolce."
   ],
   adattare: [
     "Per un curry poco piccante, dimezza o togli il peperoncino: le altre spezie bastano a dare profumo.",
@@ -412,6 +456,10 @@ window.RICETTE = [
     "**Taglia il cavolo a striscioline sottilissime**, il più fini possibile. Se vuoi, 10 minuti prima di servire condiscilo con un pizzico di sale e un po' di succo di lime: si ammorbidisce appena restando croccante, e arriva già condito. Taglia l'avocado a fette.",
     "**Scalda le tortillas in padella asciutta per 30 secondi per lato**, finché compaiono macchie dorate. Tienile avvolte in un canovaccio: il vapore le mantiene morbide.",
     "**Componi i tacos in quest'ordine:** tortilla piegata a U (se quelle di mais si rompono, due sovrapposte); cavolo come base, che protegge la tortilla dai liquidi; circa 2 cucchiai di ceci; avocado; pochi anelli di cipolla ben scolata; crema al lime a filo; feta sbriciolata con le dita (poca, sala già lei); coriandolo e una spruzzata di lime."
+  ],
+  rimedi: [
+    "**Ceci non croccanti.** Erano umidi o troppi in padella: alza il fuoco, dividili in due padelle, cuocili qualche minuto in più. **Ammorbiditi dopo:** ripassali 2 minuti in padella calda prima di servire.",
+    "**Tortillas che si spezzano.** Erano fredde o secche: scaldale bene e tienile nel canovaccio; quelle di mais usale in due sovrapposte."
   ],
   adattare: [
     "**Non riempirli troppo:** un taco si mangia con le mani in tre o quattro morsi; se è troppo pieno si apre.",
@@ -468,6 +516,11 @@ window.RICETTE = [
     "**Prepara l'insalata:** cetriolo, cavolo e cipolla a fettine sottili, con limone, olio, sale e {i:sumac|sumac}. Il sumac dà acidità senza aggiungere liquido.",
     "**Servi nella pita con l'insalata e la {r:salsa-tahina-limone|salsa tahina}.**"
   ],
+  rimedi: [
+    "**Si sfaldano nell'olio.** Impasto troppo umido o olio non abbastanza caldo: aggiungi un cucchiaio di farina di ceci, rimetti in frigo 15 minuti e controlla la temperatura. Fai sempre una polpetta di prova.",
+    "**Unti.** Olio troppo freddo o troppi pezzi insieme: friggine meno alla volta e aspetta che l'olio torni in temperatura.",
+    "**Scuri fuori e crudi dentro.** Olio troppo caldo o falafel troppo grossi: abbassa il fuoco, falli più piccoli e schiacciati, finiscili in forno a 180 °C per 5–8 minuti."
+  ],
   adattare: [
     "**Al forno:** spennellali d'olio e cuocili a 200 °C ventilato per 20–25 minuti, girandoli a metà. Vengono meno croccanti ma meno unti; vale anche per la friggitrice ad aria.",
     "**Erbe:** se il coriandolo non piace, usa solo prezzemolo o prezzemolo e menta.",
@@ -518,6 +571,11 @@ window.RICETTE = [
     "**Rimetti il tofu e mescolalo per 1 minuto,** finché è laccato.",
     "**Servi sul riso con le zucchine, il sesamo e il cipollotto a rondelle.**"
   ],
+  rimedi: [
+    "**Si attacca o si rompe.** Era umido o la padella non era calda: aspetta che si stacchi da solo prima di girarlo. **Per evitarlo:** pressatura, amido, padella antiaderente ben calda.",
+    "**Glassa bruciata.** Non si recupera: pulisci la padella e rifalla. **Per evitarlo:** fuoco basso, 30–60 secondi, senza allontanarti.",
+    "**Glassa troppo densa.** Un cucchiaio d'acqua. **Troppo liquida:** ancora qualche secondo sul fuoco."
+  ],
   adattare: [
     "**La glassa al miso** funziona su melanzane al forno, cavolfiore, salmone e pollo: cambia la base, resta la tecnica.",
     "**Il miso avanzato** si conserva mesi in frigo. Con un cucchiaio sciolto in una tazza di brodo caldo ottieni una zuppa; non farlo bollire, perché perde aroma. Mescolato al burro, diventa un condimento per pasta o verdure.",
@@ -559,6 +617,11 @@ window.RICETTE = [
     "**Giralo con un piatto.** Fallo scivolare su un piatto, coprilo con un secondo piatto e capovolgi. Aggiungi un po' di grasso in padella e rimettilo dentro dalla parte cruda. Cuoci altri 10 minuti.",
     "**Fallo riposare 1 minuto su una griglia o su carta assorbente.** Appoggiato su un piatto, il vapore che esce dal fondo lo ammorbidirebbe. Finisci con il sale in fiocchi."
   ],
+  rimedi: [
+    "**Si rompe girandolo.** Ricompattalo in padella con la spatola: l'amido lo rilega cuocendo. **Per evitarlo:** patate strizzate bene, disco pressato, giralo con il piatto.",
+    "**Si attacca.** Aspetta: quando la crosta è formata si stacca da solo. Altrimenti un filo di grasso ai bordi e scuoti la padella.",
+    "**Crudo dentro e scuro fuori.** Fuoco troppo alto: finiscilo in forno a 180 °C per 10 minuti."
+  ],
   adattare: [
     "**Rösti piccoli per accompagnare i medaglioni:** dischetti di 8–10 cm, 4–5 minuti per lato.",
     "**Con altre verdure:** fino a un terzo delle patate può essere carota, zucca o sedano rapa grattugiati. Contengono più acqua e meno amido: strizzale con ancora più cura e aggiungi 1 cucchiaio di farina o di fecola.",
@@ -592,6 +655,10 @@ window.RICETTE = [
     "**Arrostisci per circa 25 minuti, girando una volta a metà.** Sono pronte quando i bordi sono bruniti e l'interno è tenero ma non molle.",
     "**Servi con la {r:salsa-yogurt-limone|salsa allo yogurt}**, la scorza di limone e le erbe. Assaggia: se il sapore ti sembra piatto, aggiungi sale o limone."
   ],
+  rimedi: [
+    "**Molle e pallido.** Teglia affollata o forno non abbastanza caldo: allarga le cimette e alza a 230 °C per gli ultimi 5–10 minuti.",
+    "**Spezie amare.** La paprika è bruciata nell'olio troppo caldo: la prossima volta aggiungila a fuoco spento."
+  ],
   adattare: [
     "**Esperimento:** cuoci metà delle cimette ammassate e metà ben distanziate. Vedrai la differenza tra verdura cotta al vapore e verdura arrostita.",
     "**Altri profili:** curry e cocco, oppure rosmarino e parmigiano. La tecnica resta la stessa.",
@@ -622,6 +689,10 @@ window.RICETTE = [
     "Emulsiona 2 cucchiai del succo raccolto con aceto, olio e un pizzico di sale.",
     "Condisci il radicchio e unisci arance e noci. {t:equilibrio-dei-sapori|Assaggia}: se è troppo amaro aggiungi arancia, se è piatto aggiungi aceto o sale."
   ],
+  rimedi: [
+    "**Troppo amara.** Più arancia o un cucchiaino di miele nel condimento.",
+    "**Molle.** Condiscila solo all'ultimo momento."
+  ],
   adattare: [
     "Se a casa preferiscono sapori meno amari, usa metà radicchio e metà songino.",
     "Per un condimento più stabile usa la {r:vinaigrette-senape|vinaigrette alla senape} con un po' di succo d'arancia."
@@ -649,6 +720,9 @@ window.RICETTE = [
     "Mescola yogurt, succo di limone e aglio grattugiato con un pizzico di sale.",
     "Assaggia: deve essere fresca e leggermente acida. Aggiungi le erbe se vuoi."
   ],
+  rimedi: [
+    "**Troppo liquida.** Usa uno yogurt più denso, o scolalo in un colino per 30 minuti."
+  ],
   adattare: [
     "Serve sia per i medaglioni sia per le verdure arrosto. Con aneto e cetriolo grattugiato e strizzato diventa una salsa tipo tzatziki."
   ]
@@ -674,6 +748,10 @@ window.RICETTE = [
     "Mescola tahina, limone, aglio e sale. La salsa diventerà densa e granulosa, quasi impazzita: è normale. Le particelle di sesamo assorbono il poco liquido e si legano tra loro.",
     "Aggiungi l'acqua un cucchiaio alla volta, sbattendo con la frusta. A un certo punto la salsa diventa liscia, chiara e cremosa: l'acqua in più separa le particelle e l'olio del sesamo si disperde in modo uniforme.",
     "Assaggia e regola: se è amarognola aggiungi limone e sale."
+  ],
+  rimedi: [
+    "**Densa e granulosa, sembra impazzita.** È normale: continua ad aggiungere acqua fredda poco alla volta, sbattendo.",
+    "**Troppo liquida.** Un cucchiaio di tahina in più. **Amara:** più limone e sale; mescola bene la tahina nel barattolo prima di usarla."
   ],
   adattare: [
     "Più densa per i medaglioni, più liquida per condire le insalate.",
@@ -705,6 +783,10 @@ window.RICETTE = [
     "Trita prezzemolo, capperi, acciughe e aglio a coltello, oppure nel mixer a brevi impulsi. Il mixer lasciato andare scalda e annerisce le foglie, e la salsa diventa amara.",
     "Unisci la mollica strizzata e versa l'olio a filo, mescolando.",
     "Lasciala riposare 30 minuti prima di servirla, così i sapori si amalgamano. Assaggia: deve essere sapida e acidula, perché va su cibi neutri."
+  ],
+  rimedi: [
+    "**Nera o amara.** Il mixer ha scaldato le erbe; si recupera solo in parte con un po' di limone. **Per evitarlo:** trita a coltello o a brevi impulsi.",
+    "**L'olio si separa.** Aggiungi un po' di mollica bagnata e mescola."
   ],
   adattare: [
     "Senza acciughe aumenta i capperi, che danno comunque sapidità.",
@@ -739,6 +821,9 @@ window.RICETTE = [
     "Frulla tutto fino a una crema granulosa. Noci e pangrattato assorbono l'acqua dei peperoni e danno consistenza.",
     "Assaggia e bilancia: il peperone è dolce, quindi deve sentirsi l'acido del limone. Se è piatta aggiungi sale e limone; se è aspra, un po' di miele."
   ],
+  rimedi: [
+    "**Troppo liquida.** Un cucchiaio di pangrattato o di noci. **Troppo densa:** un cucchiaio d'acqua o d'olio."
+  ],
   adattare: [
     "Più pangrattato la rende spalmabile nei panini, un po' d'acqua la trasforma in condimento.",
     "Con peperoni freschi: arrostiscili in forno a 220 °C finché la pelle si annerisce, chiudili in una ciotola coperta per 10 minuti e pelali.",
@@ -767,6 +852,9 @@ window.RICETTE = [
     "Aggiungi senape e miele e mescola.",
     "Versa l'olio a filo sbattendo con una forchetta, oppure agita tutto in un barattolo chiuso. La senape fa da emulsionante: tiene le goccioline di olio sospese nell'aceto, così la vinaigrette resta cremosa invece di separarsi."
   ],
+  rimedi: [
+    "**Si separa.** Dopo un po' è normale: agitala di nuovo nel barattolo. Se non si lega, ricomincia con un cucchiaino di senape in una ciotola e aggiungi la vinaigrette a filo sbattendo."
+  ],
   adattare: [
     "Con insalate amare come il radicchio aumenta il dolce (miele, succo d'arancia).",
     "Con lattughe delicate riduci l'acido a 1 parte su 4.",
@@ -794,6 +882,11 @@ window.RICETTE = [
     "**Sciacqua il riso sotto l'acqua corrente finché l'acqua esce limpida.** Così togli l'amido in superficie e i chicchi restano separati.",
     "**Mettilo in pentola con l'acqua e il sale, porta a bollore, poi copri e cuoci a fuoco minimo per 12 minuti.**",
     "**Spegni e lascia riposare 10 minuti senza aprire.** Il vapore finisce la cottura in modo uniforme. Sgrana con una forchetta prima di servire."
+  ],
+  rimedi: [
+    "**Colloso.** Poco sciacquato o troppa acqua: la prossima volta più risciacqui e rapporto 1 : 1,5. Il riso colloso è perfetto per il riso saltato del giorno dopo.",
+    "**Bruciato sul fondo.** Non mescolare: prendi il riso sopra senza raschiare. **Per evitarlo:** fuoco al minimo.",
+    "**Duro a fine cottura.** 2–3 cucchiai d'acqua bollente, copri e altri 5 minuti a fuoco minimo."
   ],
   adattare: [
     "Il rapporto è 1 parte di riso e 1,5 di acqua in peso. Per il jasmine va bene lo stesso rapporto.",
@@ -824,6 +917,9 @@ window.RICETTE = [
     "**Controlla che sia tutta coperta.** Se spunta fuori, schiacciala o appoggiaci sopra un piattino. Nei primi minuti rilascia acqua e si affloscia, poi resta sommersa da sola.",
     "**Lasciala a temperatura ambiente per almeno 30 minuti, meglio un'ora**, coperta con un piattino o con della pellicola (non serve chiuderla ermeticamente). È pronta quando è fucsia brillante: i pigmenti della cipolla rossa cambiano colore con l'acido.",
     "**Gli avanzi vanno in un barattolo chiuso in frigo**, sempre coperti dal liquido: chiuso, perché l'odore passerebbe agli altri cibi."
+  ],
+  rimedi: [
+    "**Troppo acida.** La prossima volta più acqua e un po' più di zucchero; intanto scolala bene prima di usarla."
   ],
   adattare: [
     "Con l'aceto di vino rosso, più aggressivo, aggiungi un cucchiaino di zucchero in più.",
@@ -898,6 +994,13 @@ window.RICETTE = [
       "Tartufi: fredda e soda, fai delle palline e passale nel cacao amaro."
     ]}
   ],
+  rimedi: [
+    "**Cupola crepata.** Forno troppo caldo: tieni 170 °C statico. La cupola tanto si taglia.",
+    "**Gommose e con buchi.** Impasto lavorato troppo: frusta a mano solo finché non c'è più farina asciutta.",
+    "**Si rompono sformandole.** Erano troppo calde: aspetta i 10 minuti nello stampo.",
+    "**Ganache che cola dai bordi.** Era troppo calda: aspetta che si addensi. **Che non si stende:** scaldala qualche secondo.",
+    "**Ganache separata** (grasso oleoso da una parte, cioccolato granuloso dall'altra): un cucchiaio di panna o latte vegetale tiepido e mescola energicamente dal centro. **Per evitarlo:** scaldala piano e solo finché è tiepida."
+  ],
   adattare: [
     "Con le stesse dosi originali: una torta da 20 cm (a 170 °C servono circa 35–40 minuti: una torta unica è molto più alta delle tortine; prova stecchino dal minuto 30) oppure muffin tagliati a metà, farciti e ricoperti di ganache."
   ]
@@ -959,6 +1062,11 @@ window.RICETTE = [
       "**Frullare le patate qui va bene, a differenza del purè:** in una vellutata sono diluite in molto liquido, e un po' di amido liberato dà proprio la consistenza setosa che cerchi. Frulla comunque solo il tempo necessario: troppo a lungo la crema diventa collosa.",
       "**Olio a crudo nel frullatore:** frullato con la crema si {t:emulsioni|emulsiona} in goccioline finissime. Rende la vellutata più lucida e porta il profumo dell'olio, che la cottura farebbe perdere."
     ]}
+  ],
+  rimedi: [
+    "**Troppo liquida.** Falla sobbollire scoperta o frulla dentro una patata lessa. **Troppo densa:** brodo caldo.",
+    "**Collosa.** Frullata troppo a lungo: allungala con brodo e non frullare oltre.",
+    "**Lenticchie spaccate.** Bollore troppo forte; si usano lo stesso. **Per evitarlo:** fuoco dolce."
   ],
   adattare: [
     "**Densità:** più patate o meno brodo per una crema da cucchiaio; più brodo per una zuppa da bere in tazza.",

@@ -170,6 +170,7 @@
       }).join("")}</ul>`).join("");
     const passi = (r.passi || []).map((p) => `<li>${rich(p)}</li>`).join("");
     const extra = (r.extra || []).map((e) => `<h2 class="sec">${esc(e.titolo)}</h2><ul class="bul">${e.testo.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>`).join("");
+    const rimedi = (r.rimedi || []).length ? `<h2 class="sec">Se qualcosa va storto</h2><ul class="bul rimedi">${r.rimedi.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : "";
     const adattare = (r.adattare || []).length ? `<h2 class="sec">Come adattarla</h2><ul class="bul">${r.adattare.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : "";
     const abb = (r.abbinamenti || []).filter((a) => RM[a]);
     const abbin = abb.length ? `<h2 class="sec">Si abbina con</h2><div class="list">${abb.map((a) => cardRicetta(RM[a])).join("")}</div>` : "";
@@ -190,6 +191,7 @@
         <h2 class="sec">Procedimento</h2>
         <ol class="passi">${passi}</ol>
         ${extra}
+        ${rimedi}
         ${adattare}
         ${abbin}
         ${r.fonte ? `<p class="fonte">Fonte: ${r.fonte.url ? `<a href="${esc(r.fonte.url)}" target="_blank" rel="noopener">${esc(r.fonte.testo)}</a>` : esc(r.fonte.testo)}</p>` : ""}

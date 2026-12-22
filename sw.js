@@ -1,7 +1,7 @@
 // Service worker: l'app funziona anche offline.
 // Strategia "prima la rete": se c'è connessione prende sempre i file aggiornati,
 // altrimenti usa la copia salvata. Cambia VERSIONE a ogni aggiornamento.
-const VERSIONE = "ricettario-v5";
+const VERSIONE = "ricettario-v6";
 const FILE = [
   "./", "index.html", "style.css", "app.js", "manifest.webmanifest",
   "data/ricette.js", "data/ingredienti.js", "data/tecniche.js",
