@@ -899,7 +899,7 @@ window.RICETTE = [
     ]}
   ],
   adattare: [
-    "Con le stesse dosi originali: una torta da 20 cm (circa 20 minuti o più di cottura) oppure muffin tagliati a metà, farciti e ricoperti di ganache."
+    "Con le stesse dosi originali: una torta da 20 cm (a 170 °C servono circa 35–40 minuti: una torta unica è molto più alta delle tortine; prova stecchino dal minuto 30) oppure muffin tagliati a metà, farciti e ricoperti di ganache."
   ]
 },
 
@@ -940,7 +940,7 @@ window.RICETTE = [
   passi: [
     "**Funghi e lenticchie (senza ammollo):** metti in ammollo i porcini secchi in 200 ml di acqua tiepida per 20 minuti, poi scolali (conservando e filtrando il liquido con un colino a maglie fitte) e tritali. Nel frattempo, sciacqua le lenticchie e {t:cuocere-legumi-secchi|cuocile partendo da acqua fredda} con aglio e alloro a fuoco dolce per 20–25 minuti finché sono tenere ma integre. Sala solo a fine cottura, scola, elimina aglio e alloro e condiscile con 1 cucchiaio di olio.",
     "**Rosolatura dei porcini:** in padella scalda un filo d'olio e {t:calore-secco|rosola i porcini a fiamma viva} per 3–4 minuti; metti da parte 2 cucchiai di tocchetti per la decorazione finale.",
-    "**Cottura di patate e funghi:** stufa lo scalogno in casseruola con 2 cucchiai d'olio per 4–5 minuti, unisci le patate e i porcini restanti, sfuma con il vino bianco (se lo usi) e lascia evaporare. Copri a filo con l'acqua filtrata dei funghi e il brodo caldo; cuoci coperto per 18–20 minuti finché le patate sono morbide.",
+    "**Cottura di patate e funghi:** stufa lo scalogno in casseruola con 2 cucchiai d'olio per 4–5 minuti, unisci le patate e i porcini restanti, sfuma con il vino bianco (se lo usi) e lascia evaporare. Copri a filo con l'acqua filtrata dei funghi e il brodo caldo (versane quanto basta a coprire le patate e tieni il resto per regolare la densità dopo la frullatura); cuoci coperto per 18–20 minuti finché le patate sono morbide.",
     "**Frullatura:** unisci le foglioline di timo, un pizzico di noce moscata, sale e 2 cucchiai d'olio a crudo. {t:vellutate|Frulla con il mixer a immersione} fino a ottenere una crema liscia e setosa (regolando la densità con altro brodo caldo se serve).",
     "**Impiattamento:** versa la vellutata calda sul fondo di ciascun piatto, adagia al centro le lenticchie intere e i tocchetti di porcino tenuti da parte, quindi completa con timo fresco, pepe nero e un filo d'olio a crudo."
   ],
