@@ -222,7 +222,8 @@ window.RICETTE = [
     "**Scalda la padella o il wok al massimo, finché l'olio quasi fuma.** Metti le zucchine in un solo strato e lasciale ferme per 1–2 minuti, poi saltale per altri 2. Il fuoco altissimo e la padella non affollata le fanno {t:calore-secco|rosolare invece di stufare}. Toglile.",
     "**Se usi le uova,** strapazzale velocemente nella stessa padella e toglile.",
     "**Aggiungi un filo d'olio, il bianco dei cipollotti, l'aglio e lo zenzero per 30 secondi**, finché profumano senza scurirsi.",
-    "**Unisci piselli (2 minuti), poi noodles, zucchine, uova e la salsa rimescolata.** Salta per 1–2 minuti: l'{i:amido-mais|amido di mais} addensa la salsa, che diventa lucida e avvolge i noodles.",
+    "**Aggiungi i piselli nella stessa padella e saltali a fuoco alto per circa 2 minuti,** finché sono verde brillante e caldi. Non buttarli direttamente dal freezer: mentre prepari il resto mettili in un colino sotto l'acqua tiepida per un minuto e asciugali. Congelati abbasserebbero di colpo la temperatura della padella e rilascerebbero acqua, e tutto {t:calore-secco|cuocerebbe a vapore} invece di saltare. *Alternativa:* buttali nella pentola dei noodles negli ultimi 30 secondi, scolali e sciacquali insieme ai noodles, e uniscili in padella con loro.",
+    "**Unisci noodles, zucchine, uova e la salsa rimescolata.** Salta per 1–2 minuti: l'{i:amido-mais|amido di mais} addensa la salsa, che diventa lucida e avvolge i noodles.",
     "**Finisci con il verde dei cipollotti, il sesamo e il peperoncino.**"
   ],
   rimedi: [
