@@ -326,7 +326,7 @@ window.RICETTE = [
 {
   id: "medaglioni-ceci-patate",
   titolo: "Medaglioni di ceci e patate",
-  categoria: "secondi", cucina: "italiana", dieta: "vegetariano",
+  categoria: "secondi", cucina: "italiana", dieta: "vegetariano", possibileVegano: true, noteVegano: "Sostituisci l'uovo con un “uovo di lino”: 1 cucchiaio di semi di lino macinati e 3 cucchiai d'acqua, lasciati riposare 10 minuti finché diventano un gel; togli il parmigiano (aggiusta di sale). Il lino funziona perché qui l'uovo serve solo a legare.",
   tecnica: "Dare struttura a un impasto vegetale",
   tecniche: ["impasti-di-legumi", "spezie-nel-grasso", "calore-secco"],
   tempi: { prep: "30 min", riposo: "30 min in frigo", cottura: "35 min (patate 25 min, medaglioni 8 min)", totale: "circa 1 ora e 15 min" },
