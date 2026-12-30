@@ -103,13 +103,18 @@
   const ICONA_SG = `<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.8 8.2l2.1 2.1 4.3-4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const BADGE_SG = `<span class="badge-sg" title="Senza glutine">${ICONA_SG}senza glutine</span>`;
   const BADGE_PSG = `<span class="badge-sg poss" title="Possibile senza glutine scegliendo le marche giuste">${ICONA_SG}possibile senza glutine</span>`;
+  const ICONA_FOGLIA = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13c0-6 4-10 10-10 0 6-4 10-10 10z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 13l6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
+  const badgeDieta = (r) =>
+    (r.dieta === "vegano" ? `<span class="badge-diet vegano">${ICONA_FOGLIA}vegano</span>` :
+     r.dieta === "vegetariano" ? `<span class="badge-diet vegetariano">${ICONA_FOGLIA}vegetariano</span>` : "") +
+    (r.possibileVegano ? `<span class="badge-diet vegano poss">${ICONA_FOGLIA}possibile vegano</span>` : "");
   const badgeGlutine = (r) => r.glutine === "senza" ? BADGE_SG : r.glutine === "possibile" ? BADGE_PSG : "";
 
   function cardRicetta(r) {
     return `<a class="card" href="#/ricetta/${r.id}">
       <span class="card-t">${esc(r.titolo)}</span>
       <span class="card-m">${esc(r.tempi && r.tempi.totale ? r.tempi.totale : "")}${r.cucina ? " · " + esc(r.cucina) : ""}</span>
-      ${badgeGlutine(r)}
+      <span class="badges">${badgeDieta(r)}${badgeGlutine(r)}</span>
     </a>`;
   }
 
@@ -126,6 +131,7 @@
       </form>
       <h2 class="sec">Categorie</h2>
       <div class="cats">${cats}</div>
+      <a class="filtro-sg" href="#/vegano"><span class="badge-diet vegano">${ICONA_FOGLIA}vegano</span><span>${R.filter((r) => r.dieta === "vegano" || r.possibileVegano).length} ricette vegane o adattabili, ${R.filter((r) => r.dieta === "vegetariano").length} vegetariane</span></a>
       ${R.some((r) => r.glutine) ? `<a class="filtro-sg" href="#/senza-glutine">${BADGE_SG}<span>${R.filter((r) => r.glutine).length} ricette senza glutine o adattabili</span></a>` : ""}
       <h2 class="sec">Tutte le ricette</h2>
       ${CATEGORIE.filter((c) => R.some((r) => r.categoria === c.id)).map((c) => `
@@ -179,6 +185,7 @@
       <article class="ricetta">
         <p class="kicker">${esc(catNome(r.categoria))}${r.cucina ? " · cucina " + esc(r.cucina) : ""}</p>
         <h1>${esc(r.titolo)}</h1>
+        ${r.dieta || r.possibileVegano ? `<div class="sg-box"><p class="sg-line">${badgeDieta(r)}</p>${r.noteVegano ? `<p class="sg-note"><b>${r.dieta === "vegano" ? "Attenzione a:" : "Versione vegana:"}</b> ${rich(r.noteVegano)}</p>` : ""}</div>` : ""}
         ${r.glutine ? `<div class="sg-box"><p class="sg-line">${badgeGlutine(r)} <a href="#/tecnica/cucina-senza-glutine">cosa controllare</a></p>${r.noteGlutine ? `<p class="sg-note"><b>${r.glutine === "possibile" ? "Basta scegliere:" : "Attenzione a:"}</b> ${rich(r.noteGlutine)}</p>` : ""}</div>` : ""}
         ${r.tecnica ? `<p class="lead">${esc(r.tecnica)}</p>` : ""}
         ${tempi ? `<div class="tempi">${tempi}</div>` : ""}
@@ -275,7 +282,7 @@
   function vistaCerca(q) {
     setTab("ricette"); header("Cerca", true);
     const nq = norm(q || "");
-    const testo = (o) => norm(JSON.stringify(o).replace(/\{[tir]:[\w-]+\|/g, "") + (o.glutine ? " senza glutine celiaco gluten free" : ""));
+    const testo = (o) => norm(JSON.stringify(o).replace(/\{[tir]:[\w-]+\|/g, "") + (o.glutine ? " senza glutine celiaco gluten free" : "") + (o.dieta ? " " + o.dieta : "") + (o.possibileVegano ? " vegano" : ""));
     const hit = (o) => nq.split(/\s+/).filter(Boolean).every((w) => testo(o).includes(w));
     const tit = (o, k) => norm(o[k]).includes(nq);
     const ord = (arr, k) => arr.sort((a, b) => tit(b, k) - tit(a, k));
@@ -318,6 +325,16 @@
       <div class="list">${psg.map(cardRicetta).join("")}</div>`;
   }
 
+  function vistaVegano() {
+    setTab("ricette"); header("Vegano e vegetariano", true);
+    const grp = (t, intro, list) => list.length ? `<h2 class="sec">${t}</h2><p class="intro">${intro}</p><div class="list">${list.map(cardRicetta).join("")}</div>` : "";
+    app.innerHTML =
+      grp("Vegane", "Senza ingredienti di origine animale.", R.filter((r) => r.dieta === "vegano")) +
+      grp("Possibile vegane", "I latticini, le uova o il pesce non sono strutturali: si tolgono o si sostituiscono senza cambiare la ricetta. In ogni ricetta trovi come.", R.filter((r) => r.possibileVegano)) +
+      grp("Vegetariane", "Con latticini o uova che fanno parte della struttura del piatto.", R.filter((r) => r.dieta === "vegetariano" && !r.possibileVegano)) +
+      `<p class="intro">Nota: parmigiano, pecorino e molti formaggi stagionati si fanno con caglio animale; per i vegetariani stretti esistono formaggi con caglio vegetale o microbico.</p>`;
+  }
+
   function vistaNonTrovato() {
     header("Non trovato", true);
     app.innerHTML = `<p class="empty">Pagina non trovata. <a href="#/">Torna alle ricette</a>.</p>`;
@@ -333,6 +350,7 @@
       case "": return vistaHome(fromSearch);
       case "categoria": return vistaCategoria(arg);
       case "senza-glutine": return vistaSenzaGlutine();
+      case "vegano": return vistaVegano();
       case "ricetta": return vistaRicetta(arg);
       case "ingredienti": return vistaIngredienti();
       case "ingrediente": return vistaIngrediente(arg);

@@ -368,6 +368,118 @@ window.TECNICHE = [
   ]
 },
 {
+  id: "marinatura", tipo: "tecnica",
+  titolo: "Marinatura",
+  sintesi: "Un bagno di sale, acido, grasso e aromi prima della cottura: insaporisce soprattutto la superficie, e solo il sale penetra davvero.",
+  perche: [
+    "**Il sale** è l'unico ingrediente della marinata che entra in profondità: richiama acqua, scioglie in parte le proteine e le rende più succose in cottura (è il principio della salamoia).",
+    "**L'acido** (limone, aceto, vino, yogurt) lavora solo in superficie: in tempi brevi la ammorbidisce e la insaporisce, ma se resta troppo a lungo la “cuoce” e la rende farinosa o stopposa. Lo yogurt è il più delicato, per questo è usato tanto nelle marinate indiane.",
+    "**L'olio** trasporta gli aromi che si sciolgono nel grasso (aglio, erbe, spezie), come nel principio delle {t:spezie-nel-grasso|spezie nel grasso}.",
+    "**Zuccheri** (miele, soia, mirin) aiutano la doratura, ma bruciano in fretta.",
+    "Alcuni frutti crudi (ananas, kiwi, papaya) contengono enzimi che sciolgono le proteine: pochi minuti ammorbidiscono, ore rendono la carne pastosa."
+  ],
+  come: [
+    "Componi la marinata: sale (o salsa di soia), un acido, un grasso, aromi. Una base: 3 parti di olio, 1 di acido, sale, aglio, erbe o spezie.",
+    "Metti l'alimento in un contenitore o in un sacchetto chiuso, ben avvolto dalla marinata, e tienilo **in frigo**, girandolo ogni tanto.",
+    "Tempi indicativi: pesce e gamberi 15–30 minuti; pollo a pezzi 2–12 ore; manzo e maiale 4–24 ore; tofu e verdure da 30 minuti a 2 ore. Con marinate molto acide o con enzimi, tempi più brevi.",
+    "Prima di cuocere **scola e asciuga bene**: un pezzo bagnato non rosola (vedi {t:calore-secco|calore secco}).",
+    "Se vuoi usare la marinata come salsa, mettine da parte una porzione prima di immergere l'alimento crudo, oppure falla bollire per qualche minuto."
+  ],
+  segnali: [
+    "La superficie ha preso colore e profumo; il pesce non deve diventare opaco come se fosse cotto (succede con troppo acido)."
+  ],
+  errori: [
+    "Marinare a lungo in molto acido: la superficie diventa farinosa o gommosa.",
+    "Marinare a temperatura ambiente: sempre in frigo.",
+    "Usare come salsa la marinata in cui è stata la carne cruda senza farla bollire.",
+    "Cuocere il pezzo ancora gocciolante: bolle invece di rosolare."
+  ],
+  adattare: [
+    "**Marinatura a secco:** sale e spezie strofinati sulla superficie e lasciati riposare in frigo (anche scoperti, per asciugare la pelle del pollo). Dà più crosta di una marinata liquida.",
+    "**Per il tofu** la marinata funziona meglio dopo averlo pressato: assorbe di più. Le glasse (vedi {t:glassare|glassare}) sono un'alternativa più rapida.",
+    "**Verdure:** zucchine, melanzane e funghi in olio, limone, aglio ed erbe per 30 minuti prima della griglia."
+  ]
+},
+{
+  id: "impasto-gnocchi", tipo: "tecnica",
+  titolo: "Impasto degli gnocchi di patate",
+  sintesi: "Patate farinose cotte con la buccia, passate calde e lasciate sfumare, il minimo di farina e un impasto veloce: gnocchi soffici.",
+  perche: [
+    "La patata porta amido e acqua; la farina lega. Più acqua resta nella patata, più farina serve, e la farina in eccesso rende gli gnocchi duri.",
+    "Lavorare a lungo sviluppa il glutine della farina: l'impasto diventa elastico e gli gnocchi gommosi.",
+    "Frullare o schiacciare a freddo rompe le cellule della patata e libera l'amido: l'impasto diventa colloso."
+  ],
+  come: [
+    "Patate farinose, lessate con la buccia partendo da acqua fredda (o cotte al forno).",
+    "Pelate e passate allo schiacciapatate ancora calde; lasciate sfumare qualche minuto.",
+    "Farina circa un quarto del peso delle patate, aggiunta un po' alla volta; impasto di 1–2 minuti.",
+    "Prova un gnocco in acqua bollente prima di formarli tutti.",
+    "Cilindri di 2 cm, tocchetti di 2 cm, vassoio infarinato; cottura o congelamento entro un'ora."
+  ],
+  segnali: [
+    "Impasto morbido, liscio, appena appiccicoso; il gnocco di prova tiene la forma e sale a galla in 1–2 minuti."
+  ],
+  errori: [
+    "Patate a pasta gialla o lessate senza buccia: troppa acqua.",
+    "Aggiungere farina all'impasto invece che a mani e spianatoia.",
+    "Lasciare gli gnocchi crudi in frigo per ore."
+  ],
+  adattare: [
+    "Lo stesso principio vale per gnocchi di zucca, di ricotta o di spinaci: più acqua ha l'ingrediente, più va asciugato prima."
+  ]
+},
+{
+  id: "sugo-di-pomodoro", tipo: "tecnica",
+  titolo: "Il sugo di pomodoro di base",
+  sintesi: "Olio aromatizzato con aglio o cipolla, pomodoro, sale e 15–20 minuti di cottura: la base di mille piatti.",
+  perche: [
+    "L'olio scaldato con l'aglio (o la cipolla) ne prende l'aroma e lo porta in tutto il sugo.",
+    "La cottura fa evaporare l'acqua, concentra il pomodoro e toglie il sapore di crudo; il sale va dall'inizio perché si distribuisca.",
+    "Il pomodoro è acido: un pizzico di zucchero, o la dolcezza della cipolla, lo arrotonda quando serve."
+  ],
+  come: [
+    "Olio a fuoco basso con aglio schiacciato (toglilo quando è dorato) o cipolla tritata appassita.",
+    "Passata o pelati schiacciati, sale, cottura a fuoco medio semicoperta per 15–20 minuti.",
+    "A fine cottura basilico spezzettato e olio a crudo."
+  ],
+  segnali: [
+    "Il sugo si è ristretto, ha un colore più scuro e l'olio comincia ad affiorare ai bordi."
+  ],
+  errori: [
+    "Aglio bruciato: amaro in tutto il sugo.",
+    "Troppa cottura con il basilico dentro: perde il profumo."
+  ],
+  adattare: [
+    "Con la cipolla è più dolce e rotondo, con l'aglio più leggero e profumato.",
+    "Base per pasta, gnocchi, polpette, parmigiane; con capperi e olive diventa una puttanesca, con peperoncino un'arrabbiata."
+  ]
+},
+{
+  id: "congelare-preparazioni", tipo: "tecnica",
+  titolo: "Congelare e preparare in anticipo",
+  sintesi: "Alcune preparazioni si congelano crude e si cuociono da surgelate (gnocchi, polpette, medaglioni); altre si cuociono e si scaldano (sughi, zuppe, polpette nel sugo).",
+  perche: [
+    "Congelare in fretta, a pezzi separati, forma cristalli di ghiaccio piccoli che danneggiano meno la struttura.",
+    "Cuocere da surgelato evita che il pezzo si scongeli lentamente rilasciando acqua e diventando molle."
+  ],
+  come: [
+    "Pezzi distanziati su un vassoio infarinato o con carta forno, in freezer finché sono duri (circa 1 ora), poi in un sacchetto chiuso.",
+    "Etichetta con nome e data; la maggior parte delle preparazioni di casa sta bene 1–3 mesi.",
+    "Gnocchi: da surgelati in acqua bollente, in più volte. Sughi e zuppe: scongelamento in frigo o direttamente in pentola a fuoco dolce.",
+    "Avanzi cotti: in frigo entro due ore dalla cottura, in contenitori chiusi."
+  ],
+  segnali: [
+    "I pezzi sul vassoio sono duri e non si attaccano più tra loro: si possono insacchettare."
+  ],
+  errori: [
+    "Mettere in freezer pezzi ammucchiati: diventano un blocco unico.",
+    "Scongelare gnocchi o polpette crude prima di cuocerle: si sfaldano."
+  ],
+  adattare: [
+    "Il sugo di pomodoro, il ragù, le vellutate, il brodo e i legumi cotti si congelano benissimo in porzioni."
+  ]
+},
+{
   id: "tostare", tipo: "tecnica",
   titolo: "Tostare a secco",
   sintesi: "Pochi minuti in padella asciutta trasformano semi, frutta secca, pangrattato e spezie intere: più profumo, niente sapore di crudo.",

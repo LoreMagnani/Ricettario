@@ -15,7 +15,7 @@ window.RICETTE = [
 {
   id: "pasta-cavolo-nero",
   titolo: "Pasta con cavolo nero, acciughe e pangrattato croccante",
-  categoria: "primi", cucina: "italiana",
+  categoria: "primi", cucina: "italiana", possibileVegano: true, noteVegano: "Togli acciughe e pecorino: il pangrattato tostato dà comunque sapidità e croccantezza; aggiusta di sale e limone.",
   tecnica: "Saltare a fuoco vivo e mantecare",
   tecniche: ["saltare", "mantecare", "tostare", "spezie-nel-grasso"],
   tempi: { prep: "15 min", cottura: "15 min", totale: "circa 30 min" },
@@ -53,7 +53,7 @@ window.RICETTE = [
 {
   id: "nastri-zucchine-funghi",
   titolo: "Nastri di zucchine al ragù di funghi",
-  categoria: "primi", cucina: "italiana", glutine: "possibile", noteGlutine: "Salsa di soia: usa un tamari o una salsa di soia certificata senza glutine, oppure omettila.",
+  categoria: "primi", cucina: "italiana", glutine: "possibile", noteGlutine: "Salsa di soia: usa un tamari o una salsa di soia certificata senza glutine, oppure omettila.", dieta: "vegetariano", possibileVegano: true, noteVegano: "Togli il parmigiano: il ragù di funghi regge da solo.",
   tecnica: "Tagliare le zucchine a nastro, rosolare i funghi e costruire un ragù saporito",
   tecniche: ["soffritto", "calore-secco", "tempo-del-sale"],
   tempi: { prep: "20 min (più 20 min di ammollo dei porcini, nel frattempo)", cottura: "45 min", totale: "circa 1 ora" },
@@ -98,7 +98,7 @@ window.RICETTE = [
 {
   id: "zuppa-lenticchie-rosse",
   titolo: "Zuppa di lenticchie rosse alla turca con burro alla paprika e menta",
-  categoria: "primi", cucina: "turca", glutine: "possibile", noteGlutine: "Brodo o dado, spezie e lenticchie con la dicitura “senza glutine”; per servire, pane senza glutine.",
+  categoria: "primi", cucina: "turca", glutine: "possibile", noteGlutine: "Brodo o dado, spezie e lenticchie con la dicitura “senza glutine”; per servire, pane senza glutine.", dieta: "vegetariano", possibileVegano: true, noteVegano: "Olio extravergine al posto del burro per il condimento alla paprika; senza yogurt (o con yogurt vegetale).",
   tecnica: "Soffritto, concentrato tostato e burro speziato finale",
   tecniche: ["soffritto", "spezie-nel-grasso", "acido-alla-fine"],
   tempi: { prep: "10 min", cottura: "35 min", totale: "circa 45 min" },
@@ -141,7 +141,7 @@ window.RICETTE = [
 {
   id: "risotto-piselli-menta",
   titolo: "Risotto ai piselli, menta e limone",
-  categoria: "primi", cucina: "italiana", glutine: "possibile", noteGlutine: "Brodo o dado certificato senza glutine.",
+  categoria: "primi", cucina: "italiana", glutine: "possibile", noteGlutine: "Brodo o dado certificato senza glutine.", dieta: "vegetariano", possibileVegano: true, noteVegano: "Manteca con olio extravergine al posto di burro e parmigiano: la crema di piselli e l'amido danno comunque cremosità; un pizzico di sale in più.",
   tecnica: "Risotto: tostatura e mantecatura · nuovo abbinamento: piselli e menta",
   tecniche: ["risotto", "mantecare", "soffritto"],
   tempi: { prep: "10 min", cottura: "25 min", riposo: "2 min", totale: "circa 40 min" },
@@ -186,7 +186,7 @@ window.RICETTE = [
 {
   id: "noodles-saltati",
   titolo: "Noodles saltati con zucchine e piselli, salsa di soia e sesamo",
-  categoria: "primi", cucina: "cinese",
+  categoria: "primi", cucina: "cinese", dieta: "vegetariano", possibileVegano: true, noteVegano: "Senza uova, e con zucchero invece del miele.",
   tecnica: "Saltare a fuoco altissimo e preparare una salsa bilanciata",
   tecniche: ["saltare", "mise-en-place", "equilibrio-dei-sapori", "tostare"],
   tempi: { prep: "15 min", cottura: "15 min, noodles compresi", totale: "circa 30 min" },
@@ -242,7 +242,7 @@ window.RICETTE = [
 {
   id: "orzo-alla-greca",
   titolo: "Orzo cremoso alla greca con zucchine, feta, aneto e limone",
-  categoria: "primi", cucina: "greca",
+  categoria: "primi", cucina: "greca", dieta: "vegetariano",
   tecnica: "Pasta risottata, cioè cotta nel brodo che assorbe · nuovo sapore: aneto e feta",
   tecniche: ["pasta-risottata", "calore-secco", "tempo-del-sale", "spezie-nel-grasso"],
   tempi: { prep: "10 min", cottura: "25 min", totale: "circa 35 min" },
@@ -285,7 +285,7 @@ window.RICETTE = [
 {
   id: "torta-salata-porri",
   titolo: "Torta salata ai porri stufati e taleggio",
-  categoria: "secondi", cucina: "italiana",
+  categoria: "secondi", cucina: "italiana", dieta: "vegetariano",
   tecnica: "Stufatura lenta e cottura in bianco della pasta",
   tecniche: ["stufare", "tempo-del-sale", "cottura-in-bianco"],
   tempi: { prep: "15 min", cottura: "circa 1 ora (porri 25 min, guscio 12 min, forno 35 min)", riposo: "10 min", totale: "circa 1 ora e 20 min (il guscio cuoce mentre stufano i porri)" },
@@ -326,7 +326,7 @@ window.RICETTE = [
 {
   id: "medaglioni-ceci-patate",
   titolo: "Medaglioni di ceci e patate",
-  categoria: "secondi", cucina: "italiana",
+  categoria: "secondi", cucina: "italiana", dieta: "vegetariano",
   tecnica: "Dare struttura a un impasto vegetale",
   tecniche: ["impasti-di-legumi", "spezie-nel-grasso", "calore-secco"],
   tempi: { prep: "30 min", riposo: "30 min in frigo", cottura: "35 min (patate 25 min, medaglioni 8 min)", totale: "circa 1 ora e 15 min" },
@@ -371,7 +371,7 @@ window.RICETTE = [
 {
   id: "curry-zucca-ceci",
   titolo: "Curry di zucca e ceci al latte di cocco",
-  categoria: "secondi", cucina: "indiana", glutine: "possibile", noteGlutine: "Spezie e garam masala con la dicitura “senza glutine”; controlla in etichetta ceci in barattolo e latte di cocco.",
+  categoria: "secondi", cucina: "indiana", glutine: "possibile", noteGlutine: "Spezie e garam masala con la dicitura “senza glutine”; controlla in etichetta ceci in barattolo e latte di cocco.", dieta: "vegano",
   tecnica: "Spezie a strati e brasatura in liquido",
   tecniche: ["spezie-nel-grasso", "brasare", "soffritto", "acido-alla-fine"],
   tempi: { prep: "15 min", cottura: "40 min", totale: "circa 1 ora (il riso cuoce in parallelo)" },
@@ -422,7 +422,7 @@ window.RICETTE = [
 {
   id: "tacos-ceci",
   titolo: "Tacos di ceci croccanti con cipolla in salamoia e crema al lime",
-  categoria: "secondi", cucina: "messicana", glutine: "possibile", noteGlutine: "Tortillas 100% mais certificate senza glutine (molte contengono anche frumento); spezie con la dicitura “senza glutine”.",
+  categoria: "secondi", cucina: "messicana", glutine: "possibile", noteGlutine: "Tortillas 100% mais certificate senza glutine (molte contengono anche frumento); spezie con la dicitura “senza glutine”.", dieta: "vegetariano", possibileVegano: true, noteVegano: "Senza feta, e con la salsa tahina (o uno yogurt vegetale) al posto della crema allo yogurt.",
   tecnica: "Salamoia veloce e ceci croccanti in padella · nuovo sapore: cucina messicana",
   tecniche: ["salamoia", "calore-secco", "spezie-nel-grasso", "equilibrio-dei-sapori"],
   tempi: { prep: "20 min", riposo: "30 min per la salamoia (nel frattempo cuoci i ceci)", cottura: "15 min", totale: "circa 45 min" },
@@ -474,7 +474,7 @@ window.RICETTE = [
 {
   id: "falafel-ceci-piselli",
   titolo: "Falafel di ceci e piselli con insalata al sumac",
-  categoria: "secondi", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Spezie e farina di ceci con la dicitura “senza glutine”; pita senza glutine, oppure falafel serviti nel piatto con l'insalata.",
+  categoria: "secondi", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Spezie e farina di ceci con la dicitura “senza glutine”; pita senza glutine, oppure falafel serviti nel piatto con l'insalata.", dieta: "vegano",
   tecnica: "Frittura e impasti con legumi crudi · nuovo sapore: cucina mediorientale",
   tecniche: ["frittura", "impasti-di-legumi", "acido-alla-fine"],
   tempi: { ammollo: "12–24 ore, dalla sera prima", prep: "25 min", riposo: "30–60 min in frigo", cottura: "20 min di frittura", totale: "il giorno stesso circa 1 ora e 15 min" },
@@ -533,7 +533,7 @@ window.RICETTE = [
 {
   id: "tofu-glassato-miso",
   titolo: "Tofu croccante glassato al miso con zucchine",
-  categoria: "secondi", cucina: "giapponese", glutine: "possibile", noteGlutine: "Miso di soia o di riso certificato (alcuni miso contengono orzo); tamari al posto della salsa di soia; mirin controllato in etichetta.",
+  categoria: "secondi", cucina: "giapponese", glutine: "possibile", noteGlutine: "Miso di soia o di riso certificato (alcuni miso contengono orzo); tamari al posto della salsa di soia; mirin controllato in etichetta.", dieta: "vegano", noteVegano: "Nella glassa scegli lo zucchero invece del miele.",
   tecnica: "Pressare, infarinare e glassare · nuovo sapore: miso, l'umami fermentato giapponese",
   tecniche: ["tofu", "glassare", "saltare", "calore-secco"],
   tempi: { prep: "10 min", riposo: "20–30 min di pressatura del tofu (nel frattempo prepari riso e glassa)", cottura: "20 min", totale: "circa 50 min" },
@@ -591,7 +591,7 @@ window.RICETTE = [
 {
   id: "rosti-patate",
   titolo: "Rösti di patate",
-  categoria: "contorni", cucina: "svizzera", glutine: "senza",
+  categoria: "contorni", cucina: "svizzera", glutine: "senza", dieta: "vegetariano", possibileVegano: true, noteVegano: "Solo olio al posto di burro e olio: viene un po' meno saporito ma altrettanto croccante.",
   tecnica: "Eliminare l'acqua per ottenere la crosta",
   tecniche: ["calore-secco", "tempo-del-sale"],
   tempi: { prep: "15 min (comprese due attese da 5 min)", cottura: "22 min", totale: "circa 40 min" },
@@ -636,7 +636,7 @@ window.RICETTE = [
 {
   id: "cavolfiore-arrosto",
   titolo: "Cavolfiore arrosto con cumino e paprika",
-  categoria: "contorni", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Paprika e cumino con la dicitura “senza glutine”.",
+  categoria: "contorni", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Paprika e cumino con la dicitura “senza glutine”.", dieta: "vegano",
   tecnica: "Arrostire a calore alto e attivare le spezie nel grasso",
   tecniche: ["arrostire", "calore-secco", "spezie-nel-grasso"],
   tempi: { prep: "10 min", cottura: "25 min", totale: "circa 35 min" },
@@ -671,7 +671,7 @@ window.RICETTE = [
 {
   id: "insalata-radicchio-arance",
   titolo: "Insalata di radicchio, arance e noci",
-  categoria: "contorni", cucina: "italiana", glutine: "senza",
+  categoria: "contorni", cucina: "italiana", glutine: "senza", dieta: "vegano",
   tecnica: "Bilanciare un piatto crudo: amaro, dolce, acido e grasso",
   tecniche: ["equilibrio-dei-sapori", "emulsioni", "tostare"],
   tempi: { prep: "20 min", totale: "circa 20 min" },
@@ -706,7 +706,7 @@ window.RICETTE = [
 {
   id: "salsa-yogurt-limone",
   titolo: "Salsa allo yogurt, limone e aglio",
-  categoria: "salse", cucina: "mediorientale", glutine: "senza", noteGlutine: "Usa uno yogurt greco bianco, senza aggiunte.",
+  categoria: "salse", cucina: "mediorientale", glutine: "senza", noteGlutine: "Usa uno yogurt greco bianco, senza aggiunte.", dieta: "vegetariano",
   tecnica: "Salsa fredda: grasso, acido e sale in equilibrio",
   tecniche: ["equilibrio-dei-sapori"],
   tempi: { prep: "5 min", totale: "5 min" },
@@ -733,7 +733,7 @@ window.RICETTE = [
 {
   id: "salsa-tahina-limone",
   titolo: "Salsa tahina al limone",
-  categoria: "salse", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Tahina con la dicitura “senza glutine”.",
+  categoria: "salse", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Tahina con la dicitura “senza glutine”.", dieta: "vegano",
   tecnica: "Un'emulsione che prima si blocca e poi si scioglie",
   tecniche: ["emulsioni"],
   tempi: { prep: "5 min", totale: "5 min" },
@@ -765,7 +765,7 @@ window.RICETTE = [
 {
   id: "salsa-verde",
   titolo: "Salsa verde",
-  categoria: "salse", cucina: "italiana", glutine: "possibile", noteGlutine: "Mollica di pane senza glutine.",
+  categoria: "salse", cucina: "italiana", glutine: "possibile", noteGlutine: "Mollica di pane senza glutine.", possibileVegano: true, noteVegano: "Senza acciughe: aumenta un po' i capperi.",
   tecnica: "Un'erba fresca sostenuta da acido, sale e un legante",
   tecniche: ["emulsioni", "equilibrio-dei-sapori"],
   tempi: { prep: "10 min", riposo: "30 min", totale: "40 min" },
@@ -800,7 +800,7 @@ window.RICETTE = [
 {
   id: "crema-peperoni-noci",
   titolo: "Crema di peperoni arrostiti e noci",
-  categoria: "salse", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Pangrattato senza glutine; spezie con la dicitura “senza glutine”.",
+  categoria: "salse", cucina: "mediorientale", glutine: "possibile", noteGlutine: "Pangrattato senza glutine; spezie con la dicitura “senza glutine”.", dieta: "vegetariano", possibileVegano: true, noteVegano: "Zucchero o sciroppo d'acero al posto del miele.",
   tecnica: "Dare corpo con frutta secca e pane, bilanciare il dolce con l'acido",
   tecniche: ["tostare", "equilibrio-dei-sapori"],
   tempi: { prep: "10 min, compresa la tostatura delle noci", totale: "10 min" },
@@ -836,7 +836,7 @@ window.RICETTE = [
 {
   id: "vinaigrette-senape",
   titolo: "Vinaigrette alla senape",
-  categoria: "salse", cucina: "francese", glutine: "possibile", noteGlutine: "Senape con la dicitura “senza glutine”.",
+  categoria: "salse", cucina: "francese", glutine: "possibile", noteGlutine: "Senape con la dicitura “senza glutine”.", dieta: "vegano", noteVegano: "Senza miele (o con sciroppo d'acero).",
   tecnica: "Un'emulsione stabilizzata: 3 parti di olio, 1 di acido",
   tecniche: ["emulsioni", "equilibrio-dei-sapori"],
   tempi: { prep: "3 min", totale: "3 min" },
@@ -870,7 +870,7 @@ window.RICETTE = [
 {
   id: "riso-basmati",
   titolo: "Riso basmati per assorbimento",
-  categoria: "basi", cucina: "indiana", glutine: "senza",
+  categoria: "basi", cucina: "indiana", glutine: "senza", dieta: "vegano",
   tecnica: "Cottura per assorbimento: tutta l'acqua finisce nel chicco",
   tecniche: ["cuocere-il-riso"],
   tempi: { prep: "3 min", cottura: "12 min", riposo: "10 min", totale: "circa 25 min" },
@@ -899,7 +899,7 @@ window.RICETTE = [
 {
   id: "cipolla-in-salamoia",
   titolo: "Cipolla rossa in salamoia veloce",
-  categoria: "basi", cucina: "messicana", glutine: "senza", noteGlutine: "Usa aceto di vino o di mele (non aceto di malto).",
+  categoria: "basi", cucina: "messicana", glutine: "senza", noteGlutine: "Usa aceto di vino o di mele (non aceto di malto).", dieta: "vegano",
   tecnica: "Salamoia veloce: l'acido “cuoce” senza fuoco",
   tecniche: ["salamoia"],
   tempi: { prep: "10 min", riposo: "30–60 min", totale: "circa 40 min" },
@@ -935,7 +935,7 @@ window.RICETTE = [
 {
   id: "sachertorte-mini",
   titolo: "Sachertorte mini vegetali (senza uova, burro e latticini)",
-  categoria: "dolci", cucina: "austriaca",
+  categoria: "dolci", cucina: "austriaca", dieta: "vegano", noteVegano: "Controlla che il cioccolato fondente non contenga latte.",
   tecnica: "Impasto vegetale non montato, cottura in due infornate, ganache",
   tecniche: ["impasti-dolci-senza-uova", "ganache"],
   tempi: { prep: "30 min", cottura: "2 infornate da 20–25 min", riposo: "raffreddamento completo, poi almeno 1 ora in frigo", totale: "circa 3 ore" },
@@ -1013,7 +1013,7 @@ window.RICETTE = [
 {
   id: "vellutata-patate-porcini-lenticchie",
   titolo: "Vellutata di patate e porcini con lenticchie intere",
-  categoria: "primi", cucina: "italiana", glutine: "senza", noteGlutine: "Brodo vegetale (o dado) certificato senza glutine; lenticchie con la dicitura “senza glutine”.",
+  categoria: "primi", cucina: "italiana", glutine: "senza", noteGlutine: "Brodo vegetale (o dado) certificato senza glutine; lenticchie con la dicitura “senza glutine”.", dieta: "vegano",
   tecnica: "Vellutata frullata e legumi cotti a parte: due consistenze nello stesso piatto",
   tecniche: ["vellutate", "cuocere-legumi-secchi", "calore-secco", "cucina-senza-glutine"],
   tempi: { prep: "15 min (più 20 min di ammollo dei porcini, nel frattempo)", cottura: "35 min", totale: "circa 50 min" },
@@ -1078,6 +1078,119 @@ window.RICETTE = [
     "**Altre vellutate con la stessa tecnica:** cavolfiore e patate, porri e patate, piselli e menta.",
     "**Senza vino:** sfuma con un mestolo di acqua dei funghi.",
     "**Elemento croccante senza glutine:** semi di zucca o nocciole tostati; crostini solo se di pane senza glutine."
+  ]
+},
+
+{
+  id: "gnocchi-patate-burro-salvia",
+  titolo: "Gnocchi di patate con burro, salvia e parmigiano",
+  categoria: "primi", cucina: "italiana", dieta: "vegetariano", possibileVegano: true, noteVegano: "Impasto senza uovo; condisci con olio extravergine e salvia, o con sugo di pomodoro.",
+  tecnica: "Impasto con poca farina",
+  tecniche: ["impasto-gnocchi", "congelare-preparazioni"],
+  tempi: { prep: "40 min", cottura: "40 min per le patate, 5 min per gli gnocchi", totale: "circa 1 ora e 30 min" },
+  porzioni: { n: 4, nome: ["persona", "persone"] },
+  principio: "Un buon gnocco è fatto di patata, non di farina. La farina serve solo a tenerlo insieme; più ne aggiungi, più diventa duro e gommoso. Il segreto sta tutto nell'usare patate asciutte, così ne serve poca.",
+  abbinamenti: ["polpette-ricotta-spinaci"],
+  gruppi: [
+    { titolo: "Per gli gnocchi", voci: [
+      { q: 1, u: "kg", n: "patate farinose (a pasta bianca), di misura simile", i: "patate" },
+      { q: 250, u: "g", n: "farina 00 (più quella per la spianatoia)" },
+      { q: 1, n: ["uovo (facoltativo)", "uova (facoltative)"] },
+      { q: 1, u: "cucchiaino", n: "sale", i: "sale" }
+    ]},
+    { titolo: "Per condire", voci: [
+      { q: 60, u: "g", n: "burro", i: "burro" },
+      { q: 10, n: ["foglia di salvia", "foglie di salvia"], i: "erbe-fresche" },
+      { q: 60, u: "g", n: "parmigiano grattugiato", i: "formaggi" }
+    ]}
+  ],
+  passi: [
+    "**Lessa le patate con la buccia, partendo da acqua fredda salata, per 35–45 minuti.** La buccia impedisce che assorbano acqua; partire a freddo le cuoce in modo uniforme fino al centro. Sono pronte quando una forchetta entra senza resistenza.",
+    "**Pelale ancora calde e passale subito allo schiacciapatate sulla spianatoia infarinata.** Aiutati con una forchetta infilzata e un coltellino. Allargale e lasciale sfumare 5 minuti: il vapore che esce è acqua che non dovrai compensare con la farina. Non usare il frullatore: rompe le cellule della patata, libera l'amido e l'impasto diventa colla.",
+    "**Fai una conca, metti sale, uovo e circa 200 g di farina e impasta velocemente** con la punta delle dita e un tarocco o una spatola, portando la farina verso il centro. Bastano 1–2 minuti: più lo lavori, più la farina sviluppa glutine e gli gnocchi diventano elastici e duri. L'impasto è giusto quando è morbido, liscio, appena appiccicoso, e si stacca dalle mani infarinate.",
+    "**Fai la prova:** cuoci un gnocco in acqua bollente salata. Se si sfalda, aggiungi un cucchiaio della farina rimasta alla volta e rifai la prova; se tiene, non aggiungerne altra.",
+    "**Dividi l'impasto in pezzi grandi come un mandarino** e tieni coperti quelli che non stai lavorando. Rotola ogni pezzo sulla spianatoia infarinata fino a un cilindro spesso 2 cm, mani aperte e leggere, dal centro verso l'esterno. Se si attacca, infarina mani e spianatoia, non l'impasto.",
+    "**Taglia a tocchetti di 2 cm.** Se vuoi le righe, fai rotolare ogni gnocco sul retro di una forchetta premendo leggermente col pollice: le righe trattengono il condimento. Tienili su un vassoio infarinato, senza sovrapporli.",
+    "**Sciogli il burro a fuoco medio con la salvia** finché le foglie sono croccanti e il burro profuma di nocciola (2–3 minuti).",
+    "**Cuoci gli gnocchi in abbondante acqua salata, pochi alla volta.** Quando vengono a galla aspetta 20–30 secondi e scolali con la schiumarola direttamente nel burro.",
+    "**Salta 30 secondi con un cucchiaio di acqua di cottura** e servi con il parmigiano."
+  ],
+  extra: [
+    { titolo: "Prepararli in anticipo", testo: [
+      "**Congelati crudi (il modo migliore):** appena formati, vassoi infarinati direttamente in freezer, gnocchi distanziati. Quando sono duri (circa 1 ora) passali in un sacchetto. Si cuociono **da surgelati**, senza scongelarli, in abbondante acqua bollente e in più volte, così l'acqua non smette di bollire; quando salgono a galla aspetta circa un minuto. Vedi {t:congelare-preparazioni|congelare}.",
+      "**Non tenerli crudi in frigo per ore:** gli gnocchi formati e lasciati in frigo diventano molli e si attaccano tra loro. Se non li cuoci entro un'ora, congelali.",
+      "**Fermarsi a metà:** se devi interromperti dopo aver fatto l'impasto, avvolgi i pezzi ben stretti nella pellicola e mettili in frigo per qualche ora. Al momento di formarli l'impasto sarà più morbido e appiccicoso, perché la patata rilascia acqua: lavora con spianatoia e mani ben infarinate, senza rimpastare, e rifai la prova. Servirà un po' più farina, quindi verranno leggermente meno soffici.",
+      "**Non riscaldare gnocchi già cotti:** diventano molli. Meglio congelarne una parte cruda e cuocerla al momento."
+    ]}
+  ],
+  rimedi: [
+    "**Si sfaldano in cottura.** Impasto troppo morbido: aggiungi poca farina alla volta e rifai la prova. **Per evitarlo:** patate ben asciutte e prova sempre un gnocco prima di formarli tutti.",
+    "**Duri o gommosi.** Troppa farina o impasto lavorato troppo; non si recuperano. **Per la prossima volta:** patate più asciutte e impasto veloce.",
+    "**Si attaccano tra loro sul vassoio.** Più farina, non sovrapporli, e cuocili o congelali entro un'ora.",
+    "**Burro nero e amaro.** È bruciato: rifallo a fuoco medio; deve profumare di nocciola."
+  ],
+  adattare: [
+    "**Senza uovo** sono più morbidi ma più delicati; con l'uovo tengono meglio la cottura.",
+    "**Patate al forno:** invece di lessarle, cuocile intere su un letto di sale grosso a 200 °C per circa 1 ora. Vengono più asciutte, e serve ancora meno farina.",
+    "**Al ragù:** è un classico. Tieni il ragù caldo e morbido (allungalo con un mestolo di acqua di cottura), scola gli gnocchi direttamente in padella e mescolali 30 secondi scuotendo la padella, perché sono fragili. Burro e salvia fanno risaltare il sapore della patata; il ragù è più ricco.",
+    "**Altri condimenti:** il sugo di pomodoro delle {r:polpette-ricotta-spinaci|polpette}, pesto, gorgonzola sciolto con un po' di latte.",
+    "**Dosi:** circa 250 g di patate a persona; la farina è circa un quarto del peso delle patate, ma decide la prova."
+  ]
+},
+{
+  id: "polpette-ricotta-spinaci",
+  titolo: "Polpette di ricotta e spinaci al sugo di pomodoro",
+  categoria: "secondi", cucina: "italiana", dieta: "vegetariano",
+  tecnica: "Il sugo di pomodoro di base e gli impasti delicati",
+  tecniche: ["sugo-di-pomodoro", "impasti-di-legumi", "congelare-preparazioni"],
+  tempi: { prep: "30 min (più almeno 2–3 ore per scolare la ricotta)", cottura: "30 min", totale: "circa 1 ora" },
+  porzioni: { n: 4, nome: ["persona (5 polpette)", "persone (5 polpette a testa)"] },
+  principio: "Un sugo semplice è fatto di pochi ingredienti trattati bene: olio, aglio o cipolla, pomodoro buono, tempo e sale giusto. Le polpette di ricotta sono delicate: cotte direttamente nel sugo restano morbide e prendono sapore, invece di seccarsi in padella.",
+  abbinamenti: ["gnocchi-patate-burro-salvia"],
+  gruppi: [
+    { titolo: "Per le polpette", voci: [
+      { q: 500, u: "g", n: "ricotta vaccina intera", i: "ricotta" },
+      { q: 300, u: "g", n: "spinaci freschi (o 400 g surgelati)" },
+      { q: 80, u: "g", n: "parmigiano grattugiato", i: "formaggi" },
+      { q: 1, n: ["uovo", "uova"] },
+      { q: 90, u: "g", n: "pangrattato (80–100 g, quanto basta)", i: "pangrattato" },
+      { n: "noce moscata, scorza di mezzo limone, sale", i: "agrumi" },
+      { n: "farina per rotolarle" }
+    ]},
+    { titolo: "Per il sugo", voci: [
+      { q: 700, u: "g", n: "passata di pomodoro (o pelati schiacciati)", i: "pomodoro" },
+      { q: 1, n: ["spicchio d'aglio (o mezza cipolla)", "spicchi d'aglio (o mezze cipolle)"], i: "aglio" },
+      { q: 4, u: "cucchiaio", n: "olio extravergine", i: "olio-evo" },
+      { n: "qualche foglia di basilico", i: "erbe-fresche" },
+      { n: "sale; un pizzico di zucchero solo se il pomodoro è molto acido", i: "sale" }
+    ]}
+  ],
+  passi: [
+    "**Scola la ricotta** in un colino a maglie fitte (o foderato con un canovaccio o carta da cucina) sopra una ciotola, coperta, in frigo: almeno 2–3 ore, meglio tutta la notte. Non serve schiacciarla: il siero esce da solo. Più è asciutta, meno pangrattato serve e più le polpette sono morbide.",
+    "**Cuoci gli spinaci in padella senza acqua finché appassiscono, poi strizzali fortissimo** e tritali. L'acqua è il nemico: farebbe sfaldare le polpette.",
+    "**Mescola ricotta, spinaci, parmigiano, uovo, noce moscata, scorza di limone e sale, poi aggiungi il pangrattato** finché l'impasto si forma senza attaccarsi troppo alle mani. Fai una polpetta di prova e cuocila nel sugo: se si apre, aggiungi pangrattato.",
+    "**Forma polpette grandi come una noce e rotolale nella farina.** La farina forma una pellicola che le protegge nel sugo. Mettile in frigo mentre prepari il sugo.",
+    "**{t:sugo-di-pomodoro|Sugo}:** scalda l'olio con l'aglio schiacciato a fuoco basso finché è dorato, poi toglilo. Versa il pomodoro, sala e cuoci 15 minuti a fuoco medio, semicoperto: la cottura toglie il sapore di crudo e concentra il pomodoro. Se è aspro, un pizzico di zucchero lo arrotonda.",
+    "**Adagia le polpette nel sugo, copri e cuoci 10–12 minuti a fuoco dolce.** Non girarle col cucchiaio: scuoti la padella o versaci sopra il sugo, perché sono fragili finché non si rassodano.",
+    "**Finisci con basilico spezzettato e un filo d'olio a crudo.**"
+  ],
+  extra: [
+    { titolo: "Prepararle in anticipo", testo: [
+      "**Il sugo** si può fare qualche ora prima e riscaldare; anche il giorno prima, in frigo.",
+      "**Le polpette cotte** si conservano in frigo 2–3 giorni in un contenitore chiuso con il loro sugo (mettile in frigo appena tiepide, comunque entro due ore). Si scaldano in padella coperta con un goccio d'acqua, a fuoco dolce, per circa 10 minuti, oppure al microonde.",
+      "**Ricotta del supermercato in vaschetta:** va bene, ma è più umida di quella fresca: scolala a lungo (anche tutta la notte) o, se hai poco tempo, strizzala delicatamente nel canovaccio. Scegli quella intera, non la light, che ha più acqua e rende le polpette più fragili."
+    ]}
+  ],
+  rimedi: [
+    "**Le polpette si aprono nel sugo.** Impasto troppo umido: per le prossime aggiungi pangrattato e ripassale nella farina; quelle aperte diventano un ottimo sugo per la pasta. **Per evitarlo:** ricotta e spinaci ben scolati e polpetta di prova.",
+    "**Sugo troppo acido.** Qualche minuto di cottura in più o un pizzico di zucchero.",
+    "**Sugo troppo liquido.** Fallo restringere scoperto prima di mettere le polpette."
+  ],
+  adattare: [
+    "**Il sugo base** serve anche per pasta, gnocchi e parmigiane. Con la cipolla è più dolce e rotondo; con l'aglio più profumato e leggero.",
+    "**Polpette in bianco:** rosolale in padella con un filo d'olio e servile con la {r:salsa-yogurt-limone|salsa allo yogurt} o la {r:salsa-verde|salsa verde}.",
+    "**Altre verdure:** bietole o cime di rapa al posto degli spinaci, sempre ben strizzate.",
+    "**Con gli {r:gnocchi-patate-burro-salvia|gnocchi}:** il sugo avanzato condisce benissimo anche gli gnocchi."
   ]
 }
 ];

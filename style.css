@@ -150,3 +150,15 @@ ul.ing .lnk-i { color: inherit; border-bottom: 1px dotted var(--muted); }
 .sg-box { margin: 0 0 12px; }
 .sg-box .sg-line { margin: 0; }
 .sg-note { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+
+/* vegano / vegetariano */
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.badges:empty { display: none; }
+.badges .badge-sg, .badges .badge-diet { margin-top: 0; }
+.badge-diet { white-space: nowrap; flex-shrink: 0; display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px 2px 6px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.badge-diet svg { width: 14px; height: 14px; }
+.badge-diet.vegano { background: var(--herb-soft); color: var(--herb); }
+.badge-diet.vegetariano { background: #f1ead5; color: #7a5d16; }
+@media (prefers-color-scheme: dark) { .badge-diet.vegetariano { background: #3a3220; color: #e0c27a; } }
+.badge-diet.poss { background: transparent; border: 1.5px solid currentColor; padding: 1px 8px 1px 5px; }
+.sg-line { flex-wrap: wrap; }
