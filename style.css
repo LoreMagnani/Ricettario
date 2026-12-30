@@ -162,3 +162,19 @@ ul.ing .lnk-i { color: inherit; border-bottom: 1px dotted var(--muted); }
 @media (prefers-color-scheme: dark) { .badge-diet.vegetariano { background: #3a3220; color: #e0c27a; } }
 .badge-diet.poss { background: transparent; border: 1.5px solid currentColor; padding: 1px 8px 1px 5px; }
 .sg-line { flex-wrap: wrap; }
+
+/* versioni vegana / senza glutine */
+.var-toggle { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+.vt { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 14px; font-weight: 700; padding: 8px 14px; border-radius: 999px; cursor: pointer; background: var(--card); border: 1.5px solid var(--line); color: var(--muted); }
+.vt svg { width: 16px; height: 16px; }
+.vt.vegano.on { background: var(--herb); border-color: var(--herb); color: #fff; }
+.vt.senzaGlutine.on { background: #2d6178; border-color: #2d6178; color: #fff; }
+.var-nota { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+ul.ing li.mod, ol.passi li.mod { background: var(--herb-soft); border-radius: 8px; padding-left: 8px; padding-right: 8px; }
+ol.passi li.mod { padding-left: 42px; padding-top: 6px; padding-bottom: 12px; }
+ol.passi li.mod::before { top: 6px; left: 6px; }
+.sg-promemoria { background: #e3eef3; }
+.sg-promemoria > b { color: #2d6178; }
+.sg-promemoria ul.bul { margin-top: 6px; }
+.sg-promemoria p { margin: 4px 0 0; }
+@media (prefers-color-scheme: dark) { .sg-promemoria { background: #22343c; } .sg-promemoria > b { color: #8cc3d9; } }

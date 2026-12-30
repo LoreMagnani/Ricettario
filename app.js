@@ -150,6 +150,7 @@
   }
 
   let porzioniCorrenti = {};
+  const varStato = {};
   function vistaRicetta(id) {
     const r = RM[id];
     if (!r) return vistaNonTrovato();
@@ -168,13 +169,44 @@
         <button type="button" class="pb" data-d="1" aria-label="Più">+</button>
         ${n !== base ? `<button type="button" class="reset">dosi originali</button>` : ""}
       </div>` : "";
-    const gruppi = (r.gruppi || []).map((g) => `
-      ${r.gruppi.length > 1 || g.titolo !== "Ingredienti" ? `<h3 class="sub">${esc(g.titolo)}</h3>` : ""}
-      <ul class="ing">${g.voci.map((v) => {
+    // versioni vegana / senza glutine
+    const VAR = r.varianti || {};
+    const st = varStato[id] || (varStato[id] = { vegano: false, senzaGlutine: false });
+    const attive = ["vegano", "senzaGlutine"].filter((k) => VAR[k] && st[k]);
+    const gruppiEff = (r.gruppi || []).map((g, gi) => ({ titolo: g.titolo, voci: g.voci.map((v, vi) => {
+      let out = { v, mod: false };
+      attive.forEach((k) => { const ov = (VAR[k].voci || {})[gi + "." + vi]; if (ov !== undefined) out = { v: ov, mod: true }; });
+      return out;
+    }) }));
+    const passiEff = (r.passi || []).map((p, pi) => {
+      let out = { p, mod: false };
+      attive.forEach((k) => { const ov = (VAR[k].passi || {})[String(pi)]; if (ov !== undefined) out = { p: ov, mod: true }; });
+      return out;
+    }).filter((x) => x.p !== null);
+    const NOMI_VAR = { vegano: "Versione vegana", senzaGlutine: "Versione senza glutine" };
+    const toggles = Object.keys(VAR).length ? `<div class="var-toggle">${["vegano", "senzaGlutine"].filter((k) => VAR[k]).map((k) =>
+      `<button type="button" class="vt ${k} ${st[k] ? "on" : ""}" data-k="${k}" aria-pressed="${st[k]}">${k === "vegano" ? ICONA_FOGLIA : ICONA_SG}${NOMI_VAR[k]}</button>`).join("")}</div>
+      ${attive.length ? `<p class="var-nota">Stai vedendo la versione ${attive.map((k) => ({ vegano: "vegana", senzaGlutine: "senza glutine" })[k]).join(" e ")}: le righe cambiate sono evidenziate.</p>` : ""}` : "";
+    const promemoriaSG = attive.includes("senzaGlutine") ? `<div class="box sg-promemoria"><b>Prima di iniziare: cucinare senza glutine</b><ul class="bul">
+      <li>Usa solo prodotti confezionati con la dicitura “senza glutine” (brodi, spezie, salse, legumi secchi).</li>
+      <li>Pentole, taglieri, mestoli e piano di lavoro puliti; niente utensili di legno già usati con farina, pane o pasta.</li>
+      <li>Non usare acqua, colino od olio già usati per pasta, pane o fritture impanate.</li>
+      <li>Cucina prima il piatto senza glutine e tienilo coperto e separato.</li>
+      <li>Al momento di servire: niente pane o crostini normali.</li></ul>
+      <p><a class="lnk lnk-t" href="#/tecnica/cucina-senza-glutine">Tutte le regole</a></p></div>` : "";
+    const differenze = Object.keys(VAR).length ? ["vegano", "senzaGlutine"].filter((k) => VAR[k]).map((k) =>
+      `<h2 class="sec">${NOMI_VAR[k]}: cosa cambia</h2><ul class="bul">${VAR[k].differenze.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>`).join("") : "";
+    const gruppi = gruppiEff.map((g) => {
+      const voci = g.voci.filter((x) => x.v !== null);
+      if (!voci.length) return "";
+      return `
+      ${gruppiEff.length > 1 || g.titolo !== "Ingredienti" ? `<h3 class="sub">${esc(g.titolo)}</h3>` : ""}
+      <ul class="ing">${voci.map(({ v, mod }) => {
         const txt = esc(voce(v, f));
-        return `<li>${v.i && IM[v.i] ? `<a class="lnk lnk-i" href="#/ingrediente/${v.i}">${txt}</a>` : txt}</li>`;
-      }).join("")}</ul>`).join("");
-    const passi = (r.passi || []).map((p) => `<li>${rich(p)}</li>`).join("");
+        return `<li class="${mod ? "mod" : ""}">${v.i && IM[v.i] ? `<a class="lnk lnk-i" href="#/ingrediente/${v.i}">${txt}</a>` : txt}</li>`;
+      }).join("")}</ul>`;
+    }).join("");
+    const passi = passiEff.map(({ p, mod }) => `<li class="${mod ? "mod" : ""}">${rich(p)}</li>`).join("");
     const extra = (r.extra || []).map((e) => `<h2 class="sec">${esc(e.titolo)}</h2><ul class="bul">${e.testo.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>`).join("");
     const rimedi = (r.rimedi || []).length ? `<h2 class="sec">Se qualcosa va storto</h2><ul class="bul rimedi">${r.rimedi.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : "";
     const adattare = (r.adattare || []).length ? `<h2 class="sec">Come adattarla</h2><ul class="bul">${r.adattare.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>` : "";
@@ -192,14 +224,17 @@
         ${r.conserva ? `<p class="meta"><b>Si conserva:</b> ${esc(r.conserva)}</p>` : ""}
         ${r.principio ? `<div class="box"><b>Il principio</b><p>${rich(r.principio)}</p></div>` : ""}
         ${tecn ? `<div class="chips"><span class="chips-l">Tecniche</span>${tecn}</div>` : ""}
+        ${toggles}
         <h2 class="sec">Ingredienti</h2>
         ${porz}
         ${gruppi}
+        ${promemoriaSG}
         <h2 class="sec">Procedimento</h2>
         <ol class="passi">${passi}</ol>
         ${extra}
         ${rimedi}
         ${adattare}
+        ${differenze}
         ${abbin}
         ${r.fonte ? `<p class="fonte">Fonte: ${r.fonte.url ? `<a href="${esc(r.fonte.url)}" target="_blank" rel="noopener">${esc(r.fonte.testo)}</a>` : esc(r.fonte.testo)}</p>` : ""}
       </article>`;
@@ -207,6 +242,10 @@
     app.querySelectorAll(".pb").forEach((b) => b.addEventListener("click", () => {
       const nn = Math.max(1, n + +b.dataset.d);
       porzioniCorrenti[id] = nn;
+      const y = window.scrollY; vistaRicetta(id); window.scrollTo(0, y);
+    }));
+    app.querySelectorAll(".vt").forEach((b) => b.addEventListener("click", () => {
+      st[b.dataset.k] = !st[b.dataset.k];
       const y = window.scrollY; vistaRicetta(id); window.scrollTo(0, y);
     }));
     const rs = app.querySelector(".reset");

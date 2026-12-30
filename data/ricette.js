@@ -40,6 +40,7 @@ window.RICETTE = [
     "Unisci la pasta con un altro mestolo di acqua e falla saltare per 2 minuti, finché il condimento diventa cremoso: è la {t:mantecare|mantecatura}.",
     "A fuoco spento aggiungi scorza e un po' di succo di limone, poi il pecorino. Metti il pangrattato sopra al momento di servire, così resta croccante."
   ],
+  varianti: {"vegano": {"voci": {"0.3": null, "0.8": null}, "passi": {"3": "Nel frattempo, in una padella larga, scalda il resto dell'olio con aglio a fettine e peperoncino a fuoco basso, finché l'aglio è appena dorato (circa 2 minuti): in questa fase {t:spezie-nel-grasso|l'olio assorbe gli aromi}.", "6": "A fuoco spento aggiungi scorza e un po' di succo di limone e assaggia di sale: senza acciughe e pecorino ne serve un pizzico in più. Metti abbondante pangrattato sopra al momento di servire: qui fa anche il lavoro del formaggio."}, "differenze": ["Senza acciughe e pecorino il piatto è più fresco e vegetale: la sapidità viene dal sale e dal pangrattato tostato, che prende il posto della parte saporita del formaggio.", "Per più profondità puoi aggiungere mezzo cucchiaio di capperi tritati nell'olio insieme all'aglio."]}},
   rimedi: [
     "**Condimento asciutto o pasta che si attacca.** Aggiungi un mestolo di acqua di cottura e salta di nuovo. **Per evitarlo:** prima di scolare tieni sempre da parte una tazza di acqua di cottura.",
     "**Aglio scuro e amaro.** Non si recupera: toglilo e rifai l'olio aromatico. **Per evitarlo:** fuoco basso finché le acciughe si sciolgono.",
@@ -86,6 +87,7 @@ window.RICETTE = [
     "Saltale poche alla volta in una padella larga e molto calda, con un filo d'olio, per 1–2 minuti: devono ammorbidirsi ma restare al dente.",
     "Disponi i nastri nei piatti con il ragù sopra, oppure mescolale con delicatezza perché non si rompano. Finisci con parmigiano e prezzemolo."
   ],
+  varianti: {"vegano": {"voci": {"0.13": null}, "passi": {"8": "Disponi i nastri nei piatti con il ragù sopra, oppure mescolali con delicatezza perché non si rompano. Finisci con prezzemolo e un filo d'olio a crudo."}, "differenze": ["Senza parmigiano il sapore dei funghi è ancora più in primo piano: la sapidità viene da porcini, concentrato e soia.", "Se ti manca qualcosa sopra, un cucchiaio di noci tostate e tritate dà corpo e croccantezza."]}, "senzaGlutine": {"voci": {"0.11": {"q": 1, "u": "cucchiaino", "n": "tamari o salsa di soia certificata senza glutine (facoltativa)", "i": "salsa-soia"}}, "differenze": ["La salsa di soia normale contiene frumento: usa il tamari o una soia certificata, oppure omettila. Gli altri ingredienti sono naturalmente senza glutine."]}},
   rimedi: [
     "**Ragù acquoso.** Lascialo restringere scoperto qualche minuto in più. **Per evitarlo:** funghi rosolati finché l'acqua è evaporata, zucchine salate e tamponate.",
     "**Nastri molli o spezzati.** Non tornano croccanti, ma il piatto resta buono. **Per evitarlo:** 1–2 minuti in padella caldissima, pochi alla volta."
@@ -128,6 +130,7 @@ window.RICETTE = [
     "Sciogli il burro in un pentolino finché smette di sfrigolare. Spegni il fuoco e aggiungi paprika piccante e menta: il burro diventa rosso e profumato, senza fumare.",
     "Servi con un filo di burro speziato, una spruzzata di limone e, se vuoi, lo yogurt."
   ],
+  varianti: {"vegano": {"voci": {"0.8": {"q": 3, "u": "cucchiaio", "n": "olio extravergine per il condimento", "i": "olio-evo"}, "0.12": {"q": 4, "u": "cucchiaio", "n": "yogurt vegetale denso, di soia (facoltativo)"}}, "passi": {"5": "Scalda l'olio in un pentolino per 1 minuto a fuoco medio. Spegni il fuoco, aspetta qualche secondo e aggiungi paprika piccante e menta: l'olio diventa rosso e profumato. Nell'olio la paprika brucia ancora più in fretta che nel burro, per questo va a fuoco spento.", "6": "Servi con un filo di olio speziato, una spruzzata di limone e, se vuoi, lo yogurt vegetale."}, "differenze": ["L'olio al posto del burro dà un condimento più leggero e fruttato; si perde la nota tostata del burro, ma paprika e menta restano protagoniste."]}, "senzaGlutine": {"voci": {"0.0": {"q": 300, "u": "g", "n": "lenticchie rosse decorticate (con dicitura “senza glutine”)", "i": "lenticchie-rosse"}, "0.5": {"q": 1.5, "u": "cucchiaino", "n": "cumino in polvere (con dicitura “senza glutine”)", "i": "cumino"}, "0.6": {"q": 1, "u": "cucchiaino", "n": "paprika dolce (con dicitura “senza glutine”)", "i": "paprika"}, "0.7": {"q": 1.5, "u": "l", "n": "brodo vegetale o dado certificato senza glutine", "i": "brodo-vegetale"}, "0.9": {"q": 1, "u": "cucchiaino", "n": "paprika piccante (con dicitura “senza glutine”)", "i": "paprika"}, "0.13": {"n": "pane senza glutine tostato per servire"}}, "differenze": ["Lenticchie, brodo e spezie in polvere possono contenere tracce di glutine: scegli prodotti con la dicitura. Il pane per servire va sostituito con pane senza glutine."]}},
   rimedi: [
     "**Troppo densa** (succede anche raffreddandosi). Allunga con acqua o brodo caldo. **Troppo liquida:** falla sobbollire scoperta.",
     "**Attaccata sul fondo.** Non raschiare: versa la parte sopra in un'altra pentola. Se sa un po' di bruciato, limone e yogurt aiutano. **Per evitarlo:** mescola ogni tanto, le lenticchie rosse si depositano.",
@@ -170,6 +173,7 @@ window.RICETTE = [
     "**{t:mantecare|Manteca} a fuoco spento.** Aggiungi burro freddo e parmigiano e mescola energicamente per 1 minuto, poi copri e lascia riposare 2 minuti. Il burro freddo si scioglie lentamente e si lega all'amido invece di separarsi in olio. Il risotto è giusto quando, versato nel piatto, si allarga “all'onda” invece di restare a mucchio.",
     "**Finisci con scorza di limone, qualche goccia di succo e la menta spezzettata a mano.** Il coltello schiaccia le foglie e le fa annerire."
   ],
+  varianti: {"vegano": {"voci": {"0.6": {"q": 4, "u": "cucchiaio", "n": "olio extravergine delicato per mantecare", "i": "olio-evo"}, "0.7": null}, "passi": {"7": "**{t:mantecare|Manteca} a fuoco spento.** Versa l'olio a filo e mescola energicamente per 1 minuto, poi copri e lascia riposare 2 minuti. L'amido del riso e la crema di piselli legano l'olio in una crema. Senza formaggio assaggia di sale: ne servirà un po' di più. Il risotto è giusto quando, versato nel piatto, si allarga “all'onda”."}, "differenze": ["Senza burro e parmigiano la mantecatura è più leggera e il sapore di piselli, menta e limone più netto; la cremosità è un po' minore.", "Un olio extravergine delicato dà un risultato più rotondo di uno molto amaro o piccante."]}, "senzaGlutine": {"voci": {"0.3": {"q": 1.3, "u": "l", "n": "brodo vegetale o dado certificato senza glutine", "i": "brodo-vegetale"}}, "differenze": ["Il riso, i piselli e il parmigiano sono naturalmente senza glutine; da controllare è il brodo, soprattutto se fatto con dado o granulare."]}},
   rimedi: [
     "**Asciutto o colloso a fine cottura.** Un mestolo di brodo caldo e mescola: torna all'onda. **Per evitarlo:** mantecalo un po' più morbido di come lo vuoi, perché nel piatto si asciuga.",
     "**Chicco ancora duro e brodo finito.** Continua con acqua bollente. **Per evitarlo:** prepara 200 ml di brodo in più.",
@@ -226,6 +230,7 @@ window.RICETTE = [
     "**Unisci noodles, zucchine, uova e la salsa rimescolata.** Salta per 1–2 minuti: l'{i:amido-mais|amido di mais} addensa la salsa, che diventa lucida e avvolge i noodles.",
     "**Finisci con il verde dei cipollotti, il sesamo e il peperoncino.**"
   ],
+  varianti: {"vegano": {"voci": {"0.7": null, "1.2": {"q": 1, "u": "cucchiaio", "n": "zucchero"}}, "passi": {"6": null, "9": "**Unisci noodles, zucchine e la salsa rimescolata.** Salta per 1–2 minuti: l'{i:amido-mais|amido di mais} addensa la salsa, che diventa lucida e avvolge i noodles."}, "differenze": ["Senza uova il piatto è più leggero. Per più proteine aggiungi 200 g di tofu a cubetti, rosolato per primo e tolto come le zucchine.", "Nella salsa usa lo zucchero, non il miele."]}},
   rimedi: [
     "**Noodles incollati.** Passali un attimo sotto l'acqua calda, separali con le mani e condiscili con un filo d'olio. **Per evitarlo:** sciacquali e ungili subito dopo la cottura.",
     "**Salsa troppo densa.** Un goccio d'acqua in padella. **Troppo liquida:** ancora 30 secondi sul fuoco, l'amido addensa col calore.",
@@ -359,6 +364,7 @@ window.RICETTE = [
     "Cuoci i medaglioni in padella antiaderente con 3 cucchiai di olio a fuoco medio, 4 minuti per lato. Non spostarli finché non si è formata la crosta.",
     "Servi con il cavolfiore, la salsa, la scorza di limone e le erbe tritate."
   ],
+  varianti: {"vegano": {"voci": {"0.9": null, "0.10": {"n": "“uovo di lino”: 1 cucchiaio di semi di lino macinati e 3 cucchiai d'acqua, lasciati riposare 10 minuti"}}, "passi": {"3": "Mescola patate, ceci, cipollotti speziati, aglio grattugiato, prezzemolo, scorza di limone, l'uovo di lino, il pangrattato per l'impasto e sale. Senza parmigiano assaggia e aggiusta di sale. Se l'impasto è troppo morbido, aggiungi altro pangrattato."}, "differenze": ["Qui l'uovo serve solo a legare: il gel dei semi di lino fa lo stesso lavoro, insieme all'amido delle patate.", "Senza parmigiano i medaglioni sono un po' meno sapidi: aggiusta di sale e non risparmiare limone ed erbe."]}},
   rimedi: [
     "**Si sfaldano in padella.** Rimetti l'impasto in frigo, aggiungi un cucchiaio di pangrattato e cuoci un medaglione di prova. **Per evitarlo:** ceci asciutti, riposo in frigo, non spostarli finché non c'è la crosta.",
     "**Bruciati fuori e freddi dentro.** Abbassa il fuoco e finiscili in forno a 180 °C per 10 minuti."
@@ -407,6 +413,7 @@ window.RICETTE = [
     "**Aromi finali.** Spegni il fuoco e aggiungi garam masala e spinaci, mescolando finché appassiscono. Il garam masala va messo alla fine perché i suoi profumi più delicati si perdono con la cottura lunga.",
     "**Assaggia e servi.** Aggiungi il succo di lime e {t:equilibrio-dei-sapori|correggi di sale o di lime} finché i sapori ti sembrano equilibrati. Servi sul riso con il coriandolo fresco."
   ],
+  varianti: {"senzaGlutine": {"voci": {"0.1": {"q": 480, "u": "g", "n": "ceci cotti sgocciolati (controlla l'etichetta)", "i": "ceci"}, "0.8": {"q": 1, "u": "cucchiaino", "n": "curcuma (con dicitura “senza glutine”)", "i": "curcuma"}, "0.9": {"q": 2, "u": "cucchiaino", "n": "coriandolo in polvere (con dicitura “senza glutine”)", "i": "coriandolo"}, "0.10": {"q": 0.5, "u": "cucchiaino", "n": "peperoncino in polvere (con dicitura “senza glutine”)", "i": "peperoncino"}, "0.12": {"q": 400, "u": "ml", "n": "latte di cocco (controlla l'etichetta)"}, "0.14": {"q": 1.5, "u": "cucchiaino", "n": "garam masala (con dicitura “senza glutine”)", "i": "garam-masala"}}, "differenze": ["Le spezie in polvere e le miscele come il garam masala sono tra i prodotti più a rischio di contaminazione: scegli quelle con la dicitura. Il riso è naturalmente senza glutine."]}},
   rimedi: [
     "**Troppo piccante.** Più latte di cocco, uno yogurt a parte, riso in più. **Per evitarlo:** metà peperoncino; puoi sempre aggiungerne.",
     "**Spezie bruciate (odore acre).** Non si recupera: l'amaro passa a tutto il piatto, ricomincia dalla base. **Per evitarlo:** polveri a fuoco medio-basso per 30 secondi, con un goccio d'acqua se attaccano.",
@@ -460,6 +467,7 @@ window.RICETTE = [
     "**Scalda le tortillas in padella asciutta per 30 secondi per lato**, finché compaiono macchie dorate. Tienile avvolte in un canovaccio: il vapore le mantiene morbide.",
     "**Componi i tacos in quest'ordine:** tortilla piegata a U (se quelle di mais si rompono, due sovrapposte); cavolo come base, che protegge la tortilla dai liquidi; circa 2 cucchiai di ceci; avocado; pochi anelli di cipolla ben scolata; crema al lime a filo; feta sbriciolata con le dita (poca, sala già lei); coriandolo e una spruzzata di lime."
   ],
+  varianti: {"vegano": {"voci": {"1.2": {"n": "salsa tahina al limone (ricetta a parte) o 200 g di yogurt vegetale denso", "i": "tahina"}, "1.6": null}, "passi": {"4": "**Prepara la crema:** usa la {r:salsa-tahina-limone|salsa tahina} con un po' di scorza di lime, oppure yogurt vegetale denso con scorza e succo di un lime e un pizzico di sale.", "7": "**Componi i tacos in quest'ordine:** tortilla piegata a U (se quelle di mais si rompono, due sovrapposte); cavolo come base, che protegge la tortilla dai liquidi; circa 2 cucchiai di ceci; avocado; pochi anelli di cipolla ben scolata; crema a filo; coriandolo e una spruzzata di lime."}, "differenze": ["Senza feta manca un elemento salato e cremoso: l'avocado e una presa di sale in più sui ceci compensano.", "La tahina dà una crema più ricca e tostata, lo yogurt vegetale una più fresca e acidula, più vicina all'originale."]}, "senzaGlutine": {"voci": {"1.0": {"q": 12, "n": ["tortilla 100% mais certificata senza glutine", "tortillas 100% mais certificate senza glutine"], "i": "pani-piatti"}, "0.2": {"q": 1, "u": "cucchiaino", "n": "paprika dolce (con dicitura “senza glutine”)", "i": "paprika"}, "0.3": {"q": 0.5, "u": "cucchiaino", "n": "paprika piccante (con dicitura “senza glutine”)", "i": "paprika"}}, "differenze": ["Molte tortillas, anche “di mais”, contengono farina di frumento: servono quelle 100% mais certificate. Le spezie in polvere vanno scelte con la dicitura."]}},
   rimedi: [
     "**Ceci non croccanti.** Erano umidi o troppi in padella: alza il fuoco, dividili in due padelle, cuocili qualche minuto in più. **Ammorbiditi dopo:** ripassali 2 minuti in padella calda prima di servire.",
     "**Tortillas che si spezzano.** Erano fredde o secche: scaldale bene e tienile nel canovaccio; quelle di mais usale in due sovrapposte."
@@ -519,6 +527,7 @@ window.RICETTE = [
     "**Prepara l'insalata:** cetriolo, cavolo e cipolla a fettine sottili, con limone, olio, sale e {i:sumac|sumac}. Il sumac dà acidità senza aggiungere liquido.",
     "**Servi nella pita con l'insalata e la {r:salsa-tahina-limone|salsa tahina}.**"
   ],
+  varianti: {"senzaGlutine": {"voci": {"0.6": {"q": 0.5, "u": "cucchiaino", "n": "cumino in semi da pestare (con dicitura “senza glutine”)", "i": "cumino"}, "0.7": {"q": 1, "u": "cucchiaino", "n": "coriandolo in polvere (con dicitura “senza glutine”)", "i": "coriandolo"}, "0.10": {"q": 2, "u": "cucchiaio", "n": "farina di ceci senza glutine (solo se serve)", "i": "ceci"}, "1.1": {"q": 4, "n": ["pane pita senza glutine (o niente pane)", "pane pita senza glutine (o niente pane)"], "i": "pani-piatti"}}, "passi": {"9": "**Servi con l'insalata e la {r:salsa-tahina-limone|salsa tahina}**, nel piatto oppure nella pita senza glutine. Se friggi altro, usa olio pulito: l'olio usato per cibi impanati o infarinati è contaminato."}, "differenze": ["I falafel sono naturalmente senza glutine; attenzione alle spezie, alla farina di ceci e al pane. E all'olio: deve essere nuovo o usato solo per cibi senza glutine."]}},
   rimedi: [
     "**Si sfaldano nell'olio.** Impasto troppo umido o olio non abbastanza caldo: aggiungi un cucchiaio di farina di ceci, rimetti in frigo 15 minuti e controlla la temperatura. Fai sempre una polpetta di prova.",
     "**Unti.** Olio troppo freddo o troppi pezzi insieme: friggine meno alla volta e aspetta che l'olio torni in temperatura.",
@@ -574,6 +583,7 @@ window.RICETTE = [
     "**Rimetti il tofu e mescolalo per 1 minuto,** finché è laccato.",
     "**Servi sul riso con le zucchine, il sesamo e il cipollotto a rondelle.**"
   ],
+  varianti: {"senzaGlutine": {"voci": {"1.0": {"q": 2, "u": "cucchiaio", "n": "miso di soia o di riso certificato senza glutine (alcuni miso contengono orzo)", "i": "miso"}, "1.1": {"q": 2, "u": "cucchiaio", "n": "mirin senza glutine (controlla l'etichetta), oppure 1 cucchiaio di zucchero e 1 di vino bianco", "i": "mirin"}, "1.2": {"q": 1, "u": "cucchiaio", "n": "tamari (salsa di soia senza glutine)", "i": "salsa-soia"}}, "differenze": ["Salsa di soia normale e alcuni miso contengono frumento o orzo: servono tamari e miso certificati. L'amido di mais e il riso sono naturalmente senza glutine."]}},
   rimedi: [
     "**Si attacca o si rompe.** Era umido o la padella non era calda: aspetta che si stacchi da solo prima di girarlo. **Per evitarlo:** pressatura, amido, padella antiaderente ben calda.",
     "**Glassa bruciata.** Non si recupera: pulisci la padella e rifalla. **Per evitarlo:** fuoco basso, 30–60 secondi, senza allontanarti.",
@@ -620,6 +630,7 @@ window.RICETTE = [
     "**Giralo con un piatto.** Fallo scivolare su un piatto, coprilo con un secondo piatto e capovolgi. Aggiungi un po' di grasso in padella e rimettilo dentro dalla parte cruda. Cuoci altri 10 minuti.",
     "**Fallo riposare 1 minuto su una griglia o su carta assorbente.** Appoggiato su un piatto, il vapore che esce dal fondo lo ammorbidirebbe. Finisci con il sale in fiocchi."
   ],
+  varianti: {"vegano": {"voci": {"0.5": null, "0.6": {"q": 4, "u": "cucchiaio", "n": "olio di semi o extravergine", "i": "olio-semi"}}, "passi": {"5": "**Scalda l'olio in padella antiaderente o di ferro, a fuoco medio.** Il grasso trasmette il calore in modo uniforme a tutta la superficie: è lui a fare la crosta. La padella è pronta quando una fettina di patata sfrigola subito."}, "differenze": ["Senza burro il rösti è un po' meno saporito e meno dorato, ma altrettanto croccante. Un pizzico di sale in fiocchi alla fine compensa."]}},
   rimedi: [
     "**Si rompe girandolo.** Ricompattalo in padella con la spatola: l'amido lo rilega cuocendo. **Per evitarlo:** patate strizzate bene, disco pressato, giralo con il piatto.",
     "**Si attacca.** Aspetta: quando la crosta è formata si stacca da solo. Altrimenti un filo di grasso ai bordi e scuoti la padella.",
@@ -658,6 +669,7 @@ window.RICETTE = [
     "**Arrostisci per circa 25 minuti, girando una volta a metà.** Sono pronte quando i bordi sono bruniti e l'interno è tenero ma non molle.",
     "**Servi con la {r:salsa-yogurt-limone|salsa allo yogurt}**, la scorza di limone e le erbe. Assaggia: se il sapore ti sembra piatto, aggiungi sale o limone."
   ],
+  varianti: {"senzaGlutine": {"voci": {"0.3": {"q": 1, "u": "cucchiaino", "n": "paprika (affumicata o dolce) (con dicitura “senza glutine”)", "i": "paprika"}}, "differenze": ["L'unico ingrediente da controllare è la paprika in polvere; i semi di cumino interi sono meno a rischio, ma conviene comunque la dicitura."]}},
   rimedi: [
     "**Molle e pallido.** Teglia affollata o forno non abbastanza caldo: allarga le cimette e alza a 230 °C per gli ultimi 5–10 minuti.",
     "**Spezie amare.** La paprika è bruciata nell'olio troppo caldo: la prossima volta aggiungila a fuoco spento."
@@ -752,6 +764,7 @@ window.RICETTE = [
     "Aggiungi l'acqua un cucchiaio alla volta, sbattendo con la frusta. A un certo punto la salsa diventa liscia, chiara e cremosa: l'acqua in più separa le particelle e l'olio del sesamo si disperde in modo uniforme.",
     "Assaggia e regola: se è amarognola aggiungi limone e sale."
   ],
+  varianti: {"senzaGlutine": {"voci": {"0.0": {"q": 100, "u": "g", "n": "tahina con dicitura “senza glutine”", "i": "tahina"}}, "differenze": ["La tahina è solo sesamo, ma può essere lavorata in impianti con cereali: scegli quella con la dicitura."]}},
   rimedi: [
     "**Densa e granulosa, sembra impazzita.** È normale: continua ad aggiungere acqua fredda poco alla volta, sbattendo.",
     "**Troppo liquida.** Un cucchiaio di tahina in più. **Amara:** più limone e sale; mescola bene la tahina nel barattolo prima di usarla."
@@ -787,6 +800,7 @@ window.RICETTE = [
     "Unisci la mollica strizzata e versa l'olio a filo, mescolando.",
     "Lasciala riposare 30 minuti prima di servirla, così i sapori si amalgamano. Assaggia: deve essere sapida e acidula, perché va su cibi neutri."
   ],
+  varianti: {"vegano": {"voci": {"0.2": null, "0.1": {"q": 1.5, "u": "cucchiaio", "n": "capperi sotto sale, sciacquati", "i": "acciughe-capperi"}}, "passi": {"1": "Trita prezzemolo, capperi e aglio a coltello, oppure nel mixer a brevi impulsi. Il mixer lasciato andare scalda e annerisce le foglie, e la salsa diventa amara."}, "differenze": ["Senza acciughe la salsa è più fresca ed erbacea; i capperi in più mantengono la sapidità."]}, "senzaGlutine": {"voci": {"0.4": {"q": 20, "u": "g", "n": "mollica di pane senza glutine raffermo"}}, "differenze": ["Il pane serve solo a legare: quello senza glutine fa lo stesso lavoro."]}},
   rimedi: [
     "**Nera o amara.** Il mixer ha scaldato le erbe; si recupera solo in parte con un po' di limone. **Per evitarlo:** trita a coltello o a brevi impulsi.",
     "**L'olio si separa.** Aggiungi un po' di mollica bagnata e mescola."
@@ -824,6 +838,7 @@ window.RICETTE = [
     "Frulla tutto fino a una crema granulosa. Noci e pangrattato assorbono l'acqua dei peperoni e danno consistenza.",
     "Assaggia e bilancia: il peperone è dolce, quindi deve sentirsi l'acido del limone. Se è piatta aggiungi sale e limone; se è aspra, un po' di miele."
   ],
+  varianti: {"vegano": {"voci": {"0.7": {"q": 1, "u": "cucchiaino", "n": "zucchero o sciroppo d'acero"}}, "passi": {"2": "Assaggia e bilancia: il peperone è dolce, quindi deve sentirsi l'acido del limone. Se è piatta aggiungi sale e limone; se è aspra, un po' di zucchero o di sciroppo d'acero."}, "differenze": ["Lo sciroppo d'acero ha un sapore più caramellato del miele, lo zucchero è neutro: in questa quantità la differenza si sente appena."]}, "senzaGlutine": {"voci": {"0.2": {"q": 25, "u": "g", "n": "pangrattato senza glutine", "i": "pangrattato"}, "0.5": {"q": 1, "u": "cucchiaino", "n": "paprika dolce (con dicitura “senza glutine”), più 1 pizzico di piccante", "i": "paprika"}}, "differenze": ["Il pangrattato serve solo ad addensare: quello senza glutine funziona uguale, oppure usa qualche noce in più."]}},
   rimedi: [
     "**Troppo liquida.** Un cucchiaio di pangrattato o di noci. **Troppo densa:** un cucchiaio d'acqua o d'olio."
   ],
@@ -855,6 +870,7 @@ window.RICETTE = [
     "Aggiungi senape e miele e mescola.",
     "Versa l'olio a filo sbattendo con una forchetta, oppure agita tutto in un barattolo chiuso. La senape fa da emulsionante: tiene le goccioline di olio sospese nell'aceto, così la vinaigrette resta cremosa invece di separarsi."
   ],
+  varianti: {"senzaGlutine": {"voci": {"0.0": {"q": 1, "u": "cucchiaino", "n": "senape di Digione con dicitura “senza glutine”", "i": "senape"}, "0.1": {"q": 1, "u": "cucchiaio", "n": "aceto di vino o di mele (non di malto) o succo di limone", "i": "aceti"}}, "differenze": ["Alcune senapi contengono farina o aceto di malto, che deriva dall'orzo: controlla l'etichetta."]}},
   rimedi: [
     "**Si separa.** Dopo un po' è normale: agitala di nuovo nel barattolo. Se non si lega, ricomincia con un cucchiaino di senape in una ciotola e aggiungi la vinaigrette a filo sbattendo."
   ],
@@ -1123,6 +1139,7 @@ window.RICETTE = [
       "**Non riscaldare gnocchi già cotti:** diventano molli. Meglio congelarne una parte cruda e cuocerla al momento."
     ]}
   ],
+  varianti: {"vegano": {"voci": {"0.2": null, "1.0": {"q": 4, "u": "cucchiaio", "n": "olio extravergine", "i": "olio-evo"}, "1.2": null}, "passi": {"2": "**Fai una conca, metti il sale e circa 200 g di farina e impasta velocemente** con la punta delle dita e un tarocco o una spatola, portando la farina verso il centro. Bastano 1–2 minuti: più lo lavori, più gli gnocchi diventano duri. Senza uovo l'impasto è più delicato, quindi lavoralo con ancora più leggerezza. È giusto quando è morbido, liscio, appena appiccicoso.", "6": "**Scalda l'olio a fuoco medio con la salvia** finché le foglie sono croccanti (circa 2 minuti): l'olio prende il profumo della salvia.", "7": "**Cuoci gli gnocchi in abbondante acqua salata, pochi alla volta.** Quando vengono a galla aspetta 20–30 secondi e scolali con la schiumarola direttamente nell'olio alla salvia.", "8": "**Salta 30 secondi con un cucchiaio di acqua di cottura**, che lega l'olio in un condimento cremoso, e servi con pepe nero. In alternativa condiscili con il sugo di pomodoro."}, "differenze": ["Senza uovo gli gnocchi sono più morbidi ma più fragili: la prova di cottura diventa ancora più importante.", "Olio e salvia al posto di burro e parmigiano danno un condimento più leggero; il sugo di pomodoro è l'alternativa più ricca."]}},
   rimedi: [
     "**Si sfaldano in cottura.** Impasto troppo morbido: aggiungi poca farina alla volta e rifai la prova. **Per evitarlo:** patate ben asciutte e prova sempre un gnocco prima di formarli tutti.",
     "**Duri o gommosi.** Troppa farina o impasto lavorato troppo; non si recuperano. **Per la prossima volta:** patate più asciutte e impasto veloce.",
